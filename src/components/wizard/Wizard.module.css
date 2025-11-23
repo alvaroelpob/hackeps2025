@@ -1,0 +1,163 @@
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: var(--bg-white);
+    border-radius: var(--border-radius-lg);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.header {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.title {
+    font-size: 2rem;
+    color: var(--secondary-brown);
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    color: var(--text-muted);
+}
+
+.progressContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.progressLine {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--bg-cream);
+    z-index: 0;
+    transform: translateY(-50%);
+}
+
+.progressFill {
+    height: 100%;
+    background-color: var(--primary-orange);
+    transition: width 0.3s ease;
+}
+
+.stepIndicator {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    background-color: var(--bg-white);
+    border: 2px solid var(--bg-cream);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: var(--text-muted);
+    z-index: 1;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+    outline: none;
+}
+
+.stepIndicator:hover {
+    border-color: var(--primary-orange);
+    color: var(--primary-orange);
+    transform: scale(1.1);
+}
+
+.stepIndicator:focus-visible {
+    box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.3);
+}
+
+.stepActive {
+    border-color: var(--primary-orange);
+    color: var(--primary-orange);
+    transform: scale(1.1);
+    box-shadow: 0 0 0 4px rgba(217, 119, 6, 0.1);
+}
+
+.stepCompleted {
+    background-color: var(--primary-orange);
+    border-color: var(--primary-orange);
+    color: white;
+}
+
+.stepCompleted:hover {
+    background-color: var(--primary-orange-hover);
+    color: white;
+}
+
+.stepContent {
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--bg-cream);
+}
+
+.button {
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--border-radius-md);
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.prevButton {
+    background-color: transparent;
+    color: var(--text-muted);
+    border: 1px solid transparent;
+    padding: 0.875rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: var(--border-radius-md);
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.prevButton:hover {
+    color: var(--text-main);
+    background-color: var(--bg-surface);
+}
+
+.prevButton:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.nextButton {
+    background-color: var(--primary-orange);
+    color: white;
+    border: none;
+    padding: 0.875rem 2rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: var(--border-radius-md);
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.nextButton:hover {
+    background-color: var(--primary-orange-hover);
+}

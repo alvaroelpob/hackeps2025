@@ -1,0 +1,77 @@
+.container {
+    position: absolute;
+    bottom: 2rem;
+    left: 2rem;
+    background: white;
+    border-radius: 12px;
+    padding: 1.25rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    max-width: 280px;
+}
+
+.title {
+    margin: 0 0 0.75rem 0;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.gradient {
+    margin-bottom: 0.5rem;
+}
+
+.gradientBar {
+    height: 20px;
+    border-radius: 6px;
+    background: linear-gradient(
+        to right,
+        rgba(255, 0, 0, 0.7) 0%,
+        rgba(255, 127, 0, 0.7) 25%,
+        rgba(255, 255, 0, 0.7) 50%,
+        rgba(200, 255, 0, 0.7) 75%,
+        rgba(100, 255, 100, 0.7) 100%
+    );
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.5rem;
+}
+
+.label {
+    font-size: 0.75rem;
+    color: #666;
+    font-weight: 500;
+}
+
+.description {
+    margin: 0;
+    font-size: 0.8rem;
+    color: #777;
+    line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+    .container {
+        bottom: 1rem;
+        left: 1rem;
+        right: 1rem;
+        max-width: none;
+        padding: 1rem;
+    }
+    
+    .title {
+        font-size: 0.9rem;
+    }
+    
+    .label {
+        font-size: 0.7rem;
+    }
+    
+    .description {
+        font-size: 0.75rem;
+    }
+}

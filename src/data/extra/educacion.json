@@ -1,0 +1,9326 @@
+[
+  {
+    "name": "Westside Neighborhood School",
+    "coordinate": [
+      -118.4222376,
+      33.9774922
+    ]
+  },
+  {
+    "name": "Van Nuys High School",
+    "coordinate": [
+      -118.4552672,
+      34.1891628
+    ]
+  },
+  {
+    "name": "Sepulveda Middle School",
+    "coordinate": [
+      -118.4658534,
+      34.2409568
+    ]
+  },
+  {
+    "name": "Carlos Santana Arts Academy",
+    "coordinate": [
+      -118.4656203,
+      34.2398152
+    ]
+  },
+  {
+    "name": "Plummer Elementary School",
+    "coordinate": [
+      -118.4599151,
+      34.2400733
+    ]
+  },
+  {
+    "name": "Lassen Elementary School",
+    "coordinate": [
+      -118.4598439,
+      34.247152
+    ]
+  },
+  {
+    "name": "Oliver Wendell Holmes Middle School",
+    "coordinate": [
+      -118.5063818,
+      34.2405994
+    ]
+  },
+  {
+    "name": "Northridge Academy High School",
+    "coordinate": [
+      -118.5243813,
+      34.2453419
+    ]
+  },
+  {
+    "name": "James Monroe High School",
+    "coordinate": [
+      -118.4785274,
+      34.2374539
+    ]
+  },
+  {
+    "name": "Our Lady of Peace Catholic School",
+    "coordinate": [
+      -118.4692443,
+      34.2339755
+    ]
+  },
+  {
+    "name": "Gledhill Elementary School",
+    "coordinate": [
+      -118.4815653,
+      34.2410358
+    ]
+  },
+  {
+    "name": "Rosa Park Learning Center",
+    "coordinate": [
+      -118.4616898,
+      34.2309082
+    ]
+  },
+  {
+    "name": "Nobel Elementary School",
+    "coordinate": [
+      -118.4617547,
+      34.223065
+    ]
+  },
+  {
+    "name": "Universidad Antonio Nariño",
+    "coordinate": [
+      -75.693416,
+      4.7972752
+    ]
+  },
+  {
+    "name": "Valor Academy High School",
+    "coordinate": [
+      -118.4581719,
+      34.2406851
+    ]
+  },
+  {
+    "name": "Verdugo Hills High School",
+    "coordinate": [
+      -118.2993736,
+      34.2614444
+    ]
+  },
+  {
+    "name": "Hubbard Elementary School",
+    "coordinate": [
+      -118.4244863,
+      34.314101
+    ]
+  },
+  {
+    "name": "Le Lycée Français de Los Angeles",
+    "coordinate": [
+      -118.413437,
+      34.0371246
+    ]
+  },
+  {
+    "name": "Valor Academy Middle School",
+    "coordinate": [
+      -118.462641,
+      34.2349593
+    ]
+  },
+  {
+    "name": "Bishop Alemany High School",
+    "coordinate": [
+      -118.4609953,
+      34.2771955
+    ]
+  },
+  {
+    "name": "Alliance Jack H. Skirball Middle School",
+    "coordinate": [
+      -118.2651671,
+      33.9304137
+    ]
+  },
+  {
+    "name": "Harvard-Westlake Upper School",
+    "coordinate": [
+      -118.4118347,
+      34.1392674
+    ]
+  },
+  {
+    "name": "Cowan Avenue Elementary School",
+    "coordinate": [
+      -118.4060617,
+      33.9727808
+    ]
+  },
+  {
+    "name": "Orville Wright Middle School",
+    "coordinate": [
+      -118.4039403,
+      33.9677744
+    ]
+  },
+  {
+    "name": "Kentwood Elementary School",
+    "coordinate": [
+      -118.4051873,
+      33.9620425
+    ]
+  },
+  {
+    "name": "Palisades Charter High School",
+    "coordinate": [
+      -118.5313949,
+      34.0467338
+    ]
+  },
+  {
+    "name": "Marina Del Rey Middle School",
+    "coordinate": [
+      -118.4200742,
+      33.9864885
+    ]
+  },
+  {
+    "name": "Open Magnet Charter School",
+    "coordinate": [
+      -118.3777172,
+      33.967589
+    ]
+  },
+  {
+    "name": "Westchester Enriched Science Magnets",
+    "coordinate": [
+      -118.4291678,
+      33.9575415
+    ]
+  },
+  {
+    "name": "Roscomare Road Elementary School",
+    "coordinate": [
+      -118.4644325,
+      34.1201257
+    ]
+  },
+  {
+    "name": "Thomas Jefferson Senior High School",
+    "coordinate": [
+      -118.2505533,
+      34.0111811
+    ]
+  },
+  {
+    "name": "Hollywood High School",
+    "coordinate": [
+      -118.3400715,
+      34.0991763
+    ]
+  },
+  {
+    "name": "Sunland Elementary",
+    "coordinate": [
+      -118.3146273,
+      34.2622067
+    ]
+  },
+  {
+    "name": "Mount Gleason Jr Highschool",
+    "coordinate": [
+      -118.3038436,
+      34.2694879
+    ]
+  },
+  {
+    "name": "Plainview Elementary",
+    "coordinate": [
+      -118.2992885,
+      34.2655808
+    ]
+  },
+  {
+    "name": "Apperson Elementary",
+    "coordinate": [
+      -118.3077258,
+      34.2551274
+    ]
+  },
+  {
+    "name": "Pinewood Elementary",
+    "coordinate": [
+      -118.2850982,
+      34.2531791
+    ]
+  },
+  {
+    "name": "Mountain View Elementary School",
+    "coordinate": [
+      -118.2724161,
+      34.248289
+    ]
+  },
+  {
+    "name": "Reseda Charter High School",
+    "coordinate": [
+      -118.529522,
+      34.1884522
+    ]
+  },
+  {
+    "name": "Woodland Hills Academy",
+    "coordinate": [
+      -118.5867804,
+      34.1703558
+    ]
+  },
+  {
+    "name": "Fullbright Elementary School",
+    "coordinate": [
+      -118.5763069,
+      34.1964984
+    ]
+  },
+  {
+    "name": "Northridge Middle School",
+    "coordinate": [
+      -118.5251617,
+      34.2232134
+    ]
+  },
+  {
+    "name": "Dearborn Elementary School",
+    "coordinate": [
+      -118.507667,
+      34.2382954
+    ]
+  },
+  {
+    "name": "Lorne Elementary School",
+    "coordinate": [
+      -118.5130102,
+      34.2164514
+    ]
+  },
+  {
+    "name": "Stagg Elementary School",
+    "coordinate": [
+      -118.5065994,
+      34.2129618
+    ]
+  },
+  {
+    "name": "Anatola Elementary School",
+    "coordinate": [
+      -118.5141469,
+      34.2033929
+    ]
+  },
+  {
+    "name": "Gault Street Elementary",
+    "coordinate": [
+      -118.5044125,
+      34.1984603
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5109918,
+      34.1703707
+    ]
+  },
+  {
+    "name": "Heritage Christian School South Campus",
+    "coordinate": [
+      -118.4866775,
+      34.2492358
+    ]
+  },
+  {
+    "name": "Parthenia Elementary School",
+    "coordinate": [
+      -118.4991344,
+      34.227564
+    ]
+  },
+  {
+    "name": "Keller Elementary School",
+    "coordinate": [
+      -118.1688612,
+      34.0821191
+    ]
+  },
+  {
+    "name": "Sierra Vista Elementary School",
+    "coordinate": [
+      -118.1589701,
+      34.0956505
+    ]
+  },
+  {
+    "name": "Latona Elementary School",
+    "coordinate": [
+      -118.2023532,
+      34.0917862
+    ]
+  },
+  {
+    "name": "Japanese Institute of Sawtelle",
+    "coordinate": [
+      -118.4427466,
+      34.0387169
+    ]
+  },
+  {
+    "name": "Multnomah Elementary School",
+    "coordinate": [
+      -118.1935237,
+      34.068187
+    ]
+  },
+  {
+    "name": "Saint Bernard School",
+    "coordinate": [
+      -118.2357927,
+      34.1111152
+    ]
+  },
+  {
+    "name": "El Sereno Elementary School",
+    "coordinate": [
+      -118.1770559,
+      34.0900968
+    ]
+  },
+  {
+    "name": "Westminster Elementary School",
+    "coordinate": [
+      -118.4722289,
+      33.9911996
+    ]
+  },
+  {
+    "name": "Ivanhoe Elementary School",
+    "coordinate": [
+      -118.2668501,
+      34.1086389
+    ]
+  },
+  {
+    "name": "Utah Street Span School",
+    "coordinate": [
+      -118.2246437,
+      34.0492224
+    ]
+  },
+  {
+    "name": "Huntington Drive Elementary School",
+    "coordinate": [
+      -118.1918993,
+      34.0826442
+    ]
+  },
+  {
+    "name": "Bernstein High School",
+    "coordinate": [
+      -118.3147123,
+      34.0963765
+    ]
+  },
+  {
+    "name": "Warner Elementary School",
+    "coordinate": [
+      -118.4337288,
+      34.0695126
+    ]
+  },
+  {
+    "name": "San Pascual Elementary School",
+    "coordinate": [
+      -118.1723418,
+      34.1190576
+    ]
+  },
+  {
+    "name": "Fair Elementary School",
+    "coordinate": [
+      -118.3760081,
+      34.188996
+    ]
+  },
+  {
+    "name": "Kenter Canyon Elementary School",
+    "coordinate": [
+      -118.4888897,
+      34.0706594
+    ]
+  },
+  {
+    "name": "Lycee International de Los Angeles",
+    "coordinate": [
+      -118.279521,
+      34.104513
+    ]
+  },
+  {
+    "name": "Franklin Avenue Elementary School",
+    "coordinate": [
+      -118.2846799,
+      34.1060045
+    ]
+  },
+  {
+    "name": "Murchison Elementary School",
+    "coordinate": [
+      -118.1960483,
+      34.0601408
+    ]
+  },
+  {
+    "name": "Santa Teresita School",
+    "coordinate": [
+      -118.1979366,
+      34.0569505
+    ]
+  },
+  {
+    "name": "Burroughs Middle School",
+    "coordinate": [
+      -118.3361698,
+      34.0635244
+    ]
+  },
+  {
+    "name": "Wilshire Private School",
+    "coordinate": [
+      -118.3371822,
+      34.0616751
+    ]
+  },
+  {
+    "name": "Bellevue Avenue Primary Center",
+    "coordinate": [
+      -118.2803711,
+      34.0793765
+    ]
+  },
+  {
+    "name": "Lockwood Elementary School",
+    "coordinate": [
+      -118.2880179,
+      34.0892336
+    ]
+  },
+  {
+    "name": "Our Lady of Guadalupe School",
+    "coordinate": [
+      -118.189104,
+      34.0862435
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.1759742,
+      34.0900138
+    ]
+  },
+  {
+    "name": "Joseph Le Conte Middle School",
+    "coordinate": [
+      -118.3168538,
+      34.0947997
+    ]
+  },
+  {
+    "name": "Dixie Canyon Elementary School",
+    "coordinate": [
+      -118.4239888,
+      34.1479301
+    ]
+  },
+  {
+    "name": "Saint Francis de Sales School",
+    "coordinate": [
+      -118.4239891,
+      34.1491326
+    ]
+  },
+  {
+    "name": "San Pedro High School",
+    "coordinate": [
+      -118.2987483,
+      33.7301782
+    ]
+  },
+  {
+    "name": "Dana Middle School",
+    "coordinate": [
+      -118.2956942,
+      33.7303815
+    ]
+  },
+  {
+    "name": "Bandini Elementary School",
+    "coordinate": [
+      -118.3000165,
+      33.7462446
+    ]
+  },
+  {
+    "name": "Meyler Street School",
+    "coordinate": [
+      -118.2974695,
+      33.7451066
+    ]
+  },
+  {
+    "name": "White Point Elementary School",
+    "coordinate": [
+      -118.3073325,
+      33.7161632
+    ]
+  },
+  {
+    "name": "Leland Elementary School",
+    "coordinate": [
+      -118.3001359,
+      33.72475
+    ]
+  },
+  {
+    "name": "Banning High School",
+    "coordinate": [
+      -118.2621099,
+      33.7933875
+    ]
+  },
+  {
+    "name": "Dorris Place Elementary School",
+    "coordinate": [
+      -118.2379406,
+      34.0912441
+    ]
+  },
+  {
+    "name": "Hobart Boulevard Elementary School",
+    "coordinate": [
+      -118.3052565,
+      34.0535801
+    ]
+  },
+  {
+    "name": "Allesandro Elementary School",
+    "coordinate": [
+      -118.2518249,
+      34.1020553
+    ]
+  },
+  {
+    "name": "Virginia Elementary School",
+    "coordinate": [
+      -118.3399951,
+      34.0285147
+    ]
+  },
+  {
+    "name": "Ramón C. Cortines School of Visual and Performing Arts",
+    "coordinate": [
+      -118.2433016,
+      34.0590264
+    ]
+  },
+  {
+    "name": "Main Street Elementary School",
+    "coordinate": [
+      -118.2725493,
+      33.9947436
+    ]
+  },
+  {
+    "name": "Dr. Maya Angelou Community High School",
+    "coordinate": [
+      -118.267693,
+      33.9943375
+    ]
+  },
+  {
+    "name": "Forty-Ninth Street Elementary School",
+    "coordinate": [
+      -118.2622095,
+      33.9981255
+    ]
+  },
+  {
+    "name": "Campbell Hall School",
+    "coordinate": [
+      -118.3994254,
+      34.1538605
+    ]
+  },
+  {
+    "name": "Van Ness Elementary School",
+    "coordinate": [
+      -118.3164017,
+      34.0807211
+    ]
+  },
+  {
+    "name": "Paseo Del Rey Fundamental School",
+    "coordinate": [
+      -118.4339079,
+      33.9570678
+    ]
+  },
+  {
+    "name": "Santa Monica Elementary School",
+    "coordinate": [
+      -118.3151541,
+      34.0897348
+    ]
+  },
+  {
+    "name": "Atwater Avenue Elementary School",
+    "coordinate": [
+      -118.2546082,
+      34.1149942
+    ]
+  },
+  {
+    "name": "Saint Vincents School",
+    "coordinate": [
+      -118.2757245,
+      34.0302451
+    ]
+  },
+  {
+    "name": "Laurel Hall School",
+    "coordinate": [
+      -118.3929176,
+      34.1803409
+    ]
+  },
+  {
+    "name": "Clover Avenue Elementary School",
+    "coordinate": [
+      -118.4247063,
+      34.0264204
+    ]
+  },
+  {
+    "name": "Third Street Elementary School",
+    "coordinate": [
+      -118.335348,
+      34.0700047
+    ]
+  },
+  {
+    "name": "Ninety-Third Street Elementary School",
+    "coordinate": [
+      -118.2682161,
+      33.9510929
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3283185,
+      34.0928962
+    ]
+  },
+  {
+    "name": "Grape Street Elementary School",
+    "coordinate": [
+      -118.2376778,
+      33.9338505
+    ]
+  },
+  {
+    "name": "Edwin Markham Middle School",
+    "coordinate": [
+      -118.2449466,
+      33.9396715
+    ]
+  },
+  {
+    "name": "One Hundred Twelfth Street Elementary School",
+    "coordinate": [
+      -118.2527386,
+      33.9337257
+    ]
+  },
+  {
+    "name": "Verbum Dei High School",
+    "coordinate": [
+      -118.2523935,
+      33.9345792
+    ]
+  },
+  {
+    "name": "Valley View Elementary School",
+    "coordinate": [
+      -118.3451751,
+      34.1254328
+    ]
+  },
+  {
+    "name": "School of Santa Isabel",
+    "coordinate": [
+      -118.2151634,
+      34.0333555
+    ]
+  },
+  {
+    "name": "Bishop Mora Salesian High School",
+    "coordinate": [
+      -118.2158442,
+      34.0324906
+    ]
+  },
+  {
+    "name": "Sunrise Elementary School",
+    "coordinate": [
+      -118.2093964,
+      34.029951
+    ]
+  },
+  {
+    "name": "Soto Elementary School",
+    "coordinate": [
+      -118.2165128,
+      34.0314484
+    ]
+  },
+  {
+    "name": "Tenth Street Elementary School",
+    "coordinate": [
+      -118.2736193,
+      34.047899
+    ]
+  },
+  {
+    "name": "135th Street Elementary School",
+    "coordinate": [
+      -118.2891227,
+      33.9097198
+    ]
+  },
+  {
+    "name": "Manhattan Place Elementary School",
+    "coordinate": [
+      -118.3107177,
+      33.9485143
+    ]
+  },
+  {
+    "name": "Saint Eugene School",
+    "coordinate": [
+      -118.3172211,
+      33.9494751
+    ]
+  },
+  {
+    "name": "Seventy-Fourth Street Elementary School",
+    "coordinate": [
+      -118.3166554,
+      33.9725952
+    ]
+  },
+  {
+    "name": "La Tijera Elementary School",
+    "coordinate": [
+      -118.368872,
+      33.9810135
+    ]
+  },
+  {
+    "name": "Lenicia B Weemes Elementary School",
+    "coordinate": [
+      -118.2960779,
+      34.0215043
+    ]
+  },
+  {
+    "name": "Hamlin Street Elementary School",
+    "coordinate": [
+      -118.6199692,
+      34.1898401
+    ]
+  },
+  {
+    "name": "Camino Nuevo Charter Academy No. 4",
+    "coordinate": [
+      -118.2650864,
+      34.0761416
+    ]
+  },
+  {
+    "name": "John F Kennedy High School",
+    "coordinate": [
+      -118.4869001,
+      34.2750748
+    ]
+  },
+  {
+    "name": "John Marshall High School",
+    "coordinate": [
+      -118.277179,
+      34.1078648
+    ]
+  },
+  {
+    "name": "Jordan High School",
+    "coordinate": [
+      -118.2305523,
+      33.9446204
+    ]
+  },
+  {
+    "name": "Florence Griffith-Joyner Elementary School",
+    "coordinate": [
+      -118.2378863,
+      33.9436962
+    ]
+  },
+  {
+    "name": "Compton Avenue Elementary School",
+    "coordinate": [
+      -118.2470842,
+      33.942354
+    ]
+  },
+  {
+    "name": "Weigand Avenue Elementary School",
+    "coordinate": [
+      -118.2301558,
+      33.9416377
+    ]
+  },
+  {
+    "name": "Lovelia Flournoy Elementary School",
+    "coordinate": [
+      -118.2452996,
+      33.9339143
+    ]
+  },
+  {
+    "name": "92nd Street Elementary School",
+    "coordinate": [
+      -118.2368748,
+      33.9518802
+    ]
+  },
+  {
+    "name": "Stoner Avenue Elementary School",
+    "coordinate": [
+      -118.4134643,
+      33.9955577
+    ]
+  },
+  {
+    "name": "Westport Heights Elementary School",
+    "coordinate": [
+      -118.3883881,
+      33.9671904
+    ]
+  },
+  {
+    "name": "Ascot Avenue Elementary School",
+    "coordinate": [
+      -118.2489009,
+      34.0031859
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.2735448,
+      34.0554137
+    ]
+  },
+  {
+    "name": "Esperanza Elementary School",
+    "coordinate": [
+      -118.2717681,
+      34.0548992
+    ]
+  },
+  {
+    "name": "Evans Community Adult School",
+    "coordinate": [
+      -118.2461699,
+      34.0638709
+    ]
+  },
+  {
+    "name": "Cambria Adult School",
+    "coordinate": [
+      -118.2705571,
+      34.0523095
+    ]
+  },
+  {
+    "name": "Los Angeles Senior High School",
+    "coordinate": [
+      -118.3328083,
+      34.0551349
+    ]
+  },
+  {
+    "name": "Louisville High School",
+    "coordinate": [
+      -118.6100647,
+      34.1489999
+    ]
+  },
+  {
+    "name": "El Dorado Elementary School",
+    "coordinate": [
+      -118.4663021,
+      34.3006633
+    ]
+  },
+  {
+    "name": "Harding Street Elementary School",
+    "coordinate": [
+      -118.4168538,
+      34.30489
+    ]
+  },
+  {
+    "name": "Los Angeles Lutheran High School",
+    "coordinate": [
+      -118.4251959,
+      34.3190752
+    ]
+  },
+  {
+    "name": "O'Melveny Elementary School",
+    "coordinate": [
+      -118.4452007,
+      34.2753414
+    ]
+  },
+  {
+    "name": "Olive Vista Middle School",
+    "coordinate": [
+      -118.4492666,
+      34.3109895
+    ]
+  },
+  {
+    "name": "San Fernando Senior High School",
+    "coordinate": [
+      -118.4428762,
+      34.2709138
+    ]
+  },
+  {
+    "name": "Arleta High School",
+    "coordinate": [
+      -118.4417385,
+      34.2499576
+    ]
+  },
+  {
+    "name": "Beachy Elementary School",
+    "coordinate": [
+      -118.4389183,
+      34.2474049
+    ]
+  },
+  {
+    "name": "Danube Avenue Elementary School",
+    "coordinate": [
+      -118.4738378,
+      34.2738042
+    ]
+  },
+  {
+    "name": "De La Salle School",
+    "coordinate": [
+      -118.4926065,
+      34.2659627
+    ]
+  },
+  {
+    "name": "Fenton Elementary School",
+    "coordinate": [
+      -118.3903967,
+      34.2799434
+    ]
+  },
+  {
+    "name": "Granada Hills Charter High School",
+    "coordinate": [
+      -118.5253887,
+      34.2609038
+    ]
+  },
+  {
+    "name": "Haskell Elementary School",
+    "coordinate": [
+      -118.478158,
+      34.267365
+    ]
+  },
+  {
+    "name": "Patrick Henry Middle School",
+    "coordinate": [
+      -118.5121859,
+      34.2594336
+    ]
+  },
+  {
+    "name": "PUC Charter Schools",
+    "coordinate": [
+      -118.4598898,
+      34.3141263
+    ]
+  },
+  {
+    "name": "Herrick Avenue Elementary School",
+    "coordinate": [
+      -118.4642078,
+      34.3150686
+    ]
+  },
+  {
+    "name": "Liggett Elementary School",
+    "coordinate": [
+      -118.4464958,
+      34.2405276
+    ]
+  },
+  {
+    "name": "San Jose Street Elementary School for Advanced Studies & Highly Gifted Magnet",
+    "coordinate": [
+      -118.4575033,
+      34.2617629
+    ]
+  },
+  {
+    "name": "Vintage Street Fundamental Magnet School",
+    "coordinate": [
+      -118.4773225,
+      34.2519193
+    ]
+  },
+  {
+    "name": "Menlo Avenue Elementary School",
+    "coordinate": [
+      -118.2886362,
+      34.0078308
+    ]
+  },
+  {
+    "name": "Manual Arts Senior High School",
+    "coordinate": [
+      -118.2928682,
+      34.0087785
+    ]
+  },
+  {
+    "name": "Edward R. Roybal Learning Center",
+    "coordinate": [
+      -118.2541787,
+      34.0620088
+    ]
+  },
+  {
+    "name": "Belmont High School",
+    "coordinate": [
+      -118.2630626,
+      34.0619966
+    ]
+  },
+  {
+    "name": "Hollenbeck Middle School",
+    "coordinate": [
+      -118.2121795,
+      34.0359099
+    ]
+  },
+  {
+    "name": "Roosevelt High School",
+    "coordinate": [
+      -118.2103321,
+      34.0379612
+    ]
+  },
+  {
+    "name": "Abraham Lincoln High School",
+    "coordinate": [
+      -118.2025984,
+      34.0750884
+    ]
+  },
+  {
+    "name": "Virgil Middle School",
+    "coordinate": [
+      -118.2903964,
+      34.0743973
+    ]
+  },
+  {
+    "name": "Rosemont Elementary School",
+    "coordinate": [
+      -118.2702175,
+      34.0718197
+    ]
+  },
+  {
+    "name": "Betty Plasencia Elementary School",
+    "coordinate": [
+      -118.2560432,
+      34.0659741
+    ]
+  },
+  {
+    "name": "Miguel Contreras Learning Complex",
+    "coordinate": [
+      -118.2594136,
+      34.0583012
+    ]
+  },
+  {
+    "name": "Evelyn Thurman Gratts Elementary School",
+    "coordinate": [
+      -118.2628409,
+      34.0579918
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.2670646,
+      34.0633359
+    ]
+  },
+  {
+    "name": "John H. Liechty Middle School",
+    "coordinate": [
+      -118.269273,
+      34.0542406
+    ]
+  },
+  {
+    "name": "Castelar Elementary School",
+    "coordinate": [
+      -118.2396308,
+      34.0641301
+    ]
+  },
+  {
+    "name": "Normandie Elementary School",
+    "coordinate": [
+      -118.2990997,
+      34.0028861
+    ]
+  },
+  {
+    "name": "Barack Obama Global Preparation Academy",
+    "coordinate": [
+      -118.3101678,
+      34.0011469
+    ]
+  },
+  {
+    "name": "Nevin Elementary School",
+    "coordinate": [
+      -118.2468866,
+      34.012865
+    ]
+  },
+  {
+    "name": "Dr. Julian Nava Learning Academy",
+    "coordinate": [
+      -118.2484112,
+      34.0149714
+    ]
+  },
+  {
+    "name": "San Pedro Elementary School",
+    "coordinate": [
+      -118.2577855,
+      34.0289726
+    ]
+  },
+  {
+    "name": "Santee Education Complex",
+    "coordinate": [
+      -118.2638933,
+      34.0278501
+    ]
+  },
+  {
+    "name": "Twentieth Street Elementary School",
+    "coordinate": [
+      -118.2500766,
+      34.022787
+    ]
+  },
+  {
+    "name": "William Jefferson Clinton Middle School",
+    "coordinate": [
+      -118.2764591,
+      34.0174964
+    ]
+  },
+  {
+    "name": "Quincy Jones Elementary School",
+    "coordinate": [
+      -118.2604545,
+      34.013875
+    ]
+  },
+  {
+    "name": "Twenty-Eighth Street Elementary School",
+    "coordinate": [
+      -118.26165,
+      34.0190988
+    ]
+  },
+  {
+    "name": "Dolores Huerta Elementary School",
+    "coordinate": [
+      -118.2688648,
+      34.0195502
+    ]
+  },
+  {
+    "name": "John Adams Middle School",
+    "coordinate": [
+      -118.2714166,
+      34.0229332
+    ]
+  },
+  {
+    "name": "West Adams Preparatory High School",
+    "coordinate": [
+      -118.2898991,
+      34.0387512
+    ]
+  },
+  {
+    "name": "Magnolia Elementary School",
+    "coordinate": [
+      -118.2874532,
+      34.0434566
+    ]
+  },
+  {
+    "name": "Robert F. Kennedy Community Schools",
+    "coordinate": [
+      -118.2970927,
+      34.0597469
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.2952853,
+      34.0499991
+    ]
+  },
+  {
+    "name": "Los Angeles Elementary School",
+    "coordinate": [
+      -118.3061976,
+      34.0481511
+    ]
+  },
+  {
+    "name": "Solano Elementary School",
+    "coordinate": [
+      -118.2322372,
+      34.0760778
+    ]
+  },
+  {
+    "name": "Albion Elementary School",
+    "coordinate": [
+      -118.2203053,
+      34.0691962
+    ]
+  },
+  {
+    "name": "Gates Elementary School",
+    "coordinate": [
+      -118.2058497,
+      34.0728712
+    ]
+  },
+  {
+    "name": "Griffin Avenue Elementary School",
+    "coordinate": [
+      -118.212332,
+      34.0683495
+    ]
+  },
+  {
+    "name": "Sheridan Street Elementary School",
+    "coordinate": [
+      -118.2080146,
+      34.0494747
+    ]
+  },
+  {
+    "name": "Breed Street Elementary School",
+    "coordinate": [
+      -118.2132084,
+      34.0421226
+    ]
+  },
+  {
+    "name": "Felicitas and Gonzalo Mendez High School",
+    "coordinate": [
+      -118.2258349,
+      34.0482149
+    ]
+  },
+  {
+    "name": "Bridge Street Elementary School",
+    "coordinate": [
+      -118.2171525,
+      34.0528679
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.2173679,
+      34.0446855
+    ]
+  },
+  {
+    "name": "Clifford Street Elementary School",
+    "coordinate": [
+      -118.2581859,
+      34.0890025
+    ]
+  },
+  {
+    "name": "Logan Elementary School",
+    "coordinate": [
+      -118.257557,
+      34.0795714
+    ]
+  },
+  {
+    "name": "Wadsworth Elementary School",
+    "coordinate": [
+      -118.2580507,
+      34.0100486
+    ]
+  },
+  {
+    "name": "Trinity Elementary School",
+    "coordinate": [
+      -118.2690042,
+      34.012374
+    ]
+  },
+  {
+    "name": "South Shores School",
+    "coordinate": [
+      -118.3226846,
+      33.7229613
+    ]
+  },
+  {
+    "name": "Milken Community School (East Campus)",
+    "coordinate": [
+      -118.4724811,
+      34.1268979
+    ]
+  },
+  {
+    "name": "Milken Community Schools",
+    "coordinate": [
+      -118.4784077,
+      34.1262047
+    ]
+  },
+  {
+    "name": "Sierra Canyon Upper School",
+    "coordinate": [
+      -118.5856991,
+      34.2709716
+    ]
+  },
+  {
+    "name": "Sierra Canyon Middle School",
+    "coordinate": [
+      -118.5917929,
+      34.2714688
+    ]
+  },
+  {
+    "name": "Stevenson Middle School",
+    "coordinate": [
+      -118.1938536,
+      34.0270228
+    ]
+  },
+  {
+    "name": "Christopher Dena Elementary School",
+    "coordinate": [
+      -118.2105494,
+      34.0218532
+    ]
+  },
+  {
+    "name": "Lorena Elementary School",
+    "coordinate": [
+      -118.2033747,
+      34.0255411
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.1971328,
+      34.0516427
+    ]
+  },
+  {
+    "name": "Wilson High School",
+    "coordinate": [
+      -118.1860408,
+      34.0687042
+    ]
+  },
+  {
+    "name": "Alain Leroy Locke High School",
+    "coordinate": [
+      -118.2673648,
+      33.9361102
+    ]
+  },
+  {
+    "name": "Gompers Middle School",
+    "coordinate": [
+      -118.2714232,
+      33.9320312
+    ]
+  },
+  {
+    "name": "118th Street Elementary School",
+    "coordinate": [
+      -118.272146,
+      33.9260278
+    ]
+  },
+  {
+    "name": "116th Street Elementary School",
+    "coordinate": [
+      -118.261224,
+      33.928733
+    ]
+  },
+  {
+    "name": "107th Street Elementary School",
+    "coordinate": [
+      -118.2725028,
+      33.9401888
+    ]
+  },
+  {
+    "name": "99th Street Elementary School",
+    "coordinate": [
+      -118.2575892,
+      33.9464272
+    ]
+  },
+  {
+    "name": "South Park Elementary School",
+    "coordinate": [
+      -118.2662674,
+      33.9608743
+    ]
+  },
+  {
+    "name": "Dr. Owen Lloyd Knox Elementary School",
+    "coordinate": [
+      -118.2745793,
+      33.9555326
+    ]
+  },
+  {
+    "name": "Diego Rivera Learning Complex",
+    "coordinate": [
+      -118.2673445,
+      33.9571518
+    ]
+  },
+  {
+    "name": "John C Fremont High School",
+    "coordinate": [
+      -118.2673467,
+      33.9693718
+    ]
+  },
+  {
+    "name": "Seventy-Ninth Street School",
+    "coordinate": [
+      -118.2596737,
+      33.9679529
+    ]
+  },
+  {
+    "name": "Sixty-Sixth Street Elementary School",
+    "coordinate": [
+      -118.267874,
+      33.9797218
+    ]
+  },
+  {
+    "name": "Bethune Middle School",
+    "coordinate": [
+      -118.2761149,
+      33.9782027
+    ]
+  },
+  {
+    "name": "Juanita Tate Elementary School",
+    "coordinate": [
+      -118.2747209,
+      33.9880714
+    ]
+  },
+  {
+    "name": "Hooper Avenue Elementary School",
+    "coordinate": [
+      -118.2532355,
+      33.9965405
+    ]
+  },
+  {
+    "name": "Aurora Elementary School",
+    "coordinate": [
+      -118.257566,
+      33.9946734
+    ]
+  },
+  {
+    "name": "Estrella Elementary School",
+    "coordinate": [
+      -118.2728097,
+      33.9902524
+    ]
+  },
+  {
+    "name": "Los Angeles Academy Middle School",
+    "coordinate": [
+      -118.2636154,
+      33.9904656
+    ]
+  },
+  {
+    "name": "George Washington Carver Middle School",
+    "coordinate": [
+      -118.2605917,
+      34.0028456
+    ]
+  },
+  {
+    "name": "Sally Ride Elementary School",
+    "coordinate": [
+      -118.2572373,
+      34.0023601
+    ]
+  },
+  {
+    "name": "Harmony Elementary School",
+    "coordinate": [
+      -118.2595483,
+      34.0070815
+    ]
+  },
+  {
+    "name": "Ricardo Lizarraga Elementary School",
+    "coordinate": [
+      -118.2668867,
+      34.0106479
+    ]
+  },
+  {
+    "name": "First Street Elementary School",
+    "coordinate": [
+      -118.2044312,
+      34.0403115
+    ]
+  },
+  {
+    "name": "Euclid Avenue Elementary School",
+    "coordinate": [
+      -118.2062241,
+      34.031125
+    ]
+  },
+  {
+    "name": "Malabar Elementary School",
+    "coordinate": [
+      -118.194562,
+      34.0445701
+    ]
+  },
+  {
+    "name": "96th Street Elementary School",
+    "coordinate": [
+      -118.2482999,
+      33.9501989
+    ]
+  },
+  {
+    "name": "Seventy-Fifth Street Elementary School",
+    "coordinate": [
+      -118.2761317,
+      33.9712966
+    ]
+  },
+  {
+    "name": "West Vernon Elementary School",
+    "coordinate": [
+      -118.2797331,
+      34.0047098
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3268351,
+      34.0418629
+    ]
+  },
+  {
+    "name": "Mayberry Street Elementary School",
+    "coordinate": [
+      -118.2648703,
+      34.0839877
+    ]
+  },
+  {
+    "name": "Luther Burbank Middle School",
+    "coordinate": [
+      -118.1822358,
+      34.1184566
+    ]
+  },
+  {
+    "name": "Garvanza Elementary School",
+    "coordinate": [
+      -118.1827972,
+      34.1175725
+    ]
+  },
+  {
+    "name": "Annandale Elementary School",
+    "coordinate": [
+      -118.1866242,
+      34.1287204
+    ]
+  },
+  {
+    "name": "Rockdale Elementary School",
+    "coordinate": [
+      -118.1943131,
+      34.1337912
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.1992971,
+      34.138884
+    ]
+  },
+  {
+    "name": "Monte Vista Elementary School",
+    "coordinate": [
+      -118.1980604,
+      34.1105497
+    ]
+  },
+  {
+    "name": "Loreto Elementary School",
+    "coordinate": [
+      -118.2169028,
+      34.0863965
+    ]
+  },
+  {
+    "name": "Nightingale Middle School",
+    "coordinate": [
+      -118.219268,
+      34.0876874
+    ]
+  },
+  {
+    "name": "Colburn School",
+    "coordinate": [
+      -118.24968,
+      34.0538456
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4144732,
+      34.2438319
+    ]
+  },
+  {
+    "name": "Young Oak Kim Academy",
+    "coordinate": [
+      -118.290765,
+      34.0630854
+    ]
+  },
+  {
+    "name": "Saint Turibius School",
+    "coordinate": [
+      -118.2490071,
+      34.0271505
+    ]
+  },
+  {
+    "name": "Brockton Avenue Elementary School",
+    "coordinate": [
+      -118.4628652,
+      34.044104
+    ]
+  },
+  {
+    "name": "David Saperstein Middle School of Milken Community High School",
+    "coordinate": [
+      -118.4797433,
+      34.1284506
+    ]
+  },
+  {
+    "name": "Ribet Academy College Preparatory School",
+    "coordinate": [
+      -118.2427605,
+      34.1129362
+    ]
+  },
+  {
+    "name": "Sunny Brae Avenue Elementary School",
+    "coordinate": [
+      -118.5821313,
+      34.2127877
+    ]
+  },
+  {
+    "name": "Sutter Middle School",
+    "coordinate": [
+      -118.5694846,
+      34.2029555
+    ]
+  },
+  {
+    "name": "Crenshaw Senior High School",
+    "coordinate": [
+      -118.3276213,
+      33.9965774
+    ]
+  },
+  {
+    "name": "Audubon Middle School",
+    "coordinate": [
+      -118.3283737,
+      34.009652
+    ]
+  },
+  {
+    "name": "Forty-Second Street Elementary School",
+    "coordinate": [
+      -118.3220136,
+      34.006339
+    ]
+  },
+  {
+    "name": "Sixty-Eighth Street Elementary School",
+    "coordinate": [
+      -118.2843414,
+      33.9771943
+    ]
+  },
+  {
+    "name": "Sixty-First Street Elementary School",
+    "coordinate": [
+      -118.2817493,
+      33.9843812
+    ]
+  },
+  {
+    "name": "Fifty-Second Street Elementary School",
+    "coordinate": [
+      -118.2884771,
+      33.9958619
+    ]
+  },
+  {
+    "name": "Western Elementary School",
+    "coordinate": [
+      -118.3072835,
+      33.9937123
+    ]
+  },
+  {
+    "name": "Fifty-Ninth Street Elementary School",
+    "coordinate": [
+      -118.320126,
+      33.9863892
+    ]
+  },
+  {
+    "name": "Angeles Mesa Elementary School",
+    "coordinate": [
+      -118.3219763,
+      33.9960501
+    ]
+  },
+  {
+    "name": "Tom Bradley Environmental Science And Humanities Charter Magnet School",
+    "coordinate": [
+      -118.3228757,
+      34.0153793
+    ]
+  },
+  {
+    "name": "Sixth Avenue Elementary School",
+    "coordinate": [
+      -118.3241943,
+      34.0266169
+    ]
+  },
+  {
+    "name": "109th Street Elementary School",
+    "coordinate": [
+      -118.2619117,
+      33.9368633
+    ]
+  },
+  {
+    "name": "Grant Elementary School",
+    "coordinate": [
+      -118.3125503,
+      34.0999051
+    ]
+  },
+  {
+    "name": "Figueroa Elementary School",
+    "coordinate": [
+      -118.2837526,
+      33.9343227
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.2881506,
+      33.9514521
+    ]
+  },
+  {
+    "name": "Manchester Avenue Elementary School",
+    "coordinate": [
+      -118.28583,
+      33.9593491
+    ]
+  },
+  {
+    "name": "Charles W. Barrett Elementary School",
+    "coordinate": [
+      -118.281087,
+      33.9482673
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.2892734,
+      33.969273
+    ]
+  },
+  {
+    "name": "Raymond Avenue Elementary School",
+    "coordinate": [
+      -118.2992072,
+      33.9716468
+    ]
+  },
+  {
+    "name": "Muir Middle School",
+    "coordinate": [
+      -118.2930012,
+      33.9866934
+    ]
+  },
+  {
+    "name": "Budlong Elementary School",
+    "coordinate": [
+      -118.2951015,
+      33.9866909
+    ]
+  },
+  {
+    "name": "Augustus F. Hawkins High School",
+    "coordinate": [
+      -118.2881855,
+      33.9871572
+    ]
+  },
+  {
+    "name": "The Accelerated Schools",
+    "coordinate": [
+      -118.273395,
+      34.010245
+    ]
+  },
+  {
+    "name": "Wonderland Elementary School",
+    "coordinate": [
+      -118.3799578,
+      34.1141117
+    ]
+  },
+  {
+    "name": "Saint Sebastian School",
+    "coordinate": [
+      -118.4552594,
+      34.0469203
+    ]
+  },
+  {
+    "name": "Erwin Elementary School",
+    "coordinate": [
+      -118.4247208,
+      34.1821448
+    ]
+  },
+  {
+    "name": "Van Nuys Middle School",
+    "coordinate": [
+      -118.4519959,
+      34.1689335
+    ]
+  },
+  {
+    "name": "Beethoven Street Elementary School",
+    "coordinate": [
+      -118.4442398,
+      34.0019509
+    ]
+  },
+  {
+    "name": "Mark Twain Middle School",
+    "coordinate": [
+      -118.4466755,
+      34.0006645
+    ]
+  },
+  {
+    "name": "Venice High School",
+    "coordinate": [
+      -118.4435043,
+      33.9970638
+    ]
+  },
+  {
+    "name": "Palisades Charter Elementary School",
+    "coordinate": [
+      -118.526898,
+      34.0456316
+    ]
+  },
+  {
+    "name": "Brentwood School East Campus",
+    "coordinate": [
+      -118.4688278,
+      34.0669049
+    ]
+  },
+  {
+    "name": "Carpenter Elementary School",
+    "coordinate": [
+      -118.3929956,
+      34.1410086
+    ]
+  },
+  {
+    "name": "Alexander Hamilton High School",
+    "coordinate": [
+      -118.3916457,
+      34.0341627
+    ]
+  },
+  {
+    "name": "Walter Reed Middle School",
+    "coordinate": [
+      -118.3866153,
+      34.1525791
+    ]
+  },
+  {
+    "name": "Susan Miller Dorsey Senior High School",
+    "coordinate": [
+      -118.3477789,
+      34.0229182
+    ]
+  },
+  {
+    "name": "32nd Street School/USC Magnet",
+    "coordinate": [
+      -118.2826554,
+      34.0241579
+    ]
+  },
+  {
+    "name": "Valley Academy of Arts and Sciences",
+    "coordinate": [
+      -118.5035028,
+      34.2599923
+    ]
+  },
+  {
+    "name": "Mayall Street Elementary School",
+    "coordinate": [
+      -118.4958282,
+      34.2547795
+    ]
+  },
+  {
+    "name": "Balboa Elementary School",
+    "coordinate": [
+      -118.5032095,
+      34.2479097
+    ]
+  },
+  {
+    "name": "Porter Middle School",
+    "coordinate": [
+      -118.4799213,
+      34.2623639
+    ]
+  },
+  {
+    "name": "Fairfax Senior High School",
+    "coordinate": [
+      -118.359916,
+      34.0819929
+    ]
+  },
+  {
+    "name": "Los Feliz Elementary School",
+    "coordinate": [
+      -118.2928476,
+      34.1025955
+    ]
+  },
+  {
+    "name": "Saint Bernard High School",
+    "coordinate": [
+      -118.4330083,
+      33.9543136
+    ]
+  },
+  {
+    "name": "Eagle Rock High School",
+    "coordinate": [
+      -118.2053409,
+      34.1315763
+    ]
+  },
+  {
+    "name": "Monlux Elementary School",
+    "coordinate": [
+      -118.4099809,
+      34.181689
+    ]
+  },
+  {
+    "name": "Sun Valley Middle School",
+    "coordinate": [
+      -118.3763002,
+      34.2035166
+    ]
+  },
+  {
+    "name": "Ulysses S. Grant High School",
+    "coordinate": [
+      -118.4163109,
+      34.1775162
+    ]
+  },
+  {
+    "name": "Louis Armstrong Middle School",
+    "coordinate": [
+      -118.4285111,
+      34.1635265
+    ]
+  },
+  {
+    "name": "Will Rogers Continuation School",
+    "coordinate": [
+      -118.4539637,
+      34.1878735
+    ]
+  },
+  {
+    "name": "Bassett Elementary School",
+    "coordinate": [
+      -118.4776653,
+      34.195272
+    ]
+  },
+  {
+    "name": "Argo Navis School",
+    "coordinate": [
+      -118.4187068,
+      33.9775989
+    ]
+  },
+  {
+    "name": "Playa Del Rey Elementary School",
+    "coordinate": [
+      -118.4096984,
+      33.9828995
+    ]
+  },
+  {
+    "name": "North Hollywood High School",
+    "coordinate": [
+      -118.3898136,
+      34.1666581
+    ]
+  },
+  {
+    "name": "Bellingham Elementary School",
+    "coordinate": [
+      -118.3978908,
+      34.1928149
+    ]
+  },
+  {
+    "name": "President Elementary School",
+    "coordinate": [
+      -118.3021758,
+      33.8049256
+    ]
+  },
+  {
+    "name": "Nathaniel Narbonne High School",
+    "coordinate": [
+      -118.3054018,
+      33.8029607
+    ]
+  },
+  {
+    "name": "Anchorage Street School",
+    "coordinate": [
+      -118.4643896,
+      33.9792434
+    ]
+  },
+  {
+    "name": "Overland Elementary School",
+    "coordinate": [
+      -118.4208607,
+      34.0381857
+    ]
+  },
+  {
+    "name": "Notre Dame High School",
+    "coordinate": [
+      -118.4290368,
+      34.1585761
+    ]
+  },
+  {
+    "name": "Sherman Oaks Elementary Charter School",
+    "coordinate": [
+      -118.4551384,
+      34.1500004
+    ]
+  },
+  {
+    "name": "Immaculate Heart High School and Middle School",
+    "coordinate": [
+      -118.3104171,
+      34.1061311
+    ]
+  },
+  {
+    "name": "Holmes Elementary School",
+    "coordinate": [
+      -118.2402407,
+      33.9958395
+    ]
+  },
+  {
+    "name": "Dr. Sammy Lee Medical and Health Sciences Magnet Elementary School",
+    "coordinate": [
+      -118.2888366,
+      34.0740026
+    ]
+  },
+  {
+    "name": "Ann Street Elementary School",
+    "coordinate": [
+      -118.2306077,
+      34.0645485
+    ]
+  },
+  {
+    "name": "Aggeler High School",
+    "coordinate": [
+      -118.592719,
+      34.2422185
+    ]
+  },
+  {
+    "name": "Aldama Elementary School",
+    "coordinate": [
+      -118.206461,
+      34.1102869
+    ]
+  },
+  {
+    "name": "All Saints School",
+    "coordinate": [
+      -118.1720161,
+      34.0858432
+    ]
+  },
+  {
+    "name": "Alta Loma Elementary School",
+    "coordinate": [
+      -118.3400559,
+      34.0430891
+    ]
+  },
+  {
+    "name": "Apperson Elementary School",
+    "coordinate": [
+      -118.3072971,
+      34.2551709
+    ]
+  },
+  {
+    "name": "Arlington Heights Elementary School",
+    "coordinate": [
+      -118.3247982,
+      34.0408448
+    ]
+  },
+  {
+    "name": "Arminta Elementary School",
+    "coordinate": [
+      -118.3825803,
+      34.2152821
+    ]
+  },
+  {
+    "name": "Art Center School",
+    "coordinate": [
+      -118.3361878,
+      34.0694546
+    ]
+  },
+  {
+    "name": "Ascension School",
+    "coordinate": [
+      -118.2828355,
+      33.9332724
+    ]
+  },
+  {
+    "name": "Assumption School",
+    "coordinate": [
+      -118.19785,
+      34.047234
+    ]
+  },
+  {
+    "name": "Bellagio Newcomer Center",
+    "coordinate": [
+      -118.462462,
+      34.0821132
+    ]
+  },
+  {
+    "name": "Sal Castro Middle School",
+    "coordinate": [
+      -118.2625745,
+      34.0627892
+    ]
+  },
+  {
+    "name": "Bernedo Middle School",
+    "coordinate": [
+      -118.2942418,
+      34.0497338
+    ]
+  },
+  {
+    "name": "Harte Preparatory Intermediate School",
+    "coordinate": [
+      -118.287296,
+      33.9514036
+    ]
+  },
+  {
+    "name": "Buckley High School",
+    "coordinate": [
+      -118.4320254,
+      34.1525063
+    ]
+  },
+  {
+    "name": "Burbank Elementary School",
+    "coordinate": [
+      -118.3995246,
+      34.1708391
+    ]
+  },
+  {
+    "name": "Burmar School",
+    "coordinate": [
+      -118.4928609,
+      34.1586169
+    ]
+  },
+  {
+    "name": "Burnside Avenue School",
+    "coordinate": [
+      -118.3556324,
+      34.046122
+    ]
+  },
+  {
+    "name": "Burton Street Elementary School",
+    "coordinate": [
+      -118.4415114,
+      34.2196221
+    ]
+  },
+  {
+    "name": "Bushnell Way Elementary School",
+    "coordinate": [
+      -118.1886834,
+      34.1027871
+    ]
+  },
+  {
+    "name": "Byrd Middle School",
+    "coordinate": [
+      -118.3973034,
+      34.2358368
+    ]
+  },
+  {
+    "name": "Cahuenga Elementary School",
+    "coordinate": [
+      -118.3053535,
+      34.0705661
+    ]
+  },
+  {
+    "name": "California School",
+    "coordinate": [
+      -118.4675825,
+      34.1650057
+    ]
+  },
+  {
+    "name": "Calvary School",
+    "coordinate": [
+      -118.437027,
+      34.2305593
+    ]
+  },
+  {
+    "name": "Camellia Elementary School",
+    "coordinate": [
+      -118.3828579,
+      34.2061157
+    ]
+  },
+  {
+    "name": "Castelar Elementary School",
+    "coordinate": [
+      -118.2399896,
+      34.064243
+    ]
+  },
+  {
+    "name": "Cathedral Chapel School",
+    "coordinate": [
+      -118.3480679,
+      34.0607833
+    ]
+  },
+  {
+    "name": "Chandler Elementary School",
+    "coordinate": [
+      -118.4390964,
+      34.1657811
+    ]
+  },
+  {
+    "name": "Chase Elementary School",
+    "coordinate": [
+      -118.4397316,
+      34.2265497
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5856432,
+      34.2541698
+    ]
+  },
+  {
+    "name": "Armenian Evangelical School",
+    "coordinate": [
+      -118.4239697,
+      34.1566729
+    ]
+  },
+  {
+    "name": "Colfax Elementary School",
+    "coordinate": [
+      -118.3890748,
+      34.1607643
+    ]
+  },
+  {
+    "name": "Commonwealth Elementary School",
+    "coordinate": [
+      -118.2859085,
+      34.0694552
+    ]
+  },
+  {
+    "name": "Bridges Academy",
+    "coordinate": [
+      -118.3948018,
+      34.1416736
+    ]
+  },
+  {
+    "name": "Cutler Academy",
+    "coordinate": [
+      -118.2897975,
+      34.0691775
+    ]
+  },
+  {
+    "name": "Delevan Drive Elementary School",
+    "coordinate": [
+      -118.2270831,
+      34.1280376
+    ]
+  },
+  {
+    "name": "Divine Saviour School",
+    "coordinate": [
+      -118.222573,
+      34.0883435
+    ]
+  },
+  {
+    "name": "Dolores Mission School",
+    "coordinate": [
+      -118.2203507,
+      34.0447343
+    ]
+  },
+  {
+    "name": "The John Thomas Dye School",
+    "coordinate": [
+      -118.4634176,
+      34.0874621
+    ]
+  },
+  {
+    "name": "Egremont School",
+    "coordinate": [
+      -118.5114729,
+      34.1705609
+    ]
+  },
+  {
+    "name": "Elysian Heights Elementary School",
+    "coordinate": [
+      -118.2495187,
+      34.0888992
+    ]
+  },
+  {
+    "name": "Westchester-Emerson Community Adult School",
+    "coordinate": [
+      -118.4038398,
+      33.9567542
+    ]
+  },
+  {
+    "name": "Fernangeles Elementary School",
+    "coordinate": [
+      -118.3953588,
+      34.2311148
+    ]
+  },
+  {
+    "name": "First Lutheran School",
+    "coordinate": [
+      -118.3998,
+      34.0241778
+    ]
+  },
+  {
+    "name": "Fletcher Drive Elementary School",
+    "coordinate": [
+      -118.2403519,
+      34.1177867
+    ]
+  },
+  {
+    "name": "Foshay Learning Center",
+    "coordinate": [
+      -118.3070196,
+      34.0189016
+    ]
+  },
+  {
+    "name": "Fries Elementary School",
+    "coordinate": [
+      -118.2659045,
+      33.7886289
+    ]
+  },
+  {
+    "name": "Garden Grove Avenue School",
+    "coordinate": [
+      -118.5292518,
+      34.2052822
+    ]
+  },
+  {
+    "name": "Gardena Elementary School",
+    "coordinate": [
+      -118.2867395,
+      33.8822381
+    ]
+  },
+  {
+    "name": "Glenfeliz Boulevard Elementary School",
+    "coordinate": [
+      -118.2678529,
+      34.1225086
+    ]
+  },
+  {
+    "name": "Gravois Avenue School",
+    "coordinate": [
+      -118.165904,
+      34.069455
+    ]
+  },
+  {
+    "name": "Haddon Elementary School",
+    "coordinate": [
+      -118.4215402,
+      34.2538912
+    ]
+  },
+  {
+    "name": "Hancock Park Elementary School",
+    "coordinate": [
+      -118.3609107,
+      34.0694543
+    ]
+  },
+  {
+    "name": "Harbor City Christian School",
+    "coordinate": [
+      -118.2900717,
+      33.7922396
+    ]
+  },
+  {
+    "name": "Harbor City Elementary School",
+    "coordinate": [
+      -118.3035423,
+      33.7930637
+    ]
+  },
+  {
+    "name": "Hesby Street School",
+    "coordinate": [
+      -118.4734159,
+      34.1616725
+    ]
+  },
+  {
+    "name": "Hillside Elementary School",
+    "coordinate": [
+      -118.212573,
+      34.085288
+    ]
+  },
+  {
+    "name": "Hollywood Senior High School",
+    "coordinate": [
+      -118.3400772,
+      34.0988979
+    ]
+  },
+  {
+    "name": "Holy Cross School",
+    "coordinate": [
+      -118.2742377,
+      33.9998461
+    ]
+  },
+  {
+    "name": "Holy Spirit School",
+    "coordinate": [
+      -118.3550769,
+      34.0475109
+    ]
+  },
+  {
+    "name": "Holy Trinity School",
+    "coordinate": [
+      -118.3034047,
+      33.7444625
+    ]
+  },
+  {
+    "name": "Holy Trinity School",
+    "coordinate": [
+      -118.2611861,
+      34.1205644
+    ]
+  },
+  {
+    "name": "Hyde Park Elementary School",
+    "coordinate": [
+      -118.3272974,
+      33.9800135
+    ]
+  },
+  {
+    "name": "Immaculate Conception School",
+    "coordinate": [
+      -118.2712286,
+      34.050923
+    ]
+  },
+  {
+    "name": "Irving Middle School",
+    "coordinate": [
+      -118.2409075,
+      34.1163979
+    ]
+  },
+  {
+    "name": "John A Sutter Junior High School",
+    "coordinate": [
+      -118.5704245,
+      34.2031088
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4584598,
+      34.1678294
+    ]
+  },
+  {
+    "name": "Kittridge Elementary School",
+    "coordinate": [
+      -118.4303594,
+      34.1908383
+    ]
+  },
+  {
+    "name": "Lasuen High School",
+    "coordinate": [
+      -118.3109049,
+      33.7247408
+    ]
+  },
+  {
+    "name": "Light and Life School",
+    "coordinate": [
+      -118.4384162,
+      34.3063896
+    ]
+  },
+  {
+    "name": "Los Angeles College Aircraft School",
+    "coordinate": [
+      -118.3956319,
+      33.9477908
+    ]
+  },
+  {
+    "name": "Charles Leroy Lowman Special Education Center",
+    "coordinate": [
+      -118.4131368,
+      34.2066712
+    ]
+  },
+  {
+    "name": "Loyola University",
+    "coordinate": [
+      -118.2711857,
+      34.0491786
+    ]
+  },
+  {
+    "name": "Madison Middle School",
+    "coordinate": [
+      -118.4172544,
+      34.1963235
+    ]
+  },
+  {
+    "name": "Maier High School",
+    "coordinate": [
+      -118.3261138,
+      33.9768638
+    ]
+  },
+  {
+    "name": "Malabar Elementary School",
+    "coordinate": [
+      -118.1944023,
+      34.0444832
+    ]
+  },
+  {
+    "name": "Manchester School",
+    "coordinate": [
+      -118.2778515,
+      33.9616814
+    ]
+  },
+  {
+    "name": "Mary Immaculate School",
+    "coordinate": [
+      -118.4345273,
+      34.2588915
+    ]
+  },
+  {
+    "name": "Maryknoll School",
+    "coordinate": [
+      -118.2353941,
+      34.0469832
+    ]
+  },
+  {
+    "name": "Marymount Junior School",
+    "coordinate": [
+      -118.4753583,
+      34.06112
+    ]
+  },
+  {
+    "name": "Melrose Elementary School",
+    "coordinate": [
+      -118.3447993,
+      34.0841762
+    ]
+  },
+  {
+    "name": "Metropolitan Continuation High School",
+    "coordinate": [
+      -118.2342399,
+      34.0341794
+    ]
+  },
+  {
+    "name": "Montague Elementary School",
+    "coordinate": [
+      -118.4154189,
+      34.2442707
+    ]
+  },
+  {
+    "name": "Mother of Good Counsel School",
+    "coordinate": [
+      -118.2909091,
+      34.1091757
+    ]
+  },
+  {
+    "name": "Mother of Sorrows School",
+    "coordinate": [
+      -118.2742402,
+      33.9575148
+    ]
+  },
+  {
+    "name": "Mount Gleason Middle School",
+    "coordinate": [
+      -118.3028556,
+      34.2688911
+    ]
+  },
+  {
+    "name": "Mount Saint Mary's College - Chalon Campus",
+    "coordinate": [
+      -118.4823105,
+      34.0852966
+    ]
+  },
+  {
+    "name": "Cochran Middle School",
+    "coordinate": [
+      -118.3264649,
+      34.0419559
+    ]
+  },
+  {
+    "name": "Mount Washington Elementary School",
+    "coordinate": [
+      -118.2150733,
+      34.1052872
+    ]
+  },
+  {
+    "name": "Mountain View Elementary School",
+    "coordinate": [
+      -118.2725766,
+      34.2486141
+    ]
+  },
+  {
+    "name": "National Schools",
+    "coordinate": [
+      -118.2820189,
+      34.0105691
+    ]
+  },
+  {
+    "name": "Nativity School",
+    "coordinate": [
+      -118.29063,
+      33.9905695
+    ]
+  },
+  {
+    "name": "Nazareth House for Boys",
+    "coordinate": [
+      -118.4653601,
+      34.1655613
+    ]
+  },
+  {
+    "name": "New Horizons Center",
+    "coordinate": [
+      -118.4756396,
+      34.2291704
+    ]
+  },
+  {
+    "name": "Ninety-Seventh Street Children's Center",
+    "coordinate": [
+      -118.2816815,
+      33.948929
+    ]
+  },
+  {
+    "name": "Normont Elementary School",
+    "coordinate": [
+      -118.293282,
+      33.7951262
+    ]
+  },
+  {
+    "name": "Oakwood School",
+    "coordinate": [
+      -118.3757654,
+      34.1497464
+    ]
+  },
+  {
+    "name": "Olive View School",
+    "coordinate": [
+      -118.436471,
+      34.3200002
+    ]
+  },
+  {
+    "name": "Osceola Elementary School",
+    "coordinate": [
+      -118.4556391,
+      34.290557
+    ]
+  },
+  {
+    "name": "Our Lady of the Angels School",
+    "coordinate": [
+      -118.3453546,
+      34.0700101
+    ]
+  },
+  {
+    "name": "Our Lady of the Holy Rosary School",
+    "coordinate": [
+      -118.3695242,
+      34.2127822
+    ]
+  },
+  {
+    "name": "Our Lady of the Valley School",
+    "coordinate": [
+      -118.6072309,
+      34.19982
+    ]
+  },
+  {
+    "name": "Our Lady of Loretto High School",
+    "coordinate": [
+      -118.2703524,
+      34.0686221
+    ]
+  },
+  {
+    "name": "Our Lady of Loretto School (former)",
+    "coordinate": [
+      -118.2636856,
+      34.0669556
+    ]
+  },
+  {
+    "name": "Our Lady of Lourdes School",
+    "coordinate": [
+      -118.292479,
+      34.2562986
+    ]
+  },
+  {
+    "name": "Our Lady Help of Christians School",
+    "coordinate": [
+      -118.2172593,
+      34.0673037
+    ]
+  },
+  {
+    "name": "Our Saviors School",
+    "coordinate": [
+      -118.493974,
+      34.2722243
+    ]
+  },
+  {
+    "name": "Oxnard Elementary School",
+    "coordinate": [
+      -118.3689682,
+      34.1777835
+    ]
+  },
+  {
+    "name": "Pacific States University",
+    "coordinate": [
+      -118.2985065,
+      34.0613171
+    ]
+  },
+  {
+    "name": "Pacoima Middle School",
+    "coordinate": [
+      -118.4248047,
+      34.2497252
+    ]
+  },
+  {
+    "name": "Panorama Baptist School",
+    "coordinate": [
+      -118.4364902,
+      34.2294258
+    ]
+  },
+  {
+    "name": "Park Western Elementary School",
+    "coordinate": [
+      -118.304238,
+      33.7527957
+    ]
+  },
+  {
+    "name": "Plainview Elementary School",
+    "coordinate": [
+      -118.298411,
+      34.2655579
+    ]
+  },
+  {
+    "name": "Precious Blood School",
+    "coordinate": [
+      -118.2825751,
+      34.0675109
+    ]
+  },
+  {
+    "name": "Ranchito Elementary School",
+    "coordinate": [
+      -118.4338295,
+      34.2151649
+    ]
+  },
+  {
+    "name": "Resurrection School",
+    "coordinate": [
+      -118.2046752,
+      34.0222493
+    ]
+  },
+  {
+    "name": "Rio Vista Elementary School",
+    "coordinate": [
+      -118.3678565,
+      34.1477847
+    ]
+  },
+  {
+    "name": "Roscoe Elementary School",
+    "coordinate": [
+      -118.3667464,
+      34.2161154
+    ]
+  },
+  {
+    "name": "Sacred Heart High School",
+    "coordinate": [
+      -118.2134062,
+      34.0700109
+    ]
+  },
+  {
+    "name": "Saint Augustine School",
+    "coordinate": [
+      -118.400036,
+      34.0217743
+    ]
+  },
+  {
+    "name": "Saint Bridget of Sweden School",
+    "coordinate": [
+      -118.4976494,
+      34.2001498
+    ]
+  },
+  {
+    "name": "Saint Brigid School",
+    "coordinate": [
+      -118.3084083,
+      33.9950136
+    ]
+  },
+  {
+    "name": "Saint Casimir School",
+    "coordinate": [
+      -118.2752055,
+      34.1078048
+    ]
+  },
+  {
+    "name": "Saint Cecilia School",
+    "coordinate": [
+      -118.2995193,
+      34.0064023
+    ]
+  },
+  {
+    "name": "Saint Columbkille School",
+    "coordinate": [
+      -118.2754341,
+      33.9816926
+    ]
+  },
+  {
+    "name": "Saint Cyril School",
+    "coordinate": [
+      -118.4739713,
+      34.1538949
+    ]
+  },
+  {
+    "name": "Saint Elisabeth School",
+    "coordinate": [
+      -118.4528602,
+      34.191116
+    ]
+  },
+  {
+    "name": "Saint Francis of Assisi School",
+    "coordinate": [
+      -118.2759084,
+      34.09001
+    ]
+  },
+  {
+    "name": "Saint Genevieve High School",
+    "coordinate": [
+      -118.4389714,
+      34.2219483
+    ]
+  },
+  {
+    "name": "Saint Gregory School",
+    "coordinate": [
+      -118.3203701,
+      34.0552582
+    ]
+  },
+  {
+    "name": "Saint Ignatius of Loyola Catholic School",
+    "coordinate": [
+      -118.1908635,
+      34.1138237
+    ]
+  },
+  {
+    "name": "Saint Jane Frances School",
+    "coordinate": [
+      -118.415682,
+      34.1874316
+    ]
+  },
+  {
+    "name": "Saint Johns School",
+    "coordinate": [
+      -118.3325754,
+      33.9850134
+    ]
+  },
+  {
+    "name": "Saint Marks School",
+    "coordinate": [
+      -118.4534119,
+      33.9914002
+    ]
+  },
+  {
+    "name": "Saint Martin of Tours School",
+    "coordinate": [
+      -118.473809,
+      34.0624021
+    ]
+  },
+  {
+    "name": "Saint Marys School",
+    "coordinate": [
+      -118.2153505,
+      34.0416789
+    ]
+  },
+  {
+    "name": "Saint Odilias School",
+    "coordinate": [
+      -118.2517401,
+      33.9944589
+    ]
+  },
+  {
+    "name": "Saint Patrick School",
+    "coordinate": [
+      -118.2578516,
+      34.0125138
+    ]
+  },
+  {
+    "name": "Saint Patrick School",
+    "coordinate": [
+      -118.3628568,
+      34.1825056
+    ]
+  },
+  {
+    "name": "Saint Teresa of Avila School",
+    "coordinate": [
+      -118.259519,
+      34.0919545
+    ]
+  },
+  {
+    "name": "Saint Timothy School",
+    "coordinate": [
+      -118.4186059,
+      34.0457679
+    ]
+  },
+  {
+    "name": "California State University, Northridge",
+    "coordinate": [
+      -118.529324,
+      34.2389212
+    ]
+  },
+  {
+    "name": "School for Cerebral Palsied Children",
+    "coordinate": [
+      -118.1721594,
+      34.0628851
+    ]
+  },
+  {
+    "name": "Seminary of Our Lady Queen of the Angels",
+    "coordinate": [
+      -118.4595282,
+      34.2741687
+    ]
+  },
+  {
+    "name": "Crescenta Valley Adventist School",
+    "coordinate": [
+      -118.267854,
+      34.233337
+    ]
+  },
+  {
+    "name": "Sharp Elementary School",
+    "coordinate": [
+      -118.4325828,
+      34.2525029
+    ]
+  },
+  {
+    "name": "Shirley Elementary School",
+    "coordinate": [
+      -118.5573611,
+      34.1967806
+    ]
+  },
+  {
+    "name": "Shoemaker School",
+    "coordinate": [
+      -118.3095159,
+      33.740296
+    ]
+  },
+  {
+    "name": "Short Elementary School",
+    "coordinate": [
+      -118.4319857,
+      33.9900912
+    ]
+  },
+  {
+    "name": "Sierra Park Elementary School",
+    "coordinate": [
+      -118.1689687,
+      34.0822355
+    ]
+  },
+  {
+    "name": "Stonehurst Elementary School",
+    "coordinate": [
+      -118.3703581,
+      34.2491697
+    ]
+  },
+  {
+    "name": "Strathern Elementary School",
+    "coordinate": [
+      -118.4003587,
+      34.2147265
+    ]
+  },
+  {
+    "name": "Talpa School",
+    "coordinate": [
+      -118.2050846,
+      34.0368949
+    ]
+  },
+  {
+    "name": "Theodore Roosevelt School",
+    "coordinate": [
+      -118.453211,
+      33.9899859
+    ]
+  },
+  {
+    "name": "Toland Way Elementary School",
+    "coordinate": [
+      -118.217246,
+      34.1211511
+    ]
+  },
+  {
+    "name": "Toluca Lake Elementary School",
+    "coordinate": [
+      -118.3610361,
+      34.1592927
+    ]
+  },
+  {
+    "name": "Transfiguration School",
+    "coordinate": [
+      -118.3209088,
+      34.0116795
+    ]
+  },
+  {
+    "name": "Union Elementary School",
+    "coordinate": [
+      -118.2667412,
+      34.0636224
+    ]
+  },
+  {
+    "name": "Valley School",
+    "coordinate": [
+      -118.475639,
+      34.2008378
+    ]
+  },
+  {
+    "name": "Vena Elementary School",
+    "coordinate": [
+      -118.4211933,
+      34.2400033
+    ]
+  },
+  {
+    "name": "Village Christian School",
+    "coordinate": [
+      -118.3556351,
+      34.2302815
+    ]
+  },
+  {
+    "name": "Vinedale Elementary School",
+    "coordinate": [
+      -118.3523017,
+      34.2338925
+    ]
+  },
+  {
+    "name": "Visitation Elementary School",
+    "coordinate": [
+      -118.4040575,
+      33.9585759
+    ]
+  },
+  {
+    "name": "West Coast Seminary",
+    "coordinate": [
+      -118.3714682,
+      34.1722281
+    ]
+  },
+  {
+    "name": "Wilton Place Elementary School",
+    "coordinate": [
+      -118.3145203,
+      34.0583443
+    ]
+  },
+  {
+    "name": "Yorkdale Elementary School",
+    "coordinate": [
+      -118.1942393,
+      34.1208419
+    ]
+  },
+  {
+    "name": "Second Street Elementary School",
+    "coordinate": [
+      -118.2173607,
+      34.044925
+    ]
+  },
+  {
+    "name": "Annandale Elementary School",
+    "coordinate": [
+      -118.1869683,
+      34.1286409
+    ]
+  },
+  {
+    "name": "Dahlia Heights Elementary School",
+    "coordinate": [
+      -118.1992396,
+      34.1386189
+    ]
+  },
+  {
+    "name": "Queen Anne Elementary School",
+    "coordinate": [
+      -118.3308661,
+      34.0511898
+    ]
+  },
+  {
+    "name": "Southwestern University School of Law",
+    "coordinate": [
+      -118.2895821,
+      34.0606083
+    ]
+  },
+  {
+    "name": "Whittier School of Law",
+    "coordinate": [
+      -118.3366087,
+      34.0694714
+    ]
+  },
+  {
+    "name": "American Academy of Dramatic Arts",
+    "coordinate": [
+      -118.3437724,
+      34.0951606
+    ]
+  },
+  {
+    "name": "Miller Career and Transition Center",
+    "coordinate": [
+      -118.5482676,
+      34.2201126
+    ]
+  },
+  {
+    "name": "Broad Avenue Elementary School",
+    "coordinate": [
+      -118.262849,
+      33.8005733
+    ]
+  },
+  {
+    "name": "Lockhurst Elementary School",
+    "coordinate": [
+      -118.6469365,
+      34.1834826
+    ]
+  },
+  {
+    "name": "Napa Elementary School",
+    "coordinate": [
+      -118.5467527,
+      34.2258371
+    ]
+  },
+  {
+    "name": "Nevada Avenue Elementary School",
+    "coordinate": [
+      -118.6077778,
+      34.2236111
+    ]
+  },
+  {
+    "name": "Pomelo Elementary School",
+    "coordinate": [
+      -118.6428659,
+      34.2091711
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5389743,
+      34.2036155
+    ]
+  },
+  {
+    "name": "Hill and Dale Nursery and Kindergarten",
+    "coordinate": [
+      -118.5486932,
+      34.0438976
+    ]
+  },
+  {
+    "name": "Avalon Continuation School",
+    "coordinate": [
+      -118.2639602,
+      33.7925178
+    ]
+  },
+  {
+    "name": "Topeka Drive Elementary School",
+    "coordinate": [
+      -118.5628647,
+      34.2483366
+    ]
+  },
+  {
+    "name": "Blythe Elementary School",
+    "coordinate": [
+      -118.5420301,
+      34.213893
+    ]
+  },
+  {
+    "name": "Serrania Elementary School",
+    "coordinate": [
+      -118.5878634,
+      34.1605611
+    ]
+  },
+  {
+    "name": "Brainard Elementary School",
+    "coordinate": [
+      -118.3639691,
+      34.277224
+    ]
+  },
+  {
+    "name": "Welby Elementary School",
+    "coordinate": [
+      -118.638421,
+      34.1916714
+    ]
+  },
+  {
+    "name": "Ferrahian Armenian School",
+    "coordinate": [
+      -118.5181615,
+      34.1675247
+    ]
+  },
+  {
+    "name": "Los Encino School",
+    "coordinate": [
+      -118.5059193,
+      34.1595679
+    ]
+  },
+  {
+    "name": "Valley Beth Shalom Day School",
+    "coordinate": [
+      -118.4786603,
+      34.1561516
+    ]
+  },
+  {
+    "name": "Divine Providence Kindergarten and Day Nursery",
+    "coordinate": [
+      -118.284797,
+      34.0314014
+    ]
+  },
+  {
+    "name": "Hollywood College School of Chiropractic",
+    "coordinate": [
+      -118.2778525,
+      34.0533449
+    ]
+  },
+  {
+    "name": "Mary E Bennett School",
+    "coordinate": [
+      -118.2672968,
+      34.0627891
+    ]
+  },
+  {
+    "name": "Queen of Angels School of Nursing",
+    "coordinate": [
+      -118.269797,
+      34.0752886
+    ]
+  },
+  {
+    "name": "California Childrens College",
+    "coordinate": [
+      -118.325076,
+      34.0439003
+    ]
+  },
+  {
+    "name": "Workmans Circle Education Center",
+    "coordinate": [
+      -118.3850778,
+      34.0502882
+    ]
+  },
+  {
+    "name": "Daniel Murphy High School",
+    "coordinate": [
+      -118.3459102,
+      34.0691768
+    ]
+  },
+  {
+    "name": "Kanner Education Center",
+    "coordinate": [
+      -118.3481326,
+      34.0763987
+    ]
+  },
+  {
+    "name": "Loren Miller School",
+    "coordinate": [
+      -118.288963,
+      33.9694587
+    ]
+  },
+  {
+    "name": "Ascension Lutheran School",
+    "coordinate": [
+      -118.3347977,
+      33.9883466
+    ]
+  },
+  {
+    "name": "Golden Day Nursery School",
+    "coordinate": [
+      -118.3306308,
+      33.9808468
+    ]
+  },
+  {
+    "name": "Saint John the Evangelist School",
+    "coordinate": [
+      -118.3311865,
+      33.9844578
+    ]
+  },
+  {
+    "name": "Faith Lutheran Parish School",
+    "coordinate": [
+      -118.2786847,
+      33.9497371
+    ]
+  },
+  {
+    "name": "Saint Michaels Girls High School",
+    "coordinate": [
+      -118.2945185,
+      33.9597366
+    ]
+  },
+  {
+    "name": "Saint Lawrence of Brandini School",
+    "coordinate": [
+      -118.2456282,
+      33.9452931
+    ]
+  },
+  {
+    "name": "San Miguel Elementary School",
+    "coordinate": [
+      -118.231461,
+      33.9369597
+    ]
+  },
+  {
+    "name": "Light and Life Christian Elementary and Junior High School",
+    "coordinate": [
+      -118.2014612,
+      34.0377901
+    ]
+  },
+  {
+    "name": "Rafu Chuo Gakuen School",
+    "coordinate": [
+      -118.2031279,
+      34.0439009
+    ]
+  },
+  {
+    "name": "East Los Angeles Occupational Center",
+    "coordinate": [
+      -118.2059059,
+      34.0555671
+    ]
+  },
+  {
+    "name": "Evergreen Elementary School",
+    "coordinate": [
+      -118.1967388,
+      34.051956
+    ]
+  },
+  {
+    "name": "Camino Nuevo CHT Middle School",
+    "coordinate": [
+      -118.3050343,
+      34.0627096
+    ]
+  },
+  {
+    "name": "Harte Middle School",
+    "coordinate": [
+      -118.2878516,
+      33.9519591
+    ]
+  },
+  {
+    "name": "Coeur d'Alene Elementary School",
+    "coordinate": [
+      -118.454523,
+      33.9900113
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4992533,
+      34.2275548
+    ]
+  },
+  {
+    "name": "Columbus Avenue Elementary School",
+    "coordinate": [
+      -118.4633822,
+      34.1932884
+    ]
+  },
+  {
+    "name": "Belmont Community Adult School",
+    "coordinate": [
+      -118.2618802,
+      34.0613499
+    ]
+  },
+  {
+    "name": "Academia Semillas del Pueblo Charter School",
+    "coordinate": [
+      -118.1822942,
+      34.0852878
+    ]
+  },
+  {
+    "name": "Accelerated Charter School",
+    "coordinate": [
+      -118.3917453,
+      34.0961197
+    ]
+  },
+  {
+    "name": "Carlson Hospital Home School",
+    "coordinate": [
+      -118.3691392,
+      34.1477637
+    ]
+  },
+  {
+    "name": "Cooper Community Day School",
+    "coordinate": [
+      -118.3006271,
+      33.7652955
+    ]
+  },
+  {
+    "name": "Owens Community Day School",
+    "coordinate": [
+      -118.3200752,
+      33.993069
+    ]
+  },
+  {
+    "name": "West Hollywood Community Day School",
+    "coordinate": [
+      -118.365355,
+      34.0569548
+    ]
+  },
+  {
+    "name": "City of Angels Independent Studies School",
+    "coordinate": [
+      -118.2561851,
+      34.0308462
+    ]
+  },
+  {
+    "name": "Eagle Rock High School Highly Gifted Magnet",
+    "coordinate": [
+      -118.2065873,
+      34.1331673
+    ]
+  },
+  {
+    "name": "Holy Family Grammar School",
+    "coordinate": [
+      -118.2488889,
+      33.7880556
+    ]
+  },
+  {
+    "name": "Rinaldi Adult Center",
+    "coordinate": [
+      -118.5091003,
+      34.2787293
+    ]
+  },
+  {
+    "name": "San Fernando Valley Academy",
+    "coordinate": [
+      -118.5183333,
+      34.2513889
+    ]
+  },
+  {
+    "name": "Messiah Lutheran School",
+    "coordinate": [
+      -118.3961111,
+      34.2188889
+    ]
+  },
+  {
+    "name": "Calvary Baptist School",
+    "coordinate": [
+      -118.4138889,
+      34.2872222
+    ]
+  },
+  {
+    "name": "Saint Joseph The Worker School",
+    "coordinate": [
+      -118.5652778,
+      34.2019444
+    ]
+  },
+  {
+    "name": "Our Lady of Lourdes School",
+    "coordinate": [
+      -118.5352778,
+      34.2469444
+    ]
+  },
+  {
+    "name": "Saint Bernardine's Catholic School",
+    "coordinate": [
+      -118.656944,
+      34.1816667
+    ]
+  },
+  {
+    "name": "Pines Christian School",
+    "coordinate": [
+      -118.3072222,
+      33.7958333
+    ]
+  },
+  {
+    "name": "Redeemer Christian Academy",
+    "coordinate": [
+      -118.41916,
+      34.0306793
+    ]
+  },
+  {
+    "name": "Saint Anastasia School",
+    "coordinate": [
+      -118.4252778,
+      33.9588889
+    ]
+  },
+  {
+    "name": "Westchester Lutheran School",
+    "coordinate": [
+      -118.3958333,
+      33.9697222
+    ]
+  },
+  {
+    "name": "Yeshiva Rav Isacsohn Academy",
+    "coordinate": [
+      -118.3436111,
+      34.0811111
+    ]
+  },
+  {
+    "name": "Yeshiva Ohr Elchonon Chabad West Coast Talmudical Seminary",
+    "coordinate": [
+      -118.3467456,
+      34.0855544
+    ]
+  },
+  {
+    "name": "KIPP Academy of Opportunity",
+    "coordinate": [
+      -118.318055,
+      33.9756443
+    ]
+  },
+  {
+    "name": "East Valley High School",
+    "coordinate": [
+      -118.3711111,
+      34.1705556
+    ]
+  },
+  {
+    "name": "Dongguk Royal University",
+    "coordinate": [
+      -118.2895024,
+      34.0659544
+    ]
+  },
+  {
+    "name": "World Mission University",
+    "coordinate": [
+      -118.2895592,
+      34.0648727
+    ]
+  },
+  {
+    "name": "Everest College",
+    "coordinate": [
+      -118.3897321,
+      34.0326316
+    ]
+  },
+  {
+    "name": "College of Oceaneering",
+    "coordinate": [
+      -118.2636968,
+      33.7668279
+    ]
+  },
+  {
+    "name": "Samra University of Oriental Medicine",
+    "coordinate": [
+      -118.3892744,
+      34.0323856
+    ]
+  },
+  {
+    "name": "West Coast University",
+    "coordinate": [
+      -118.292257,
+      34.0793256
+    ]
+  },
+  {
+    "name": "The King's College and Seminary",
+    "coordinate": [
+      -118.455975,
+      34.2006182
+    ]
+  },
+  {
+    "name": "American Intercontinental University",
+    "coordinate": [
+      -118.4155241,
+      33.9789087
+    ]
+  },
+  {
+    "name": "Westwood College - South Bay",
+    "coordinate": [
+      -118.2898193,
+      33.8515084
+    ]
+  },
+  {
+    "name": "Highland Park Continuation School",
+    "coordinate": [
+      -118.20127,
+      34.11676
+    ]
+  },
+  {
+    "name": "Saint Mary Elementary School",
+    "coordinate": [
+      -118.2152804,
+      34.0417765
+    ]
+  },
+  {
+    "name": "Portola Middle School",
+    "coordinate": [
+      -118.5424125,
+      34.1661926
+    ]
+  },
+  {
+    "name": "School of the Little Flower",
+    "coordinate": [
+      -118.2058679,
+      34.0748988
+    ]
+  },
+  {
+    "name": "Maclay Middle School",
+    "coordinate": [
+      -118.4060877,
+      34.2711889
+    ]
+  },
+  {
+    "name": "Notre Dame Academy",
+    "coordinate": [
+      -118.4193659,
+      34.0337565
+    ]
+  },
+  {
+    "name": "Charnock Road Elementary School",
+    "coordinate": [
+      -118.4202434,
+      34.0179998
+    ]
+  },
+  {
+    "name": "Highland Hall Waldorf School",
+    "coordinate": [
+      -118.5056883,
+      34.2455366
+    ]
+  },
+  {
+    "name": "Tierra del Sol Foundation",
+    "coordinate": [
+      -118.3475612,
+      34.2509685
+    ]
+  },
+  {
+    "name": "Collins Street Elementary School (vacant)",
+    "coordinate": [
+      -118.6134484,
+      34.1746757
+    ]
+  },
+  {
+    "name": "Hughes Education & Career Center",
+    "coordinate": [
+      -118.6178352,
+      34.1740542
+    ]
+  },
+  {
+    "name": "Oso Avenue Elementary School (vacant)",
+    "coordinate": [
+      -118.5767534,
+      34.1752237
+    ]
+  },
+  {
+    "name": "Calvert Street Elementary School",
+    "coordinate": [
+      -118.5651012,
+      34.181841
+    ]
+  },
+  {
+    "name": "Ivy Academia Charter School",
+    "coordinate": [
+      -118.6157578,
+      34.1782263
+    ]
+  },
+  {
+    "name": "Woodland Hills Private School (Farm School)",
+    "coordinate": [
+      -118.6180647,
+      34.1799166
+    ]
+  },
+  {
+    "name": "Woodland Hills Private School",
+    "coordinate": [
+      -118.612734,
+      34.1733358
+    ]
+  },
+  {
+    "name": "El Camino Real Charter High School",
+    "coordinate": [
+      -118.6430049,
+      34.1706943
+    ]
+  },
+  {
+    "name": "Hale Middle School",
+    "coordinate": [
+      -118.6451682,
+      34.1764597
+    ]
+  },
+  {
+    "name": "Canoga Park High School",
+    "coordinate": [
+      -118.6042188,
+      34.1955919
+    ]
+  },
+  {
+    "name": "Taft Charter High School",
+    "coordinate": [
+      -118.5736297,
+      34.1687266
+    ]
+  },
+  {
+    "name": "Nestle Elementary School",
+    "coordinate": [
+      -118.5299173,
+      34.1620039
+    ]
+  },
+  {
+    "name": "Crespi Carmelite High School",
+    "coordinate": [
+      -118.5215947,
+      34.1617653
+    ]
+  },
+  {
+    "name": "Harvard-Westlake Middle School",
+    "coordinate": [
+      -118.4336151,
+      34.0886308
+    ]
+  },
+  {
+    "name": "Canoga Park Elementary School",
+    "coordinate": [
+      -118.6051736,
+      34.2055728
+    ]
+  },
+  {
+    "name": "Newcastle Elementary School",
+    "coordinate": [
+      -118.5239006,
+      34.1895485
+    ]
+  },
+  {
+    "name": "Sherman Oaks Center for Enriched Studies",
+    "coordinate": [
+      -118.538605,
+      34.1852158
+    ]
+  },
+  {
+    "name": "Vanalden Elementary School",
+    "coordinate": [
+      -118.5472098,
+      34.1832983
+    ]
+  },
+  {
+    "name": "Palms Elementary School",
+    "coordinate": [
+      -118.4074732,
+      34.0260707
+    ]
+  },
+  {
+    "name": "Westwood Elementary School",
+    "coordinate": [
+      -118.430427,
+      34.0478456
+    ]
+  },
+  {
+    "name": "Woodlake Avenue Elementary School",
+    "coordinate": [
+      -118.633518,
+      34.1764474
+    ]
+  },
+  {
+    "name": "Woodland Hills Elementary School",
+    "coordinate": [
+      -118.6102788,
+      34.1590456
+    ]
+  },
+  {
+    "name": "Turning Point Montessori School",
+    "coordinate": [
+      -118.6141097,
+      34.1905695
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.6073759,
+      34.1997756
+    ]
+  },
+  {
+    "name": "St. Mel",
+    "coordinate": [
+      -118.5874491,
+      34.1645603
+    ]
+  },
+  {
+    "name": "Calabash Street Elementary School",
+    "coordinate": [
+      -118.6295521,
+      34.1585861
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5873672,
+      34.1605342
+    ]
+  },
+  {
+    "name": "Wilbur Elementary School",
+    "coordinate": [
+      -118.5446953,
+      34.1645393
+    ]
+  },
+  {
+    "name": "Schwarzenegger Community School (CHIME Institute)",
+    "coordinate": [
+      -118.5627271,
+      34.1647893
+    ]
+  },
+  {
+    "name": "Hoover Street Elementary School",
+    "coordinate": [
+      -118.2855298,
+      34.0563781
+    ]
+  },
+  {
+    "name": "Panorama High School",
+    "coordinate": [
+      -118.4510311,
+      34.21699
+    ]
+  },
+  {
+    "name": "Lawrence Middle School",
+    "coordinate": [
+      -118.5918616,
+      34.2533651
+    ]
+  },
+  {
+    "name": "Chatsworth High School",
+    "coordinate": [
+      -118.586359,
+      34.2536233
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.305734,
+      33.8623569
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.305734,
+      33.8622979
+    ]
+  },
+  {
+    "name": "Dr. Theodore T. Alexander Science Center School",
+    "coordinate": [
+      -118.2838639,
+      34.0178074
+    ]
+  },
+  {
+    "name": "Hillcrest Drive Elementary School",
+    "coordinate": [
+      -118.3483601,
+      34.0138803
+    ]
+  },
+  {
+    "name": "Columbus Middle School",
+    "coordinate": [
+      -118.6120254,
+      34.2114733
+    ]
+  },
+  {
+    "name": "Faith Baptist",
+    "coordinate": [
+      -118.6092477,
+      34.2092138
+    ]
+  },
+  {
+    "name": "Faith Baptist",
+    "coordinate": [
+      -118.6108408,
+      34.2092253
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.6162422,
+      34.2000231
+    ]
+  },
+  {
+    "name": "Enadia Way Elementary School",
+    "coordinate": [
+      -118.6265888,
+      34.1993776
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.6428413,
+      34.2087736
+    ]
+  },
+  {
+    "name": "Justice Street Academy Charter School",
+    "coordinate": [
+      -118.6350808,
+      34.2155633
+    ]
+  },
+  {
+    "name": "Walgrove Elementary School",
+    "coordinate": [
+      -118.451489,
+      34.0062357
+    ]
+  },
+  {
+    "name": "Central Adult Senior High",
+    "coordinate": [
+      -118.2669497,
+      34.0337767
+    ]
+  },
+  {
+    "name": "Primary Academy for Success",
+    "coordinate": [
+      -118.4559398,
+      34.23479
+    ]
+  },
+  {
+    "name": "Vista Middle School",
+    "coordinate": [
+      -118.4605969,
+      34.2200677
+    ]
+  },
+  {
+    "name": "Mary Star of the Sea High School",
+    "coordinate": [
+      -118.3008306,
+      33.7676215
+    ]
+  },
+  {
+    "name": "William Johnston High School",
+    "coordinate": [
+      -118.298738,
+      33.7651767
+    ]
+  },
+  {
+    "name": "San Pedro Science Center (historic)",
+    "coordinate": [
+      -118.2972065,
+      33.7651733
+    ]
+  },
+  {
+    "name": "Los Angeles County High School For The Arts",
+    "coordinate": [
+      -118.1670175,
+      34.0693423
+    ]
+  },
+  {
+    "name": "Loyola Village Elementary School",
+    "coordinate": [
+      -118.4210593,
+      33.9576252
+    ]
+  },
+  {
+    "name": "Saint Jerome School",
+    "coordinate": [
+      -118.3784844,
+      33.9738185
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3240383,
+      34.080842
+    ]
+  },
+  {
+    "name": "The Episcopal School of Los Angeles",
+    "coordinate": [
+      -118.3275244,
+      34.0910388
+    ]
+  },
+  {
+    "name": "Melrose Avenue Elementary School",
+    "coordinate": [
+      -118.3457052,
+      34.084389
+    ]
+  },
+  {
+    "name": "Haynes Elementary School",
+    "coordinate": [
+      -118.6479393,
+      34.1902823
+    ]
+  },
+  {
+    "name": "Lockhurst Elementary School",
+    "coordinate": [
+      -118.6470555,
+      34.1830381
+    ]
+  },
+  {
+    "name": "Welby Way Elementary",
+    "coordinate": [
+      -118.6377998,
+      34.1915667
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.6361338,
+      34.191929
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.6441789,
+      34.1665477
+    ]
+  },
+  {
+    "name": "Chaminade High School",
+    "coordinate": [
+      -118.6354387,
+      34.2079642
+    ]
+  },
+  {
+    "name": "Kadima School",
+    "coordinate": [
+      -118.6159919,
+      34.1977006
+    ]
+  },
+  {
+    "name": "Tarzana Elementary School",
+    "coordinate": [
+      -118.5454753,
+      34.175411
+    ]
+  },
+  {
+    "name": "International School of Los Angeles (LILA) Tarzana Campus",
+    "coordinate": [
+      -118.5288374,
+      34.1783329
+    ]
+  },
+  {
+    "name": "Academy For Enriched Sciences Elementary Magnet School",
+    "coordinate": [
+      -118.5154267,
+      34.1753466
+    ]
+  },
+  {
+    "name": "AGBU Manoogian-Demirdjian School",
+    "coordinate": [
+      -118.5657644,
+      34.1948042
+    ]
+  },
+  {
+    "name": "Los Angeles Police Academy",
+    "coordinate": [
+      -118.2415728,
+      34.0822552
+    ]
+  },
+  {
+    "name": "Rancho San Antonio",
+    "coordinate": [
+      -118.5912728,
+      34.2412426
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.592749,
+      34.2418921
+    ]
+  },
+  {
+    "name": "Los Angeles College International",
+    "coordinate": [
+      -118.2920286,
+      34.0607685
+    ]
+  },
+  {
+    "name": "Westwood College - Los Angeles",
+    "coordinate": [
+      -118.293267,
+      34.0610752
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.2796116,
+      34.060239
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5656318,
+      34.2016626
+    ]
+  },
+  {
+    "name": "Cleveland Charter High School",
+    "coordinate": [
+      -118.5470294,
+      34.2178489
+    ]
+  },
+  {
+    "name": "Saint Catherine of Siena School",
+    "coordinate": [
+      -118.5284533,
+      34.2030059
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5284568,
+      34.2054531
+    ]
+  },
+  {
+    "name": "Nobel Middle School",
+    "coordinate": [
+      -118.5513748,
+      34.2510948
+    ]
+  },
+  {
+    "name": "Valley Park Charter School",
+    "coordinate": [
+      -118.4921012,
+      34.2347293
+    ]
+  },
+  {
+    "name": "Multicultural Learning Center Bilingual Charter School",
+    "coordinate": [
+      -118.5873273,
+      34.2069161
+    ]
+  },
+  {
+    "name": "Glassell Park Elementary School",
+    "coordinate": [
+      -118.2359523,
+      34.1046743
+    ]
+  },
+  {
+    "name": "LOS FELIZ FLEA",
+    "coordinate": [
+      -118.2767812,
+      34.1067088
+    ]
+  },
+  {
+    "name": "Broadway Elementary School",
+    "coordinate": [
+      -118.4623375,
+      33.9969868
+    ]
+  },
+  {
+    "name": "Francisco Bravo Medical Magnet School",
+    "coordinate": [
+      -118.2029741,
+      34.0580782
+    ]
+  },
+  {
+    "name": "Hart Street Elementary School",
+    "coordinate": [
+      -118.5917271,
+      34.1966471
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5343947,
+      34.2124773
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.505673,
+      34.2435301
+    ]
+  },
+  {
+    "name": "Fenton Primary Center",
+    "coordinate": [
+      -118.4035281,
+      34.2764314
+    ]
+  },
+  {
+    "name": "Calabash Elementary School",
+    "coordinate": [
+      -118.541716,
+      34.2379674
+    ]
+  },
+  {
+    "name": "Parthenia Street School",
+    "coordinate": [
+      -118.4992455,
+      34.2269381
+    ]
+  },
+  {
+    "name": "Topanga Mountain School",
+    "coordinate": [
+      -118.6139597,
+      34.1785986
+    ]
+  },
+  {
+    "name": "Saticoy Elementary School",
+    "coordinate": [
+      -118.4156826,
+      34.2128855
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5205663,
+      34.2766304
+    ]
+  },
+  {
+    "name": "Barton Hill Elementary School",
+    "coordinate": [
+      -118.2890078,
+      33.7464834
+    ]
+  },
+  {
+    "name": "Crescent Heights Boulevard Elementary School",
+    "coordinate": [
+      -118.3744947,
+      34.0473231
+    ]
+  },
+  {
+    "name": "Woodland Hills Elementary School",
+    "coordinate": [
+      -118.6094478,
+      34.1597229
+    ]
+  },
+  {
+    "name": "Alexandria Elementary School",
+    "coordinate": [
+      -118.2991281,
+      34.0783404
+    ]
+  },
+  {
+    "name": "Christ the King School",
+    "coordinate": [
+      -118.3266058,
+      34.0820278
+    ]
+  },
+  {
+    "name": "Marlborough School",
+    "coordinate": [
+      -118.3266636,
+      34.0702119
+    ]
+  },
+  {
+    "name": "Vine Street Elementary School",
+    "coordinate": [
+      -118.3272118,
+      34.0881701
+    ]
+  },
+  {
+    "name": "Marquez Charter Elementary School",
+    "coordinate": [
+      -118.5478637,
+      34.0458321
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3957103,
+      33.9707648
+    ]
+  },
+  {
+    "name": "Westland School",
+    "coordinate": [
+      -118.4862246,
+      34.1295631
+    ]
+  },
+  {
+    "name": "Mirman School",
+    "coordinate": [
+      -118.4840344,
+      34.1294744
+    ]
+  },
+  {
+    "name": "Porter Ranch Community School",
+    "coordinate": [
+      -118.5811331,
+      34.2932184
+    ]
+  },
+  {
+    "name": "LAPD Ahmanson Recruit Training Center",
+    "coordinate": [
+      -118.3796804,
+      33.96174
+    ]
+  },
+  {
+    "name": "Canterbury Elementary School",
+    "coordinate": [
+      -118.4292052,
+      34.2329302
+    ]
+  },
+  {
+    "name": "Cathedral High School",
+    "coordinate": [
+      -118.2347229,
+      34.069221
+    ]
+  },
+  {
+    "name": "Sharp Elementary School",
+    "coordinate": [
+      -118.4325705,
+      34.252322
+    ]
+  },
+  {
+    "name": "Pacoima Middle School",
+    "coordinate": [
+      -118.4255036,
+      34.2499727
+    ]
+  },
+  {
+    "name": "Vinedale Elementary School",
+    "coordinate": [
+      -118.3525681,
+      34.2331759
+    ]
+  },
+  {
+    "name": "Charles W. White Elementary School",
+    "coordinate": [
+      -118.2797632,
+      34.0604007
+    ]
+  },
+  {
+    "name": "Cantara Elementary School",
+    "coordinate": [
+      -118.5250278,
+      34.2184009
+    ]
+  },
+  {
+    "name": "Cal Burke Continuation High School",
+    "coordinate": [
+      -118.4527889,
+      34.2175186
+    ]
+  },
+  {
+    "name": "Gardner Street Elementary School",
+    "coordinate": [
+      -118.351926,
+      34.0992408
+    ]
+  },
+  {
+    "name": "Laurel Elementary School",
+    "coordinate": [
+      -118.3637846,
+      34.0879938
+    ]
+  },
+  {
+    "name": "Rosewood Elementary School",
+    "coordinate": [
+      -118.3747512,
+      34.0810898
+    ]
+  },
+  {
+    "name": "Chase Street Elementary -",
+    "coordinate": [
+      -118.4397453,
+      34.226583
+    ]
+  },
+  {
+    "name": "Playa Vista Elementary School",
+    "coordinate": [
+      -118.4245916,
+      33.9682909
+    ]
+  },
+  {
+    "name": "Washington Primary Center",
+    "coordinate": [
+      -118.2910294,
+      33.9326631
+    ]
+  },
+  {
+    "name": "Lexington Avenue Primary Center",
+    "coordinate": [
+      -118.2882771,
+      34.0928508
+    ]
+  },
+  {
+    "name": "Los Angeles Leadership Academy",
+    "coordinate": [
+      -118.2112679,
+      34.0786166
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3821597,
+      34.2800916
+    ]
+  },
+  {
+    "name": "Superior Elementary School",
+    "coordinate": [
+      -118.5745124,
+      34.2473738
+    ]
+  },
+  {
+    "name": "Topeka Charter School",
+    "coordinate": [
+      -118.546424,
+      34.2477066
+    ]
+  },
+  {
+    "name": "Daniel Pearl Magnet High School",
+    "coordinate": [
+      -118.5021766,
+      34.1909714
+    ]
+  },
+  {
+    "name": "Lake Balboa College Preparatory Magnet K-12",
+    "coordinate": [
+      -118.5020635,
+      34.1928714
+    ]
+  },
+  {
+    "name": "Birmingham Community Charter High School",
+    "coordinate": [
+      -118.5043175,
+      34.1891101
+    ]
+  },
+  {
+    "name": "High Tech High School Los Angeles",
+    "coordinate": [
+      -118.5062994,
+      34.1872435
+    ]
+  },
+  {
+    "name": "Magnolia Science Academy 2: Valley",
+    "coordinate": [
+      -118.5070142,
+      34.187455
+    ]
+  },
+  {
+    "name": "William Mulholland Middle School",
+    "coordinate": [
+      -118.5050561,
+      34.1926087
+    ]
+  },
+  {
+    "name": "LAUSD Offices",
+    "coordinate": [
+      -118.5021751,
+      34.189945
+    ]
+  },
+  {
+    "name": "Independence High School",
+    "coordinate": [
+      -118.5017999,
+      34.1896552
+    ]
+  },
+  {
+    "name": "LAUSD Maintenance Facilities",
+    "coordinate": [
+      -118.5038326,
+      34.1907036
+    ]
+  },
+  {
+    "name": "Lemay Elementary School",
+    "coordinate": [
+      -118.5154014,
+      34.1928485
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.6239892,
+      34.1832248
+    ]
+  },
+  {
+    "name": "Pacific Lodge",
+    "coordinate": [
+      -118.5873112,
+      34.1585082
+    ]
+  },
+  {
+    "name": "Olmo Elementary",
+    "coordinate": [
+      -118.2923532,
+      34.0736349
+    ]
+  },
+  {
+    "name": "CNCA Kayne Siart K-8",
+    "coordinate": [
+      -118.2891531,
+      34.0685947
+    ]
+  },
+  {
+    "name": "Calvary Christian School",
+    "coordinate": [
+      -118.5533303,
+      34.0482233
+    ]
+  },
+  {
+    "name": "32nd Street USC Performing Arts Magnet",
+    "coordinate": [
+      -118.2826554,
+      34.0241579
+    ]
+  },
+  {
+    "name": "Berkeley Hall School",
+    "coordinate": [
+      -118.4834357,
+      34.1266607
+    ]
+  },
+  {
+    "name": "Skirball Cultural Center",
+    "coordinate": [
+      -118.4794703,
+      34.124875
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4696828,
+      34.1284592
+    ]
+  },
+  {
+    "name": "Marymount High School",
+    "coordinate": [
+      -118.4452554,
+      34.0752915
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4627631,
+      34.0831501
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4633952,
+      34.0871589
+    ]
+  },
+  {
+    "name": "Instituto Tecnico Superior - Seccion Primaria",
+    "coordinate": [
+      -75.6931297,
+      4.7982505
+    ]
+  },
+  {
+    "name": "Capistrano Elementary School",
+    "coordinate": [
+      -118.6164333,
+      34.2166884
+    ]
+  },
+  {
+    "name": "Reseda Elementary School",
+    "coordinate": [
+      -118.5383561,
+      34.2038629
+    ]
+  },
+  {
+    "name": "Nevada Avenue Elementary School",
+    "coordinate": [
+      -118.6080203,
+      34.2231547
+    ]
+  },
+  {
+    "name": "Bertrand Elementary School",
+    "coordinate": [
+      -118.5253039,
+      34.1984165
+    ]
+  },
+  {
+    "name": "Emelita Street Elementary School",
+    "coordinate": [
+      -118.5241048,
+      34.1769719
+    ]
+  },
+  {
+    "name": "Our Lady of Grace School",
+    "coordinate": [
+      -118.5198227,
+      34.1617682
+    ]
+  },
+  {
+    "name": "Taper Elementary School",
+    "coordinate": [
+      -118.2984127,
+      33.7624948
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5475681,
+      34.2076541
+    ]
+  },
+  {
+    "name": "Chatsworth Elementary School",
+    "coordinate": [
+      -118.6069566,
+      34.2581453
+    ]
+  },
+  {
+    "name": "POLA High School",
+    "coordinate": [
+      -118.2826539,
+      33.7405964
+    ]
+  },
+  {
+    "name": "Henry David Thoreau Continuation High School",
+    "coordinate": [
+      -118.5699944,
+      34.1690843
+    ]
+  },
+  {
+    "name": "Park Western Elementary School",
+    "coordinate": [
+      -118.3040004,
+      33.7529829
+    ]
+  },
+  {
+    "name": "Joaquin Miller Career and Transition Center",
+    "coordinate": [
+      -118.5477986,
+      34.2201036
+    ]
+  },
+  {
+    "name": "Napa Elementary School",
+    "coordinate": [
+      -118.5473622,
+      34.2255202
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4726058,
+      34.1612207
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3244835,
+      34.0209593
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3092209,
+      34.0057582
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3097693,
+      34.0106095
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3179383,
+      34.0099563
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3178762,
+      34.0104982
+    ]
+  },
+  {
+    "name": "Martin Luther King Junior Elementary School",
+    "coordinate": [
+      -118.3083403,
+      34.0119846
+    ]
+  },
+  {
+    "name": "Shirley Avenue Elementary School",
+    "coordinate": [
+      -118.5571339,
+      34.1960949
+    ]
+  },
+  {
+    "name": "Jordan Charter Middle School",
+    "coordinate": [
+      -118.5718635,
+      34.2144482
+    ]
+  },
+  {
+    "name": "Limerick Elementary School",
+    "coordinate": [
+      -118.5821686,
+      34.2256267
+    ]
+  },
+  {
+    "name": "Melvin Avenue Elementary and Humanities and Leadership Magnet",
+    "coordinate": [
+      -118.5591369,
+      34.2099222
+    ]
+  },
+  {
+    "name": "Winnetka Elementary School",
+    "coordinate": [
+      -118.5700468,
+      34.2193791
+    ]
+  },
+  {
+    "name": "Owensmouth HS",
+    "coordinate": [
+      -118.6032498,
+      34.1964555
+    ]
+  },
+  {
+    "name": "Encino Elementary School",
+    "coordinate": [
+      -118.5024352,
+      34.1623611
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.6141415,
+      34.178457
+    ]
+  },
+  {
+    "name": "Glenwood Elementary School",
+    "coordinate": [
+      -118.3587523,
+      34.2162781
+    ]
+  },
+  {
+    "name": "De Toledo High School",
+    "coordinate": [
+      -118.6203593,
+      34.1927686
+    ]
+  },
+  {
+    "name": "Beckford Elementary School",
+    "coordinate": [
+      -118.5489817,
+      34.2669215
+    ]
+  },
+  {
+    "name": "Our Community School",
+    "coordinate": [
+      -118.5642676,
+      34.2527262
+    ]
+  },
+  {
+    "name": "Chaminade Middle School",
+    "coordinate": [
+      -118.5654856,
+      34.255424
+    ]
+  },
+  {
+    "name": "Vermont Elementary School",
+    "coordinate": [
+      -118.2929219,
+      34.031041
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.2921071,
+      34.0011414
+    ]
+  },
+  {
+    "name": "Germain Elementary School",
+    "coordinate": [
+      -118.5853099,
+      34.2617926
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.6460548,
+      34.1903806
+    ]
+  },
+  {
+    "name": "Lanai Elementary School",
+    "coordinate": [
+      -118.4931078,
+      34.1484073
+    ]
+  },
+  {
+    "name": "Sisters of Social Service Novitiate",
+    "coordinate": [
+      -118.4902547,
+      34.148435
+    ]
+  },
+  {
+    "name": "San Pedro High Olguin Campus",
+    "coordinate": [
+      -118.2988319,
+      33.71572
+    ]
+  },
+  {
+    "name": "Kester Elementary School",
+    "coordinate": [
+      -118.458556,
+      34.1675831
+    ]
+  },
+  {
+    "name": "Calahan Elementary School",
+    "coordinate": [
+      -118.5414873,
+      34.2373027
+    ]
+  },
+  {
+    "name": "Egremont Elementary School",
+    "coordinate": [
+      -118.5661425,
+      34.2565486
+    ]
+  },
+  {
+    "name": "Granada Hills Charter K-8 School",
+    "coordinate": [
+      -118.5057372,
+      34.2584884
+    ]
+  },
+  {
+    "name": "Canyon Charter Elementary School",
+    "coordinate": [
+      -118.5118892,
+      34.0319181
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5203668,
+      34.2586171
+    ]
+  },
+  {
+    "name": "First Presbyterian School",
+    "coordinate": [
+      -118.5219678,
+      34.2586274
+    ]
+  },
+  {
+    "name": "Holy Martyrs ARS Ashkhen Pilavjian Preschool",
+    "coordinate": [
+      -118.4944818,
+      34.2294251
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5018024,
+      34.2418216
+    ]
+  },
+  {
+    "name": "15th Street Elementary School",
+    "coordinate": [
+      -118.2868461,
+      33.730147
+    ]
+  },
+  {
+    "name": "Andasol Elementary School",
+    "coordinate": [
+      -118.5143925,
+      34.2547132
+    ]
+  },
+  {
+    "name": "Granada Elementary School",
+    "coordinate": [
+      -118.5077256,
+      34.2666528
+    ]
+  },
+  {
+    "name": "Sara Coughlin Elementary School",
+    "coordinate": [
+      -118.4034812,
+      34.2700295
+    ]
+  },
+  {
+    "name": "Pacoima Charter Elementary School",
+    "coordinate": [
+      -118.4147351,
+      34.2700316
+    ]
+  },
+  {
+    "name": "New Designs Charter School",
+    "coordinate": [
+      -118.2755065,
+      34.0308945
+    ]
+  },
+  {
+    "name": "Lanterman High School",
+    "coordinate": [
+      -118.2788087,
+      34.0317202
+    ]
+  },
+  {
+    "name": "John Mack Elementary School",
+    "coordinate": [
+      -118.2932267,
+      34.0262061
+    ]
+  },
+  {
+    "name": "Frida Kahlo High School",
+    "coordinate": [
+      -118.2635404,
+      34.0296498
+    ]
+  },
+  {
+    "name": "East Valley High School",
+    "coordinate": [
+      -118.3714193,
+      34.1700124
+    ]
+  },
+  {
+    "name": "Mariposa-Nabi Primary School",
+    "coordinate": [
+      -118.2994786,
+      34.0532167
+    ]
+  },
+  {
+    "name": "Saint Agatha School",
+    "coordinate": [
+      -118.3519996,
+      34.0316648
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.6152818,
+      34.2051465
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4207613,
+      34.2398448
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4337592,
+      34.2146391
+    ]
+  },
+  {
+    "name": "Saint Genevieve Parish Schools",
+    "coordinate": [
+      -118.4385535,
+      34.2222739
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4416964,
+      34.2196229
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4009097,
+      34.2149836
+    ]
+  },
+  {
+    "name": "Julie Korenstein Elementary School",
+    "coordinate": [
+      -118.3938093,
+      34.2094108
+    ]
+  },
+  {
+    "name": "Columbus Avenue Elementary School",
+    "coordinate": [
+      -118.4634426,
+      34.1930088
+    ]
+  },
+  {
+    "name": "Seventh Street Elementary School",
+    "coordinate": [
+      -118.3108033,
+      33.7385927
+    ]
+  },
+  {
+    "name": "Cesar Chavez Elementary School",
+    "coordinate": [
+      -118.1683264,
+      34.0884001
+    ]
+  },
+  {
+    "name": "Darby Elementary School",
+    "coordinate": [
+      -118.5327781,
+      34.2663694
+    ]
+  },
+  {
+    "name": "Castlebay Lane Elementary School",
+    "coordinate": [
+      -118.5475933,
+      34.2933417
+    ]
+  },
+  {
+    "name": "Westside Waldorf School",
+    "coordinate": [
+      -118.5533612,
+      34.0412722
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5542489,
+      34.0410922
+    ]
+  },
+  {
+    "name": "Point Fermin Elementary School",
+    "coordinate": [
+      -118.290267,
+      33.7142233
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4389412,
+      34.1657973
+    ]
+  },
+  {
+    "name": "Riverside Drive Elementary School",
+    "coordinate": [
+      -118.4173025,
+      34.1585593
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3888999,
+      34.1603729
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3604237,
+      34.1593112
+    ]
+  },
+  {
+    "name": "Cohasset Elementary School",
+    "coordinate": [
+      -118.4780159,
+      34.2075299
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5415258,
+      34.2138389
+    ]
+  },
+  {
+    "name": "Robert Fulton College Preperatory",
+    "coordinate": [
+      -118.4596872,
+      34.2066354
+    ]
+  },
+  {
+    "name": "Valerio Elementary School",
+    "coordinate": [
+      -118.4606663,
+      34.2057262
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.429885,
+      34.1913708
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.416527,
+      34.1962462
+    ]
+  },
+  {
+    "name": "Coldwater Canyon Elementary School",
+    "coordinate": [
+      -118.412645,
+      34.195078
+    ]
+  },
+  {
+    "name": "Saint Jane Frances School",
+    "coordinate": [
+      -118.4156983,
+      34.1875999
+    ]
+  },
+  {
+    "name": "Summitview School",
+    "coordinate": [
+      -118.4144381,
+      34.1878684
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3992574,
+      34.1711917
+    ]
+  },
+  {
+    "name": "Roy Romer Middle School",
+    "coordinate": [
+      -118.398198,
+      34.1894104
+    ]
+  },
+  {
+    "name": "Saint Peter and Saint Paul Roman Catholic School",
+    "coordinate": [
+      -118.2695555,
+      33.7788699
+    ]
+  },
+  {
+    "name": "George De La Torre Junior Elementary School",
+    "coordinate": [
+      -118.2654405,
+      33.7761902
+    ]
+  },
+  {
+    "name": "Hawaiian Avenue STEAM Magnet Elementary School",
+    "coordinate": [
+      -118.2757807,
+      33.7755722
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.2622248,
+      33.7878242
+    ]
+  },
+  {
+    "name": "Wilmington Park Elementary School",
+    "coordinate": [
+      -118.2457371,
+      33.7862842
+    ]
+  },
+  {
+    "name": "Wilmington Middle School",
+    "coordinate": [
+      -118.2728066,
+      33.7975614
+    ]
+  },
+  {
+    "name": "Gulf Elementary School",
+    "coordinate": [
+      -118.272752,
+      33.7854953
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3757499,
+      34.1495094
+    ]
+  },
+  {
+    "name": "Leichman Career and Transition Center",
+    "coordinate": [
+      -118.5483358,
+      34.1983942
+    ]
+  },
+  {
+    "name": "Hazeltine Elementary School",
+    "coordinate": [
+      -118.4388947,
+      34.2002322
+    ]
+  },
+  {
+    "name": "UCLA Lab School",
+    "coordinate": [
+      -118.4436501,
+      34.0754789
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.368645,
+      34.1473986
+    ]
+  },
+  {
+    "name": "Saint Charles Borromeo School",
+    "coordinate": [
+      -118.3669527,
+      34.1498149
+    ]
+  },
+  {
+    "name": "Daniel Webster Middle School",
+    "coordinate": [
+      -118.4346933,
+      34.0280725
+    ]
+  },
+  {
+    "name": "Richland Avenue Elementary School",
+    "coordinate": [
+      -118.4390238,
+      34.0277161
+    ]
+  },
+  {
+    "name": "Palms Middle School",
+    "coordinate": [
+      -118.4154214,
+      34.0224178
+    ]
+  },
+  {
+    "name": "Langdon Elementary School",
+    "coordinate": [
+      -118.4709257,
+      34.2306631
+    ]
+  },
+  {
+    "name": "Centers of Learning",
+    "coordinate": [
+      -118.475576,
+      34.2310152
+    ]
+  },
+  {
+    "name": "Van Gogh Elementary School",
+    "coordinate": [
+      -118.5057678,
+      34.304774
+    ]
+  },
+  {
+    "name": "Mission High Schools",
+    "coordinate": [
+      -118.4402075,
+      34.2701395
+    ]
+  },
+  {
+    "name": "McAlister High School",
+    "coordinate": [
+      -118.4399302,
+      34.2701201
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4563553,
+      34.2899813
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5340212,
+      34.2218424
+    ]
+  },
+  {
+    "name": "Vaughn International Studies Academy",
+    "coordinate": [
+      -118.4235655,
+      34.2786898
+    ]
+  },
+  {
+    "name": "Vaughn Elementary and Middle School",
+    "coordinate": [
+      -118.4226903,
+      34.2800569
+    ]
+  },
+  {
+    "name": "Vaughn Charter Pandaland Primary Center",
+    "coordinate": [
+      -118.4256735,
+      34.2801239
+    ]
+  },
+  {
+    "name": "Vaughn Charter G3 Academy Lower Elementary",
+    "coordinate": [
+      -118.4164393,
+      34.2739044
+    ]
+  },
+  {
+    "name": "Rolling Hills Preparatory School",
+    "coordinate": [
+      -118.3018232,
+      33.7790604
+    ]
+  },
+  {
+    "name": "Willenberg Career and Transition Center",
+    "coordinate": [
+      -118.3093251,
+      33.7407492
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3099462,
+      34.0111802
+    ]
+  },
+  {
+    "name": "Coliseum Street Elementary School",
+    "coordinate": [
+      -118.344104,
+      34.017732
+    ]
+  },
+  {
+    "name": "Baldwin Hills Elementary School",
+    "coordinate": [
+      -118.3653558,
+      34.0229183
+    ]
+  },
+  {
+    "name": "Gardena Senior High School",
+    "coordinate": [
+      -118.2967849,
+      33.8682847
+    ]
+  },
+  {
+    "name": "186th Street School",
+    "coordinate": [
+      -118.305912,
+      33.8629029
+    ]
+  },
+  {
+    "name": "El Oro Way Elementary School",
+    "coordinate": [
+      -118.5042827,
+      34.2925897
+    ]
+  },
+  {
+    "name": "Robert Frost Middle School",
+    "coordinate": [
+      -118.5107326,
+      34.2948436
+    ]
+  },
+  {
+    "name": "John Marshall High School",
+    "coordinate": [
+      -118.2770141,
+      34.1088387
+    ]
+  },
+  {
+    "name": "Los Angeles Center for Enriched Studies",
+    "coordinate": [
+      -118.3713902,
+      34.0447686
+    ]
+  },
+  {
+    "name": "Braille Institute",
+    "coordinate": [
+      -118.2923146,
+      34.0847285
+    ]
+  },
+  {
+    "name": "Los Angeles Police Academy",
+    "coordinate": [
+      -118.2418203,
+      34.0830397
+    ]
+  },
+  {
+    "name": "Castle Heights Elementary School",
+    "coordinate": [
+      -118.3982385,
+      34.0383156
+    ]
+  },
+  {
+    "name": "Los Angeles Leadership Academy",
+    "coordinate": [
+      -118.2104379,
+      34.0830617
+    ]
+  },
+  {
+    "name": "Commonwealth Elementary School",
+    "coordinate": [
+      -118.2862183,
+      34.0699356
+    ]
+  },
+  {
+    "name": "Thomas Starr King Middle School",
+    "coordinate": [
+      -118.2808578,
+      34.0969902
+    ]
+  },
+  {
+    "name": "Micheltorena Elementary School",
+    "coordinate": [
+      -118.2754903,
+      34.0889439
+    ]
+  },
+  {
+    "name": "Nora Sterry Elementary School",
+    "coordinate": [
+      -118.4473048,
+      34.044349
+    ]
+  },
+  {
+    "name": "New World Montessori School",
+    "coordinate": [
+      -118.4074121,
+      34.021372
+    ]
+  },
+  {
+    "name": "Windward School",
+    "coordinate": [
+      -118.4258695,
+      34.0168154
+    ]
+  },
+  {
+    "name": "Shenandoah Street Elementary School",
+    "coordinate": [
+      -118.3842145,
+      34.0384848
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.2936919,
+      34.0998244
+    ]
+  },
+  {
+    "name": "Citizens of the World Charter School",
+    "coordinate": [
+      -118.442722,
+      34.0316695
+    ]
+  },
+  {
+    "name": "Mar Vista Elementary School",
+    "coordinate": [
+      -118.4341797,
+      34.0163492
+    ]
+  },
+  {
+    "name": "Mt. Washington Elementary School",
+    "coordinate": [
+      -118.2159546,
+      34.1050187
+    ]
+  },
+  {
+    "name": "Canfield Avenue Elementary School",
+    "coordinate": [
+      -118.3902726,
+      34.0506166
+    ]
+  },
+  {
+    "name": "Fairburn Avenue Elementary School",
+    "coordinate": [
+      -118.4315347,
+      34.0587608
+    ]
+  },
+  {
+    "name": "Highland Park Continuation School",
+    "coordinate": [
+      -118.2004639,
+      34.1161843
+    ]
+  },
+  {
+    "name": "Franklin High School",
+    "coordinate": [
+      -118.1982138,
+      34.1159912
+    ]
+  },
+  {
+    "name": "Kingsley Elementary School",
+    "coordinate": [
+      -118.3032071,
+      34.0914042
+    ]
+  },
+  {
+    "name": "Ramona Elementary School",
+    "coordinate": [
+      -118.2999606,
+      34.0920155
+    ]
+  },
+  {
+    "name": "Glen Alta Elementary School",
+    "coordinate": [
+      -118.1992944,
+      34.0853257
+    ]
+  },
+  {
+    "name": "Grand View Boulevard Elementary School",
+    "coordinate": [
+      -118.430344,
+      34.0016313
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.2068948,
+      34.1101902
+    ]
+  },
+  {
+    "name": "Richard Riordan Primary Center",
+    "coordinate": [
+      -118.1967342,
+      34.1111742
+    ]
+  },
+  {
+    "name": "Monte Vista Early Education Center",
+    "coordinate": [
+      -118.1978238,
+      34.1120217
+    ]
+  },
+  {
+    "name": "Buchanan Street Elementary School",
+    "coordinate": [
+      -118.2064377,
+      34.1191162
+    ]
+  },
+  {
+    "name": "Yorkdale Elementary School",
+    "coordinate": [
+      -118.1941144,
+      34.1212041
+    ]
+  },
+  {
+    "name": "Bushnell Way Elementary School",
+    "coordinate": [
+      -118.1893014,
+      34.1024847
+    ]
+  },
+  {
+    "name": "Toland Way Elementary School",
+    "coordinate": [
+      -118.2175725,
+      34.1213374
+    ]
+  },
+  {
+    "name": "Emerson Community Charter School",
+    "coordinate": [
+      -118.4357053,
+      34.0540305
+    ]
+  },
+  {
+    "name": "Saint Paul the Apostle Catholic School",
+    "coordinate": [
+      -118.4369731,
+      34.0551972
+    ]
+  },
+  {
+    "name": "Arroyo Seco Museum Science Magnet",
+    "coordinate": [
+      -118.2040792,
+      34.1016619
+    ]
+  },
+  {
+    "name": "Sylmar Leadership Academy",
+    "coordinate": [
+      -118.4492895,
+      34.3185275
+    ]
+  },
+  {
+    "name": "Braddock Drive Elementary School",
+    "coordinate": [
+      -118.4160172,
+      33.9926055
+    ]
+  },
+  {
+    "name": "Van Nuys Elementary School",
+    "coordinate": [
+      -118.4454576,
+      34.1881583
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.384228,
+      34.1644422
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3844921,
+      34.1654034
+    ]
+  },
+  {
+    "name": "Summit View School",
+    "coordinate": [
+      -118.4249198,
+      33.9979827
+    ]
+  },
+  {
+    "name": "Los Angeles College Prep Academy",
+    "coordinate": [
+      -118.1825704,
+      34.1028846
+    ]
+  },
+  {
+    "name": "Sycamore Grove School",
+    "coordinate": [
+      -118.2006321,
+      34.1019766
+    ]
+  },
+  {
+    "name": "Iglesia Catedral de Milaros E.S.",
+    "coordinate": [
+      -118.1897678,
+      34.1118569
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.1910109,
+      34.1138676
+    ]
+  },
+  {
+    "name": "Cabrillo Elementary School",
+    "coordinate": [
+      -118.2936563,
+      33.7374321
+    ]
+  },
+  {
+    "name": "ICEF Vista Academy",
+    "coordinate": [
+      -118.4191332,
+      33.9944834
+    ]
+  },
+  {
+    "name": "The Buckley School",
+    "coordinate": [
+      -118.4437454,
+      34.1397039
+    ]
+  },
+  {
+    "name": "Alta California Elementary School",
+    "coordinate": [
+      -118.4569114,
+      34.2328446
+    ]
+  },
+  {
+    "name": "University High School",
+    "coordinate": [
+      -118.4597372,
+      34.04524
+    ]
+  },
+  {
+    "name": "Camino Nuevo Charter Academy",
+    "coordinate": [
+      -118.2954403,
+      34.0394854
+    ]
+  },
+  {
+    "name": "Thirty-Sixth Street Early Education Center",
+    "coordinate": [
+      -118.3107675,
+      34.0232881
+    ]
+  },
+  {
+    "name": "Norwood Street Elementary School",
+    "coordinate": [
+      -118.2781821,
+      34.0352848
+    ]
+  },
+  {
+    "name": "Loyola High School of Los Angeles",
+    "coordinate": [
+      -118.2961156,
+      34.0453708
+    ]
+  },
+  {
+    "name": "Saint Thomas School",
+    "coordinate": [
+      -118.2989103,
+      34.044834
+    ]
+  },
+  {
+    "name": "Bishop Conaty Memorial High School",
+    "coordinate": [
+      -118.3031165,
+      34.0463268
+    ]
+  },
+  {
+    "name": "Magnolia Science Academy",
+    "coordinate": [
+      -118.5304736,
+      34.2003416
+    ]
+  },
+  {
+    "name": "Hill Point Montessori",
+    "coordinate": [
+      -118.6575014,
+      34.1906777
+    ]
+  },
+  {
+    "name": "St. John Eudes School",
+    "coordinate": [
+      -118.5809943,
+      34.250924
+    ]
+  },
+  {
+    "name": "Tulsa Elementary School",
+    "coordinate": [
+      -118.492376,
+      34.2692474
+    ]
+  },
+  {
+    "name": "Hubert Howe Bancroft Middle School",
+    "coordinate": [
+      -118.3371483,
+      34.0879955
+    ]
+  },
+  {
+    "name": "Sonia Sotomayor High School",
+    "coordinate": [
+      -118.2392249,
+      34.1029398
+    ]
+  },
+  {
+    "name": "Gerald A. Lawson Academy",
+    "coordinate": [
+      -118.2903692,
+      33.9777317
+    ]
+  },
+  {
+    "name": "Saint Raphael's School",
+    "coordinate": [
+      -118.2898831,
+      33.9759405
+    ]
+  },
+  {
+    "name": "Harbor Christian Schools",
+    "coordinate": [
+      -118.2748215,
+      33.7938911
+    ]
+  },
+  {
+    "name": "Hawaiian Ave Early Education Center",
+    "coordinate": [
+      -118.2768319,
+      33.775215
+    ]
+  },
+  {
+    "name": "Sylmar High School",
+    "coordinate": [
+      -118.4404107,
+      34.3078606
+    ]
+  },
+  {
+    "name": "Sylmar Elementary School",
+    "coordinate": [
+      -118.4471486,
+      34.3118062
+    ]
+  },
+  {
+    "name": "Dyer Elementary School",
+    "coordinate": [
+      -118.4472307,
+      34.2995121
+    ]
+  },
+  {
+    "name": "National Career College",
+    "coordinate": [
+      -118.4462227,
+      34.2224622
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.2422187,
+      33.9402893
+    ]
+  },
+  {
+    "name": "Pio Pico Middle School",
+    "coordinate": [
+      -118.3167352,
+      34.0458059
+    ]
+  },
+  {
+    "name": "Francisco Bravo Medical Magnet School",
+    "coordinate": [
+      -118.203047,
+      34.0580952
+    ]
+  },
+  {
+    "name": "El Rodeo Elementary School",
+    "coordinate": [
+      -118.4160394,
+      34.0680507
+    ]
+  },
+  {
+    "name": "Marvin Avenue Elementary School",
+    "coordinate": [
+      -118.3646472,
+      34.0355812
+    ]
+  },
+  {
+    "name": "Carthay School of Environmental Studies Magnet",
+    "coordinate": [
+      -118.3689981,
+      34.0596412
+    ]
+  },
+  {
+    "name": "Freshi Flix Film Camp (summer only)",
+    "coordinate": [
+      -118.3349472,
+      34.1138032
+    ]
+  },
+  {
+    "name": "Mann Middle School",
+    "coordinate": [
+      -118.3122733,
+      33.9766123
+    ]
+  },
+  {
+    "name": "New West Charter School",
+    "coordinate": [
+      -118.4446504,
+      34.0325106
+    ]
+  },
+  {
+    "name": "New Horizon School",
+    "coordinate": [
+      -118.4461142,
+      34.0433217
+    ]
+  },
+  {
+    "name": "Selma Avenue Elementary School",
+    "coordinate": [
+      -118.3341255,
+      34.1003177
+    ]
+  },
+  {
+    "name": "La Salle Avenue Elementary",
+    "coordinate": [
+      -118.3063011,
+      33.9576722
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4970699,
+      34.2001728
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3623312,
+      34.1824149
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3686601,
+      34.1785059
+    ]
+  },
+  {
+    "name": "Victory Elementary School",
+    "coordinate": [
+      -118.3930083,
+      34.1857484
+    ]
+  },
+  {
+    "name": "El Sereno Middle School",
+    "coordinate": [
+      -118.1797928,
+      34.0795994
+    ]
+  },
+  {
+    "name": "Farmdale Elementary School",
+    "coordinate": [
+      -118.1794929,
+      34.0778051
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3825714,
+      34.2057541
+    ]
+  },
+  {
+    "name": "Cardenas Elementary School",
+    "coordinate": [
+      -118.4415834,
+      34.1958804
+    ]
+  },
+  {
+    "name": "John H. Francis Polytechnic High School",
+    "coordinate": [
+      -118.4044095,
+      34.224148
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3826078,
+      34.2147925
+    ]
+  },
+  {
+    "name": "Brentwood Science Magnet School",
+    "coordinate": [
+      -118.4743366,
+      34.050756
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3694486,
+      34.21257
+    ]
+  },
+  {
+    "name": "Wildwood School",
+    "coordinate": [
+      -118.4511882,
+      34.0335689
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4361447,
+      34.2288686
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.299985,
+      33.981964
+    ]
+  },
+  {
+    "name": "New West Charter School",
+    "coordinate": [
+      -118.4553863,
+      34.03563
+    ]
+  },
+  {
+    "name": "Eagle Rock Elementary School",
+    "coordinate": [
+      -118.2123472,
+      34.1362671
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3307045,
+      34.051611
+    ]
+  },
+  {
+    "name": "Saint Mary Magdalene School",
+    "coordinate": [
+      -118.3777575,
+      34.054988
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3048387,
+      34.0704896
+    ]
+  },
+  {
+    "name": "Valley Oaks Center for Enriched Studies",
+    "coordinate": [
+      -118.3980647,
+      34.2348449
+    ]
+  },
+  {
+    "name": "Fernangeles Elementary",
+    "coordinate": [
+      -118.3950727,
+      34.2317555
+    ]
+  },
+  {
+    "name": "Valley International Preparatory High School",
+    "coordinate": [
+      -118.54375,
+      34.2211028
+    ]
+  },
+  {
+    "name": "Glenfeliz Early Education Center",
+    "coordinate": [
+      -118.2669206,
+      34.1227885
+    ]
+  },
+  {
+    "name": "Holy Trinity Catholic",
+    "coordinate": [
+      -118.2614945,
+      34.1211321
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.2712385,
+      34.0154989
+    ]
+  },
+  {
+    "name": "Paul Revere Charter Middle School",
+    "coordinate": [
+      -118.4948395,
+      34.0575093
+    ]
+  },
+  {
+    "name": "Archer School for Girls",
+    "coordinate": [
+      -118.471978,
+      34.0651588
+    ]
+  },
+  {
+    "name": "James Jordan Middle School",
+    "coordinate": [
+      -118.5388266,
+      34.2169982
+    ]
+  },
+  {
+    "name": "Wilshire Crest Elementary School",
+    "coordinate": [
+      -118.3436784,
+      34.0580556
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5350622,
+      34.2472955
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3346884,
+      33.9883705
+    ]
+  },
+  {
+    "name": "Saturn Elementary School",
+    "coordinate": [
+      -118.3564695,
+      34.0462309
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.2518048,
+      33.9945462
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4669955,
+      34.1675168
+    ]
+  },
+  {
+    "name": "Jewish Educational Trade School (JETS Synagogue)",
+    "coordinate": [
+      -118.4943857,
+      34.2809496
+    ]
+  },
+  {
+    "name": "Knollwood Preparatory Academy",
+    "coordinate": [
+      -118.4925768,
+      34.2853587
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5186835,
+      34.2516118
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4219361,
+      34.253299
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3397073,
+      34.0430411
+    ]
+  },
+  {
+    "name": "KIPP Empower Academy",
+    "coordinate": [
+      -118.2822121,
+      33.9619302
+    ]
+  },
+  {
+    "name": "KIPP Academy of Opportunity",
+    "coordinate": [
+      -118.2822972,
+      33.9610668
+    ]
+  },
+  {
+    "name": "Telfair Elementary School",
+    "coordinate": [
+      -118.4320802,
+      34.2681878
+    ]
+  },
+  {
+    "name": "KIPP Ignite Academy",
+    "coordinate": [
+      -118.2561175,
+      33.9536116
+    ]
+  },
+  {
+    "name": "Maxine Waters Employment Preparation Center",
+    "coordinate": [
+      -118.2553988,
+      33.9372667
+    ]
+  },
+  {
+    "name": "Junior Achievement of Southern California",
+    "coordinate": [
+      -118.3259757,
+      34.1511921
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5177063,
+      34.1676634
+    ]
+  },
+  {
+    "name": "Richard E. Byrd Middle School",
+    "coordinate": [
+      -118.4080494,
+      34.2242428
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.380552,
+      34.1780653
+    ]
+  },
+  {
+    "name": "Cienega Elementary School",
+    "coordinate": [
+      -118.3542149,
+      34.0314355
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4034399,
+      34.1853695
+    ]
+  },
+  {
+    "name": "Angels Gate Continuation High School",
+    "coordinate": [
+      -118.2966055,
+      33.713432
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.6570372,
+      34.1813376
+    ]
+  },
+  {
+    "name": "Carson-Gore Academy of Environmental Studies",
+    "coordinate": [
+      -118.3190726,
+      34.0394175
+    ]
+  },
+  {
+    "name": "Dayton Heights Elementary School",
+    "coordinate": [
+      -118.2886405,
+      34.08269
+    ]
+  },
+  {
+    "name": "Leo Politi Elementary School",
+    "coordinate": [
+      -118.2865663,
+      34.0515938
+    ]
+  },
+  {
+    "name": "Ninth Street Elementary School",
+    "coordinate": [
+      -118.2477009,
+      34.036076
+    ]
+  },
+  {
+    "name": "Ramona Opportunity High School",
+    "coordinate": [
+      -118.1914364,
+      34.0339166
+    ]
+  },
+  {
+    "name": "Wesley School",
+    "coordinate": [
+      -118.3781911,
+      34.1589156
+    ]
+  },
+  {
+    "name": "Cheremoya Avenue Elementary School",
+    "coordinate": [
+      -118.3210447,
+      34.1059203
+    ]
+  },
+  {
+    "name": "Lankershim Elementary School",
+    "coordinate": [
+      -118.3765781,
+      34.1658774
+    ]
+  },
+  {
+    "name": "Saint Pauls School",
+    "coordinate": [
+      -118.378192,
+      34.1656749
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.2753455,
+      33.9817087
+    ]
+  },
+  {
+    "name": "Halldale Elementary School",
+    "coordinate": [
+      -118.3005907,
+      33.8333389
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3085287,
+      34.0705439
+    ]
+  },
+  {
+    "name": "Saint Brendan School",
+    "coordinate": [
+      -118.3097675,
+      34.070247
+    ]
+  },
+  {
+    "name": "International Reformed University & Seminary",
+    "coordinate": [
+      -118.2920819,
+      34.0719822
+    ]
+  },
+  {
+    "name": "White Memorial Adventist School",
+    "coordinate": [
+      -118.2187264,
+      34.0510796
+    ]
+  },
+  {
+    "name": "KIPP LA Prep",
+    "coordinate": [
+      -118.2096863,
+      34.0312628
+    ]
+  },
+  {
+    "name": "Aragon Avenue Elementary School",
+    "coordinate": [
+      -118.2255579,
+      34.094877
+    ]
+  },
+  {
+    "name": "Panorama City Elementary School",
+    "coordinate": [
+      -118.4568842,
+      34.2267705
+    ]
+  },
+  {
+    "name": "Evelyn T. Gratts Primary and Early Education Center",
+    "coordinate": [
+      -118.2637704,
+      34.0560088
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3160154,
+      34.061202
+    ]
+  },
+  {
+    "name": "Guardian Angel Catholic School",
+    "coordinate": [
+      -118.4148775,
+      34.2682934
+    ]
+  },
+  {
+    "name": "Hillery T. Broadous Elementary School",
+    "coordinate": [
+      -118.4082971,
+      34.2830892
+    ]
+  },
+  {
+    "name": "Vista del Valle Dual Language Academy",
+    "coordinate": [
+      -118.421668,
+      34.2955264
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3074983,
+      34.0191818
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.279926,
+      34.0568493
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.3154152,
+      34.0585459
+    ]
+  },
+  {
+    "name": "Immaculate Heart of Mary School",
+    "coordinate": [
+      -118.2982839,
+      34.0904014
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4731653,
+      34.1539074
+    ]
+  },
+  {
+    "name": "Michelle Obama Elementary School",
+    "coordinate": [
+      -118.4527412,
+      34.2188478
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.2968508,
+      34.0386862
+    ]
+  },
+  {
+    "name": "Joseph Pomeroy Widney High School",
+    "coordinate": [
+      -118.3123891,
+      34.0356913
+    ]
+  },
+  {
+    "name": "Twenty-Fourth Street Elementary School",
+    "coordinate": [
+      -118.3109202,
+      34.0356644
+    ]
+  },
+  {
+    "name": "Saint Pauls School",
+    "coordinate": [
+      -118.3295333,
+      34.0386473
+    ]
+  },
+  {
+    "name": "Marlton Avenue School",
+    "coordinate": [
+      -118.3437752,
+      34.0087127
+    ]
+  },
+  {
+    "name": "Saint Bernadette School",
+    "coordinate": [
+      -118.3416754,
+      34.0083225
+    ]
+  },
+  {
+    "name": "Saint Agnes Elementary School",
+    "coordinate": [
+      -118.292883,
+      34.0321505
+    ]
+  },
+  {
+    "name": "Holy Name School",
+    "coordinate": [
+      -118.3140394,
+      34.0258271
+    ]
+  },
+  {
+    "name": "Yeshiva University High School",
+    "coordinate": [
+      -118.4012934,
+      34.0538289
+    ]
+  },
+  {
+    "name": "Gridley Elementary School",
+    "coordinate": [
+      -118.4290257,
+      34.3026708
+    ]
+  },
+  {
+    "name": "Curtis School",
+    "coordinate": [
+      -118.477446,
+      34.1283535
+    ]
+  },
+  {
+    "name": "Child's World School",
+    "coordinate": [
+      -118.6163522,
+      34.1686548
+    ]
+  },
+  {
+    "name": "DISKovery Center",
+    "coordinate": [
+      -118.2395246,
+      34.0495853
+    ]
+  },
+  {
+    "name": "Rose and Alex Pilibos Armenian School",
+    "coordinate": [
+      -118.2985269,
+      34.10033
+    ]
+  },
+  {
+    "name": "Delphi Academy",
+    "coordinate": [
+      -118.3644407,
+      34.2757587
+    ]
+  },
+  {
+    "name": "L A Barber College",
+    "coordinate": [
+      -118.2499909,
+      34.0484503
+    ]
+  },
+  {
+    "name": "Village School",
+    "coordinate": [
+      -118.5253519,
+      34.0452746
+    ]
+  },
+  {
+    "name": "Shalhevet High School",
+    "coordinate": [
+      -118.3627734,
+      34.0596968
+    ]
+  },
+  {
+    "name": "Newmark Continuation High School",
+    "coordinate": [
+      -118.2608772,
+      34.0612989
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5874035,
+      34.1655014
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.6017454,
+      34.2020522
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5978796,
+      34.208026
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.5982378,
+      34.2067895
+    ]
+  },
+  {
+    "name": "LOS ANGELES MAKE-UP SCHOOL",
+    "coordinate": [
+      -118.3308929,
+      34.1005416
+    ]
+  },
+  {
+    "name": "Missionette Christian Academy",
+    "coordinate": [
+      -118.314486,
+      34.0039105
+    ]
+  },
+  {
+    "name": "Downtown Magnets High School",
+    "coordinate": [
+      -118.2504047,
+      34.0630843
+    ]
+  },
+  {
+    "name": "New York Film Academy",
+    "coordinate": [
+      -118.3408463,
+      34.1437191
+    ]
+  },
+  {
+    "name": "Gnomon — School of Visual Effects, Games & Animation",
+    "coordinate": [
+      -118.329125,
+      34.089511
+    ]
+  },
+  {
+    "name": "PUC Community Early College High School",
+    "coordinate": [
+      -118.3818483,
+      34.2803887
+    ]
+  },
+  {
+    "name": "PUC Community Charter Middle School",
+    "coordinate": [
+      -118.3824599,
+      34.2800297
+    ]
+  },
+  {
+    "name": "Millenium Dance Complex",
+    "coordinate": [
+      -118.3829988,
+      34.139497
+    ]
+  },
+  {
+    "name": "Renaissance Arts Academy",
+    "coordinate": [
+      -118.241582,
+      34.1078745
+    ]
+  },
+  {
+    "name": "Crossroads School",
+    "coordinate": [
+      -118.4461896,
+      34.1952542
+    ]
+  },
+  {
+    "name": "Venice Adult School",
+    "coordinate": [
+      -118.445149,
+      33.9970263
+    ]
+  },
+  {
+    "name": "Stratford School",
+    "coordinate": [
+      -118.3281643,
+      34.0928749
+    ]
+  },
+  {
+    "name": "Katherine Johnson STEM Academy",
+    "coordinate": [
+      -118.4275371,
+      33.9576469
+    ]
+  },
+  {
+    "name": "Cleveland Humanities Magnet",
+    "coordinate": [
+      -118.5485902,
+      34.2189301
+    ]
+  },
+  {
+    "name": "Vaughn Charter Mainland Upper Elementary",
+    "coordinate": [
+      -118.4227711,
+      34.2808719
+    ]
+  },
+  {
+    "name": "Vaughn Charter MIT Middle School",
+    "coordinate": [
+      -118.4217347,
+      34.2793719
+    ]
+  },
+  {
+    "name": "Kline Academy of Fine Art",
+    "coordinate": [
+      -118.4110143,
+      34.0299253
+    ]
+  },
+  {
+    "name": "CHAMPS",
+    "coordinate": [
+      -118.4481558,
+      34.1951521
+    ]
+  },
+  {
+    "name": "The City School",
+    "coordinate": [
+      -118.371265,
+      34.0218331
+    ]
+  },
+  {
+    "name": "Stratford School",
+    "coordinate": [
+      -118.4508722,
+      34.0364024
+    ]
+  },
+  {
+    "name": "Los Angeles Senior High School",
+    "coordinate": [
+      -118.3320422,
+      34.0560645
+    ]
+  },
+  {
+    "name": "Seven Arrows Elementary",
+    "coordinate": [
+      -118.5258645,
+      34.04519
+    ]
+  },
+  {
+    "name": "Village School",
+    "coordinate": [
+      -118.5262034,
+      34.0446411
+    ]
+  },
+  {
+    "name": "Brawerman Elementary School",
+    "coordinate": [
+      -118.4485802,
+      34.0354278
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.4520867,
+      34.1689717
+    ]
+  },
+  {
+    "name": "Van Nuys Middle school",
+    "coordinate": [
+      -118.4512814,
+      34.1695349
+    ]
+  },
+  {
+    "name": "Lyric Preschool",
+    "coordinate": [
+      -118.2728316,
+      34.1021314
+    ]
+  },
+  {
+    "name": "St. Casimir Lithuanian Heritage",
+    "coordinate": [
+      -118.2753104,
+      34.1083187
+    ]
+  },
+  {
+    "name": "Camelot Kids",
+    "coordinate": [
+      -118.2674067,
+      34.1079417
+    ]
+  },
+  {
+    "name": "SOCES",
+    "coordinate": [
+      -118.5386981,
+      34.184081
+    ]
+  },
+  {
+    "name": "Bethesda University (Los Angeles Campus)",
+    "coordinate": [
+      -118.3174945,
+      34.0375137
+    ]
+  },
+  {
+    "name": "Marcus Garvey School",
+    "coordinate": [
+      -118.3233429,
+      33.9892123
+    ]
+  },
+  {
+    "name": "H. Ulysses S. Grant HS 200 Building",
+    "coordinate": [
+      -118.4163939,
+      34.179037
+    ]
+  },
+  {
+    "name": "Creative Skills Nursing School",
+    "coordinate": [
+      -118.2969223,
+      34.069207
+    ]
+  },
+  {
+    "name": "KIPP Promesa Prep",
+    "coordinate": [
+      -118.2198174,
+      34.0274829
+    ]
+  },
+  {
+    "name": "Endeavor College Prep",
+    "coordinate": [
+      -118.2198701,
+      34.0267984
+    ]
+  },
+  {
+    "name": "H. Ulysses S. Grant HS 100 Building",
+    "coordinate": [
+      -118.415295,
+      34.1790198
+    ]
+  },
+  {
+    "name": "H. Ulysses S. Grant HS bungalows",
+    "coordinate": [
+      -118.4172254,
+      34.1787925
+    ]
+  },
+  {
+    "name": "H. Ulysses S. Grant HS Oficce Building",
+    "coordinate": [
+      -118.4169451,
+      34.1791696
+    ]
+  },
+  {
+    "name": "H. Ulysses S. Grant HS 300 Building",
+    "coordinate": [
+      -118.4165194,
+      34.1780448
+    ]
+  },
+  {
+    "name": "H. Ulysses S. Grant HS 400 Building",
+    "coordinate": [
+      -118.4151193,
+      34.1780326
+    ]
+  },
+  {
+    "name": "H. Ulysses S. Grant HS 600 Building",
+    "coordinate": [
+      -118.4158046,
+      34.1772822
+    ]
+  },
+  {
+    "name": "Jack London Highschool for super-seniors",
+    "coordinate": [
+      -118.4148825,
+      34.1764628
+    ]
+  },
+  {
+    "name": "H. Ulysses S. Grant HS 700 Building",
+    "coordinate": [
+      -118.4152127,
+      34.1768298
+    ]
+  },
+  {
+    "name": "H. Ulysses S. Grant HS IC classrooms",
+    "coordinate": [
+      -118.4155973,
+      34.1768421
+    ]
+  },
+  {
+    "name": "H. Ulysses S. Grant HS ESL Classrooms",
+    "coordinate": [
+      -118.4148479,
+      34.176789
+    ]
+  },
+  {
+    "name": "ABA Beauty School",
+    "coordinate": [
+      -118.448405,
+      34.2240834
+    ]
+  },
+  {
+    "name": "COLEGIO DE BTO ACAD PALMAS DE VINO",
+    "coordinate": [
+      -75.241109,
+      9.399216
+    ]
+  },
+  {
+    "name": "LA Star Dance",
+    "coordinate": [
+      -118.5543122,
+      34.1724475
+    ]
+  },
+  {
+    "name": "Burbank Public Library",
+    "coordinate": [
+      -118.3064904,
+      34.183915
+    ]
+  },
+  {
+    "name": "Burbank Public Library - Buena Vista Branch",
+    "coordinate": [
+      -118.3303549,
+      34.1641363
+    ]
+  },
+  {
+    "name": "Los Angeles Public Library, Granada Hills Branch",
+    "coordinate": [
+      -118.4976448,
+      34.2643309
+    ]
+  },
+  {
+    "name": "Valley Plaza Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.401167,
+      34.1946742
+    ]
+  },
+  {
+    "name": "Van Nuys Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.4461528,
+      34.1839895
+    ]
+  },
+  {
+    "name": "Sunland-Tujunga Library",
+    "coordinate": [
+      -118.3013483,
+      34.2582533
+    ]
+  },
+  {
+    "name": "Casa Verdugo Branch Glendale Public Library",
+    "coordinate": [
+      -118.2554329,
+      34.1632363
+    ]
+  },
+  {
+    "name": "Pacoima Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.4292387,
+      34.2611918
+    ]
+  },
+  {
+    "name": "Brand Library & Art Center",
+    "coordinate": [
+      -118.2765332,
+      34.182052
+    ]
+  },
+  {
+    "name": "Montrose-Crescenta Branch Glendale Public Library",
+    "coordinate": [
+      -118.2325922,
+      34.2074195
+    ]
+  },
+  {
+    "name": "Grandview Branch Glendale Public Library",
+    "coordinate": [
+      -118.2855972,
+      34.1704587
+    ]
+  },
+  {
+    "name": "Burbank Public Library - Northwest Park Branch",
+    "coordinate": [
+      -118.3475786,
+      34.1850055
+    ]
+  },
+  {
+    "name": "Chatsworth Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.592637,
+      34.2569724
+    ]
+  },
+  {
+    "name": "La Crescenta Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.2403369,
+      34.224751
+    ]
+  },
+  {
+    "name": "Montrose Library",
+    "coordinate": [
+      -118.2326245,
+      34.2074718
+    ]
+  },
+  {
+    "name": "Woodland Hills Library",
+    "coordinate": [
+      -118.6107569,
+      34.1679001
+    ]
+  },
+  {
+    "name": "West Valley Regional Library",
+    "coordinate": [
+      -118.5481084,
+      34.1933954
+    ]
+  },
+  {
+    "name": "Encino-Tarzana Library",
+    "coordinate": [
+      -118.5300623,
+      34.1667364
+    ]
+  },
+  {
+    "name": "Calabasas Library",
+    "coordinate": [
+      -118.6466638,
+      34.1525395
+    ]
+  },
+  {
+    "name": "North Hollywood Regional Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.379487,
+      34.1656389
+    ]
+  },
+  {
+    "name": "Sun Valley Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.3709551,
+      34.2149243
+    ]
+  },
+  {
+    "name": "Sunland-Tujunga Library",
+    "coordinate": [
+      -118.3013151,
+      34.2582989
+    ]
+  },
+  {
+    "name": "Canoga Park Library",
+    "coordinate": [
+      -118.5900997,
+      34.2013652
+    ]
+  },
+  {
+    "name": "Mid-Valley Regional Library",
+    "coordinate": [
+      -118.4874477,
+      34.2349658
+    ]
+  },
+  {
+    "name": "Panorama City Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.4462952,
+      34.221946
+    ]
+  },
+  {
+    "name": "Northridge Library",
+    "coordinate": [
+      -118.5340909,
+      34.2350722
+    ]
+  },
+  {
+    "name": "Platt Library",
+    "coordinate": [
+      -118.6413032,
+      34.1862349
+    ]
+  },
+  {
+    "name": "Studio City Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.4055954,
+      34.1506611
+    ]
+  },
+  {
+    "name": "Los Angeles Times Library",
+    "coordinate": [
+      -118.340354,
+      34.2073245
+    ]
+  },
+  {
+    "name": "Grandview Library",
+    "coordinate": [
+      -118.2856035,
+      34.1704717
+    ]
+  },
+  {
+    "name": "Joseph F. Compese Memorial Library",
+    "coordinate": [
+      -118.5241092,
+      34.2622578
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.577317,
+      34.1861364
+    ]
+  },
+  {
+    "name": "University Library",
+    "coordinate": [
+      -118.529326,
+      34.2399669
+    ]
+  },
+  {
+    "name": "Los Angeles County Law Library",
+    "coordinate": [
+      -118.2456269,
+      34.0543819
+    ]
+  },
+  {
+    "name": "Mary Norton Clapp Library",
+    "coordinate": [
+      -118.2117741,
+      34.1258709
+    ]
+  },
+  {
+    "name": "Louis B Mayer Library",
+    "coordinate": [
+      -118.3100314,
+      34.1084859
+    ]
+  },
+  {
+    "name": "West Hollywood Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.3839392,
+      34.081937
+    ]
+  },
+  {
+    "name": "Glendale Downtown Central Library",
+    "coordinate": [
+      -118.253585,
+      34.1439971
+    ]
+  },
+  {
+    "name": "Beverly Hills Public Library",
+    "coordinate": [
+      -118.3991019,
+      34.072877
+    ]
+  },
+  {
+    "name": "Ocean Park Branch Santa Monica Public Library",
+    "coordinate": [
+      -118.483636,
+      34.0027398
+    ]
+  },
+  {
+    "name": "Santa Monica College Library",
+    "coordinate": [
+      -118.470092,
+      34.0160907
+    ]
+  },
+  {
+    "name": "Brentwood Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.4687138,
+      34.0526979
+    ]
+  },
+  {
+    "name": "Margaret Herrick Library",
+    "coordinate": [
+      -118.3767443,
+      34.0605657
+    ]
+  },
+  {
+    "name": "Robertson Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.3859111,
+      34.0483437
+    ]
+  },
+  {
+    "name": "Fairview Branch Library",
+    "coordinate": [
+      -118.4635887,
+      34.014622
+    ]
+  },
+  {
+    "name": "Benjamin Franklin Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.2122949,
+      34.0441788
+    ]
+  },
+  {
+    "name": "Cypress Park Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.2274092,
+      34.094517
+    ]
+  },
+  {
+    "name": "Peter M Khan Memorial Library",
+    "coordinate": [
+      -118.3697998,
+      34.0641767
+    ]
+  },
+  {
+    "name": "Vernon Public Library",
+    "coordinate": [
+      -118.2307863,
+      34.0050894
+    ]
+  },
+  {
+    "name": "Sigmund Hecht Library",
+    "coordinate": [
+      -118.3050844,
+      34.0624459
+    ]
+  },
+  {
+    "name": "Sons of the American Revolution Genealogical Library",
+    "coordinate": [
+      -118.257575,
+      34.1388969
+    ]
+  },
+  {
+    "name": "Braun Research Library",
+    "coordinate": [
+      -118.2061801,
+      34.1006659
+    ]
+  },
+  {
+    "name": "Blumenthal Library",
+    "coordinate": [
+      -118.4289682,
+      34.0663982
+    ]
+  },
+  {
+    "name": "Lincoln Heights Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.214034,
+      34.0761988
+    ]
+  },
+  {
+    "name": "Chinatown Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.2410863,
+      34.0606326
+    ]
+  },
+  {
+    "name": "Washington Irving Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.3292309,
+      34.0401717
+    ]
+  },
+  {
+    "name": "Atwater Village Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.259136,
+      34.1200279
+    ]
+  },
+  {
+    "name": "Cahuenga Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.288964,
+      34.0911222
+    ]
+  },
+  {
+    "name": "Echo Park Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.2574018,
+      34.0671091
+    ]
+  },
+  {
+    "name": "Los Angeles Public Library",
+    "coordinate": [
+      -118.2134872,
+      34.1376208
+    ]
+  },
+  {
+    "name": "Mar Vista Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.4289671,
+      34.0058446
+    ]
+  },
+  {
+    "name": "Wilshire Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.311743,
+      34.0744997
+    ]
+  },
+  {
+    "name": "Vernon Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.256184,
+      34.0025142
+    ]
+  },
+  {
+    "name": "Junipero Serra Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.274326,
+      34.0017495
+    ]
+  },
+  {
+    "name": "Felipe De Neve Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.2840284,
+      34.063239
+    ]
+  },
+  {
+    "name": "Jefferson Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.3186867,
+      34.0258455
+    ]
+  },
+  {
+    "name": "Baldwin Hills Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.352604,
+      34.0282866
+    ]
+  },
+  {
+    "name": "Memorial Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.3353543,
+      34.0625105
+    ]
+  },
+  {
+    "name": "Palisades Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.525094,
+      34.0440167
+    ]
+  },
+  {
+    "name": "Culver City Julian Dixon Library",
+    "coordinate": [
+      -118.397021,
+      34.0075118
+    ]
+  },
+  {
+    "name": "Pio Pico - Koreatown Branch Library",
+    "coordinate": [
+      -118.3070278,
+      34.0600478
+    ]
+  },
+  {
+    "name": "Leavey Library",
+    "coordinate": [
+      -118.282881,
+      34.0217725
+    ]
+  },
+  {
+    "name": "Exposition Park-Doctor Mary McLeod Bethune Regional Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.308497,
+      34.0143035
+    ]
+  },
+  {
+    "name": "Palms-Rancho Park Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.418204,
+      34.0337505
+    ]
+  },
+  {
+    "name": "Silver Lake Public Library",
+    "coordinate": [
+      -118.2595989,
+      34.1003503
+    ]
+  },
+  {
+    "name": "Coe Memorial Library",
+    "coordinate": [
+      -118.4824615,
+      34.0846882
+    ]
+  },
+  {
+    "name": "Martin Luther King Library",
+    "coordinate": [
+      -118.2927926,
+      34.0892319
+    ]
+  },
+  {
+    "name": "Charles E. Young Research Library",
+    "coordinate": [
+      -118.4414896,
+      34.074913
+    ]
+  },
+  {
+    "name": "Powell Library",
+    "coordinate": [
+      -118.4421788,
+      34.0715674
+    ]
+  },
+  {
+    "name": "Southern Regional Library Facility",
+    "coordinate": [
+      -118.4541965,
+      34.0710266
+    ]
+  },
+  {
+    "name": "Goldwyn-Hollywood Regional Branch Public Library",
+    "coordinate": [
+      -118.3285246,
+      34.1004147
+    ]
+  },
+  {
+    "name": "Fairfax Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.3535513,
+      34.0717719
+    ]
+  },
+  {
+    "name": "Will and Ariel Durant Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.3456316,
+      34.09766
+    ]
+  },
+  {
+    "name": "West Los Angeles Regional Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.4501857,
+      34.0456773
+    ]
+  },
+  {
+    "name": "Los Feliz Library",
+    "coordinate": [
+      -118.2870806,
+      34.1051009
+    ]
+  },
+  {
+    "name": "ONE National Gay & Lesbian Archives at the USC Libraries",
+    "coordinate": [
+      -118.2815568,
+      34.0310386
+    ]
+  },
+  {
+    "name": "J Thomas McCarthy Library",
+    "coordinate": [
+      -118.2768439,
+      34.0313229
+    ]
+  },
+  {
+    "name": "Pico-Union Branch LA Public Library",
+    "coordinate": [
+      -118.2798553,
+      34.0510229
+    ]
+  },
+  {
+    "name": "Los Angeles Public Library",
+    "coordinate": [
+      -118.255027,
+      34.0502856
+    ]
+  },
+  {
+    "name": "Norris Medical Library",
+    "coordinate": [
+      -118.2048863,
+      34.0609238
+    ]
+  },
+  {
+    "name": "Adams Square Library Connection",
+    "coordinate": [
+      -118.2415027,
+      34.1336876
+    ]
+  },
+  {
+    "name": "Montana Branch Santa Monica Public Library",
+    "coordinate": [
+      -118.4919518,
+      34.0344814
+    ]
+  },
+  {
+    "name": "Seaver Science Library",
+    "coordinate": [
+      -118.2887561,
+      34.0195806
+    ]
+  },
+  {
+    "name": "Los Angeles County Library - Topanga Branch",
+    "coordinate": [
+      -118.6034911,
+      34.0899878
+    ]
+  },
+  {
+    "name": "Rosenfeld Library",
+    "coordinate": [
+      -118.4434665,
+      34.074382
+    ]
+  },
+  {
+    "name": "Pico Branch Library",
+    "coordinate": [
+      -118.4681195,
+      34.0211784
+    ]
+  },
+  {
+    "name": "Arts Library",
+    "coordinate": [
+      -118.439347,
+      34.0741881
+    ]
+  },
+  {
+    "name": "Science and Engineering Library – Engineering and Mathematical Sciences",
+    "coordinate": [
+      -118.4426067,
+      34.0690663
+    ]
+  },
+  {
+    "name": "UCLA Music Library",
+    "coordinate": [
+      -118.440394,
+      34.0710002
+    ]
+  },
+  {
+    "name": "Science & Engineering Library",
+    "coordinate": [
+      -118.440779,
+      34.0692678
+    ]
+  },
+  {
+    "name": "UCLA Louise M. Darling Biomedical Library",
+    "coordinate": [
+      -118.442138,
+      34.0663256
+    ]
+  },
+  {
+    "name": "Hugh & Hazel Darling Law Library",
+    "coordinate": [
+      -118.43826,
+      34.072651
+    ]
+  },
+  {
+    "name": "Edendale Branch L A Public Library",
+    "coordinate": [
+      -118.2622637,
+      34.0780432
+    ]
+  },
+  {
+    "name": "Memorial Branch Library",
+    "coordinate": [
+      -118.3315488,
+      34.0573246
+    ]
+  },
+  {
+    "name": "Westwood Branch Library",
+    "coordinate": [
+      -118.441815,
+      34.0577643
+    ]
+  },
+  {
+    "name": "Pacific Park Library",
+    "coordinate": [
+      -118.2649165,
+      34.1396696
+    ]
+  },
+  {
+    "name": "West Los Angeles College Library",
+    "coordinate": [
+      -118.386074,
+      34.0039413
+    ]
+  },
+  {
+    "name": "Gnomon Library & Learning Resource Center",
+    "coordinate": [
+      -118.3297012,
+      34.089759
+    ]
+  },
+  {
+    "name": "Adams Square Library Connection",
+    "coordinate": [
+      -118.241496,
+      34.1336797
+    ]
+  },
+  {
+    "name": "Alma Reaves Woods - Watts Branch Library",
+    "coordinate": [
+      -118.2466129,
+      33.9440131
+    ]
+  },
+  {
+    "name": "Westchester-Loyola Village Branch Library",
+    "coordinate": [
+      -118.417116,
+      33.9594189
+    ]
+  },
+  {
+    "name": "Venice-Abbot Kinney Memorial Branch",
+    "coordinate": [
+      -118.4652091,
+      33.9876596
+    ]
+  },
+  {
+    "name": "Bilbrew Library",
+    "coordinate": [
+      -118.2305445,
+      33.9158692
+    ]
+  },
+  {
+    "name": "Lawndale Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.3542318,
+      33.8985378
+    ]
+  },
+  {
+    "name": "Graham Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.238338,
+      33.9598869
+    ]
+  },
+  {
+    "name": "Huntington Park Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.2186834,
+      33.9802923
+    ]
+  },
+  {
+    "name": "Dr. Martin Luther King Jr. Library",
+    "coordinate": [
+      -118.2658069,
+      33.8676619
+    ]
+  },
+  {
+    "name": "Morningside Park Branch City of Inglewood Public Library",
+    "coordinate": [
+      -118.3278526,
+      33.9605695
+    ]
+  },
+  {
+    "name": "Crenshaw-Imperial Branch City of Inglewood Public Library",
+    "coordinate": [
+      -118.3270189,
+      33.9333477
+    ]
+  },
+  {
+    "name": "View Park Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.3417424,
+      33.9927909
+    ]
+  },
+  {
+    "name": "Woodcrest Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.2999475,
+      33.9398371
+    ]
+  },
+  {
+    "name": "Wiseburn Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.3736029,
+      33.9097642
+    ]
+  },
+  {
+    "name": "Vermont Square Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.2959044,
+      33.9998658
+    ]
+  },
+  {
+    "name": "John Muir Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.2921362,
+      33.9816058
+    ]
+  },
+  {
+    "name": "Mark Twain Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.2829325,
+      33.9484007
+    ]
+  },
+  {
+    "name": "Hyde Park Miriam Matthews Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.318226,
+      33.9747922
+    ]
+  },
+  {
+    "name": "Ascot Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.2746439,
+      33.9744865
+    ]
+  },
+  {
+    "name": "Angeles Mesa Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.3227646,
+      33.9948594
+    ]
+  },
+  {
+    "name": "Lennox Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.3520196,
+      33.9383472
+    ]
+  },
+  {
+    "name": "Hermosa Beach Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.395544,
+      33.8642572
+    ]
+  },
+  {
+    "name": "Hawthorne Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.3542415,
+      33.9172364
+    ]
+  },
+  {
+    "name": "Willowbrook Library",
+    "coordinate": [
+      -118.2382682,
+      33.9253257
+    ]
+  },
+  {
+    "name": "Lloyd Taber-Marina del Rey Library",
+    "coordinate": [
+      -118.4431338,
+      33.9828505
+    ]
+  },
+  {
+    "name": "William H. Hannon Library",
+    "coordinate": [
+      -118.419226,
+      33.9707611
+    ]
+  },
+  {
+    "name": "Library Addition (LIB)",
+    "coordinate": [
+      -118.2560723,
+      33.863268
+    ]
+  },
+  {
+    "name": "Torrance Public Library, Northern branch",
+    "coordinate": [
+      -118.3354415,
+      33.8726031
+    ]
+  },
+  {
+    "name": "Manhattan Heights Library",
+    "coordinate": [
+      -118.3854475,
+      33.8870414
+    ]
+  },
+  {
+    "name": "Masao W Satow Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.3269357,
+      33.9000096
+    ]
+  },
+  {
+    "name": "Gardena Mayme Dear Memorial Library",
+    "coordinate": [
+      -118.3075842,
+      33.88223
+    ]
+  },
+  {
+    "name": "Redondo Beach Public Library, Northern Branch",
+    "coordinate": [
+      -118.376626,
+      33.8725406
+    ]
+  },
+  {
+    "name": "Manhattan Beach Library",
+    "coordinate": [
+      -118.4103626,
+      33.8868719
+    ]
+  },
+  {
+    "name": "Compton Library",
+    "coordinate": [
+      -118.2258455,
+      33.8955209
+    ]
+  },
+  {
+    "name": "Leland R Weaver Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.2015129,
+      33.9441022
+    ]
+  },
+  {
+    "name": "Inglewood Public Library",
+    "coordinate": [
+      -118.3556324,
+      33.9622092
+    ]
+  },
+  {
+    "name": "Playa Vista Library",
+    "coordinate": [
+      -118.4255,
+      33.9701814
+    ]
+  },
+  {
+    "name": "Florence Library",
+    "coordinate": [
+      -118.248024,
+      33.967861
+    ]
+  },
+  {
+    "name": "Temple City Library",
+    "coordinate": [
+      -118.0572183,
+      34.1083501
+    ]
+  },
+  {
+    "name": "Fairchild Library",
+    "coordinate": [
+      -118.1248005,
+      34.1373495
+    ]
+  },
+  {
+    "name": "East Los Angeles Public Library",
+    "coordinate": [
+      -118.1597369,
+      34.0339083
+    ]
+  },
+  {
+    "name": "La Pintoresca Branch Pasadena Public Library",
+    "coordinate": [
+      -118.1496026,
+      34.1692893
+    ]
+  },
+  {
+    "name": "Shatford Library",
+    "coordinate": [
+      -118.1168511,
+      34.1453012
+    ]
+  },
+  {
+    "name": "La Habra Branch Library",
+    "coordinate": [
+      -117.9442849,
+      33.9324548
+    ]
+  },
+  {
+    "name": "Altadena Public Library",
+    "coordinate": [
+      -118.1371862,
+      34.1891869
+    ]
+  },
+  {
+    "name": "City Terrace Library",
+    "coordinate": [
+      -118.1780648,
+      34.0559338
+    ]
+  },
+  {
+    "name": "Fullerton Public Library",
+    "coordinate": [
+      -117.9305366,
+      33.8707118
+    ]
+  },
+  {
+    "name": "Hill Avenue Branch Pasadena Public Library",
+    "coordinate": [
+      -118.121816,
+      34.1450451
+    ]
+  },
+  {
+    "name": "Norwalk Library",
+    "coordinate": [
+      -118.0693754,
+      33.9166169
+    ]
+  },
+  {
+    "name": "Clifton M. Brakensiek Library",
+    "coordinate": [
+      -118.1214345,
+      33.8824482
+    ]
+  },
+  {
+    "name": "Allendale Branch Pasadena Public Library",
+    "coordinate": [
+      -118.1452276,
+      34.1261897
+    ]
+  },
+  {
+    "name": "Monrovia Public Library",
+    "coordinate": [
+      -118.0022572,
+      34.1486308
+    ]
+  },
+  {
+    "name": "Cerritos Public Library",
+    "coordinate": [
+      -118.0645849,
+      33.8670085
+    ]
+  },
+  {
+    "name": "Arcadia Public Library",
+    "coordinate": [
+      -118.0319199,
+      34.1284963
+    ]
+  },
+  {
+    "name": "Arroyo Seco Regional Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.1864612,
+      34.1136199
+    ]
+  },
+  {
+    "name": "El Sereno Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.1739606,
+      34.0875099
+    ]
+  },
+  {
+    "name": "R L Stevenson Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.1981276,
+      34.0275127
+    ]
+  },
+  {
+    "name": "Hastings Branch Pasadena Public Library",
+    "coordinate": [
+      -118.0820133,
+      34.1580621
+    ]
+  },
+  {
+    "name": "La Cañada Flintridge Library",
+    "coordinate": [
+      -118.1940523,
+      34.2028277
+    ]
+  },
+  {
+    "name": "La Puente Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -117.950897,
+      34.0191781
+    ]
+  },
+  {
+    "name": "Maywood César Chávez Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.1889603,
+      33.9877918
+    ]
+  },
+  {
+    "name": "Commerce Public Library",
+    "coordinate": [
+      -118.1561817,
+      34.0005691
+    ]
+  },
+  {
+    "name": "El Camino Real Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.1778051,
+      34.0237105
+    ]
+  },
+  {
+    "name": "San Gabriel Public Library",
+    "coordinate": [
+      -118.0992358,
+      34.0958423
+    ]
+  },
+  {
+    "name": "Santa Catalina Branch Pasadena Public Library",
+    "coordinate": [
+      -118.129792,
+      34.1691729
+    ]
+  },
+  {
+    "name": "Sierra Madre Public Library",
+    "coordinate": [
+      -118.0620475,
+      34.1614576
+    ]
+  },
+  {
+    "name": "Sunkist Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -117.9768351,
+      34.0552144
+    ]
+  },
+  {
+    "name": "Rivera Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.1009606,
+      33.9689269
+    ]
+  },
+  {
+    "name": "Pico Rivera Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.0892349,
+      33.9919574
+    ]
+  },
+  {
+    "name": "Los Nietos Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.0723363,
+      33.9650917
+    ]
+  },
+  {
+    "name": "Chet Holifield Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.1200693,
+      33.9933465
+    ]
+  },
+  {
+    "name": "West Covina Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -117.9406192,
+      34.0711207
+    ]
+  },
+  {
+    "name": "Alondra Library",
+    "coordinate": [
+      -118.0783079,
+      33.8879282
+    ]
+  },
+  {
+    "name": "Bell Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.1886824,
+      33.9786253
+    ]
+  },
+  {
+    "name": "Bell Gardens Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.1506254,
+      33.9666807
+    ]
+  },
+  {
+    "name": "Azusa City Library",
+    "coordinate": [
+      -117.9053403,
+      34.1347297
+    ]
+  },
+  {
+    "name": "La Mirada Library",
+    "coordinate": [
+      -118.0107894,
+      33.9058963
+    ]
+  },
+  {
+    "name": "East Rancho Dominguez Branch Los Angeles County Public Library",
+    "coordinate": [
+      -118.1975704,
+      33.8964046
+    ]
+  },
+  {
+    "name": "El Monte Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.0356225,
+      34.0669541
+    ]
+  },
+  {
+    "name": "Duarte Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -117.9779407,
+      34.1381741
+    ]
+  },
+  {
+    "name": "Cudahy Library",
+    "coordinate": [
+      -118.17459,
+      33.9594776
+    ]
+  },
+  {
+    "name": "Bruggemeyer Memorial Library",
+    "coordinate": [
+      -118.1251429,
+      34.0590388
+    ]
+  },
+  {
+    "name": "Irwindale Public Library",
+    "coordinate": [
+      -117.9330567,
+      34.1039225
+    ]
+  },
+  {
+    "name": "Live Oak Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.0317768,
+      34.1069305
+    ]
+  },
+  {
+    "name": "Norwood Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.0159742,
+      34.087034
+    ]
+  },
+  {
+    "name": "South Pasadena Public Library",
+    "coordinate": [
+      -118.1557794,
+      34.1142732
+    ]
+  },
+  {
+    "name": "Lamanda Park Branch Pasadena Public Library",
+    "coordinate": [
+      -118.0983209,
+      34.1434844
+    ]
+  },
+  {
+    "name": "Linda Vista Branch Pasadena Public Library",
+    "coordinate": [
+      -118.1778501,
+      34.1700063
+    ]
+  },
+  {
+    "name": "Anthony Quinn Library",
+    "coordinate": [
+      -118.1800207,
+      34.0407904
+    ]
+  },
+  {
+    "name": "Dorothy Hooper Library",
+    "coordinate": [
+      -118.1217014,
+      34.0983912
+    ]
+  },
+  {
+    "name": "Jack Miller Memorial Library",
+    "coordinate": [
+      -118.1253045,
+      34.0915246
+    ]
+  },
+  {
+    "name": "Carl W Mischke Memorial Library",
+    "coordinate": [
+      -118.053401,
+      34.1080639
+    ]
+  },
+  {
+    "name": "Chevy Chase Branch Glendale Public Library",
+    "coordinate": [
+      -118.1999942,
+      34.1738059
+    ]
+  },
+  {
+    "name": "Malabar Branch Los Angeles Public Library",
+    "coordinate": [
+      -118.1978346,
+      34.0507475
+    ]
+  },
+  {
+    "name": "William T Boyce Library",
+    "coordinate": [
+      -117.9182657,
+      33.8756008
+    ]
+  },
+  {
+    "name": "Kennedy Library",
+    "coordinate": [
+      -118.1675,
+      34.0675
+    ]
+  },
+  {
+    "name": "Downey City Library",
+    "coordinate": [
+      -118.1289487,
+      33.9397452
+    ]
+  },
+  {
+    "name": "Paramount Library",
+    "coordinate": [
+      -118.1609976,
+      33.8857239
+    ]
+  },
+  {
+    "name": "Bailey Library",
+    "coordinate": [
+      -118.1487636,
+      34.0404818
+    ]
+  },
+  {
+    "name": "Artesia Library",
+    "coordinate": [
+      -118.0791032,
+      33.8606027
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.177583,
+      33.8575499
+    ]
+  },
+  {
+    "name": "Whittwood Branch Whittier Public Library",
+    "coordinate": [
+      -117.9935306,
+      33.9398412
+    ]
+  },
+  {
+    "name": "Hollydale Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.1686863,
+      33.9177213
+    ]
+  },
+  {
+    "name": "Montebello Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.1154411,
+      34.0207015
+    ]
+  },
+  {
+    "name": "Greenwood Library",
+    "coordinate": [
+      -118.1305257,
+      33.97347
+    ]
+  },
+  {
+    "name": "Lynwood Library",
+    "coordinate": [
+      -118.1991245,
+      33.9271895
+    ]
+  },
+  {
+    "name": "Hacienda Heights Public Library",
+    "coordinate": [
+      -117.9641125,
+      33.9935602
+    ]
+  },
+  {
+    "name": "Rosemead Library",
+    "coordinate": [
+      -118.0772039,
+      34.0802728
+    ]
+  },
+  {
+    "name": "Whittier Public Library",
+    "coordinate": [
+      -118.0346727,
+      33.9740949
+    ]
+  },
+  {
+    "name": "San Rafael Branch Pasadena Public Library",
+    "coordinate": [
+      -118.1757563,
+      34.1357196
+    ]
+  },
+  {
+    "name": "South El Monte Branch County of Los Angeles Public Library",
+    "coordinate": [
+      -118.0466257,
+      34.0447744
+    ]
+  },
+  {
+    "name": "Alhambra Civic Center Library",
+    "coordinate": [
+      -118.1275059,
+      34.0930938
+    ]
+  },
+  {
+    "name": "South Whittier Library",
+    "coordinate": [
+      -118.0245143,
+      33.9255663
+    ]
+  },
+  {
+    "name": "Sorensen Library",
+    "coordinate": [
+      -118.0624583,
+      33.9795196
+    ]
+  },
+  {
+    "name": "Arboretum Library",
+    "coordinate": [
+      -118.0515746,
+      34.1442249
+    ]
+  },
+  {
+    "name": "Hunt Libary",
+    "coordinate": [
+      -117.9550555,
+      33.869186
+    ]
+  },
+  {
+    "name": "James Lemont Fogg Memorial Library",
+    "coordinate": [
+      -118.185255,
+      34.1692688
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.1168029,
+      34.1452609
+    ]
+  },
+  {
+    "name": "Baldwin Park Library",
+    "coordinate": [
+      -117.9650863,
+      34.0879872
+    ]
+  },
+  {
+    "name": "Michelle Obama Library",
+    "coordinate": [
+      -118.1846256,
+      33.861184
+    ]
+  },
+  {
+    "name": "David Allen Hubbard Library",
+    "coordinate": [
+      -118.1401529,
+      34.147551
+    ]
+  },
+  {
+    "name": "Monrovia Public Library",
+    "coordinate": [
+      -118.0020798,
+      34.1486505
+    ]
+  },
+  {
+    "name": "Library",
+    "coordinate": [
+      -118.0887686,
+      33.8557093
+    ]
+  },
+  {
+    "name": "",
+    "coordinate": [
+      -118.0943833,
+      33.8737703
+    ]
+  },
+  {
+    "name": "County of Los Angeles Public Library",
+    "coordinate": [
+      -118.0776361,
+      33.8605871
+    ]
+  },
+  {
+    "name": "Arcadia High School Library",
+    "coordinate": [
+      -118.0387349,
+      34.1300806
+    ]
+  },
+  {
+    "name": "Los Angeles Public Library, El Sereno Branch",
+    "coordinate": [
+      -118.168742,
+      34.0892586
+    ]
+  }
+]

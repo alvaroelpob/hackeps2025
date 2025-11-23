@@ -1,0 +1,6379 @@
+[
+	{
+		"type": "museum",
+		"position": [
+			-118.3020299,
+			34.1548971
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3102089,
+			34.2065267
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2882243,
+			34.2526144
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.2169934,
+			34.2065443
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.4990819,
+			34.1598323
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2866876,
+			34.1629864
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.338652,
+			34.149794
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4808651,
+			34.1831878
+		]
+	},
+	{
+		"type": "fountain",
+		"position": [
+			-118.5315326,
+			34.2399064
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3076242,
+			34.1546797
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3120039,
+			34.1819195
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.4127643,
+			34.1870565
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.4476088,
+			34.1528237
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3947709,
+			34.2587569
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.5789633,
+			34.1830943
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.6403587,
+			34.1577329
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3740631,
+			34.1661564
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3122422,
+			34.1852168
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.6000321,
+			34.2017487
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.6048321,
+			34.1837606
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3735791,
+			34.1636693
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3732904,
+			34.1632552
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.5979738,
+			34.1677114
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3016407,
+			34.1551702
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3623802,
+			34.1646686
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3761884,
+			34.1647244
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4666935,
+			34.2109582
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.2976613,
+			34.2498457
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.6150603,
+			34.259803
+		]
+	},
+	{
+		"type": "coffee",
+		"position": [
+			-118.6357568,
+			34.2380984
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.6437397,
+			34.166183
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.6012125,
+			34.2023612
+		]
+	},
+	{
+		"type": "community_centre",
+		"position": [
+			-118.601259,
+			34.2025085
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3459533,
+			34.1519106
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3734358,
+			34.1633925
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.5456583,
+			34.2347397
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.5452779,
+			34.2348664
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3992767,
+			34.1860782
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.6257498,
+			34.1919958
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.6121884,
+			34.1764656
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.4453984,
+			34.2159491
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.3609467,
+			34.1859163
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.5281174,
+			34.2362226
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.603564,
+			34.1768492
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.6039868,
+			34.1888174
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.49897,
+			34.2565754
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.211093,
+			34.201409
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2094927,
+			34.1982042
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2295444,
+			34.1665872
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2560372,
+			34.1508921
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3335606,
+			34.1726045
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.5266742,
+			34.2399103
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.5574184,
+			34.2402082
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.5020379,
+			34.1923923
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4729706,
+			34.1794341
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.4988972,
+			34.21107
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.5251291,
+			34.2611353
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2894899,
+			34.1663216
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.5662233,
+			34.2569884
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3954205,
+			34.2654165
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.318145,
+			34.1728556
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.603009,
+			34.1911942
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.6010856,
+			34.2007921
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.6458805,
+			34.1531279
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.6013974,
+			34.2022461
+		]
+	},
+	{
+		"type": "restaurant",
+		"position": [
+			-118.599981,
+			34.2570847
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.6036631,
+			34.2570274
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.6101024,
+			34.2637712
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.5765305,
+			34.1838564
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.344921,
+			34.1687432
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3121443,
+			34.1836616
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3366125,
+			34.1519737
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2102113,
+			34.2000799
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.571643,
+			34.1688565
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.588185,
+			34.2331818
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3750709,
+			34.1662175
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2562991,
+			34.1789731
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.467129,
+			34.1546356
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2557193,
+			34.1500137
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.5076958,
+			34.1599841
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3153197,
+			34.1848094
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.5000677,
+			34.2138847
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3693889,
+			34.1578801
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3800118,
+			34.1742063
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.6457184,
+			34.2099267
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.6254357,
+			34.1931099
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4521712,
+			34.1699878
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3649648,
+			34.165113
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4939725,
+			34.2427708
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3115773,
+			34.2050398
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4602769,
+			34.1882714
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.231102,
+			34.2064138
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.6465498,
+			34.1522839
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2439449,
+			34.2233541
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.5876208,
+			34.1667312
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4978907,
+			34.0089236
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.5640877,
+			34.0449798
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2477765,
+			34.0578028
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2473442,
+			34.0582433
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2754641,
+			34.0831976
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4893045,
+			34.0090592
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.468435,
+			34.0275533
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3374067,
+			34.0115427
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3557718,
+			34.0747293
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3392659,
+			34.1121858
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.305447,
+			34.0617936
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3404683,
+			34.1026841
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2857455,
+			34.0140449
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3303138,
+			34.1017184
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2303776,
+			34.0315046
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2505295,
+			34.0532901
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2356539,
+			34.035111
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.4719522,
+			34.0176246
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.208567,
+			34.087946
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2087291,
+			34.0880168
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2089926,
+			34.0876327
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2079465,
+			34.0882311
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2077866,
+			34.0884069
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2080785,
+			34.0880808
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2081166,
+			34.0885411
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2085515,
+			34.0881563
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2084059,
+			34.1284352
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4581913,
+			34.0542703
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.2098577,
+			34.1296366
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2502834,
+			34.0552409
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2502721,
+			34.051389
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3948726,
+			34.0259809
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3950753,
+			34.025862
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4961442,
+			34.0100859
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3588316,
+			34.0636978
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.4033864,
+			34.0709054
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.4822222,
+			34.0841667
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.2097222,
+			34.1297222
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.3484706,
+			34.0626106
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2396504,
+			34.0560149
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.447994,
+			34.0464645
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4396518,
+			34.0417024
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4445262,
+			34.0634558
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3372222,
+			34.0991667
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2590477,
+			34.0619856
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3762668,
+			34.0776752
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.325,
+			34.0608333
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2856302,
+			34.0214018
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4973024,
+			34.0169543
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4957074,
+			34.0226678
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2984085,
+			34.0330678
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3392438,
+			34.100009
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2120173,
+			34.0702887
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2466667,
+			34.1277778
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2085387,
+			34.1293636
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4025776,
+			34.0075117
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.4844787,
+			34.0036108
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2817076,
+			34.1483813
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3697998,
+			34.0641767
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.4838701,
+			34.0019857
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.246095,
+			34.1284656
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3425,
+			34.1019444
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.205806,
+			34.1004643
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3563873,
+			34.0632232
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.490101,
+			34.0224602
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3268236,
+			34.1006933
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3401037,
+			34.1014285
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3450928,
+			34.1015749
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3450247,
+			34.1013942
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3224708,
+			34.1016533
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.323799,
+			34.1017615
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3230703,
+			34.1015311
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3267026,
+			34.1036215
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3265589,
+			34.1022686
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3268493,
+			34.1026991
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3266737,
+			34.0981249
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3265489,
+			34.0989239
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3387159,
+			34.1016688
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3402721,
+			34.1016763
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3291564,
+			34.101486
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3387089,
+			34.1014334
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4012372,
+			34.0722805
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.401718,
+			34.0537224
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3969816,
+			34.021582
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.3767611,
+			34.0860188
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3929434,
+			34.0264565
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4427689,
+			34.0577525
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.286046,
+			34.0224487
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2912417,
+			34.0206455
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2840111,
+			34.0166212
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2836227,
+			34.0159444
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2888227,
+			34.0170844
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.2858504,
+			34.0153459
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2864729,
+			34.0159714
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2813214,
+			34.0234462
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.4568226,
+			34.000023
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.377909,
+			34.0652962
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3940665,
+			34.0231065
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.5924232,
+			34.1119007
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.4477671,
+			34.0146842
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2603974,
+			34.0984408
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.4792614,
+			34.1245456
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2752081,
+			34.0582653
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3079793,
+			34.0984685
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2935673,
+			34.0997069
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2936452,
+			34.1004021
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.2945342,
+			34.0838962
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.281268,
+			34.1485739
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3003722,
+			34.1182134
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2838104,
+			34.1327053
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2734114,
+			34.1218839
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2841734,
+			34.1491552
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3172215,
+			34.1426724
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3232599,
+			34.1012686
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3243265,
+			34.0984868
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3249459,
+			34.1000212
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.2869442,
+			34.0984669
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.4041954,
+			34.0113073
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4652543,
+			34.0597994
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.322108,
+			34.0846601
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3169132,
+			34.0841257
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4296733,
+			34.0764577
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4531248,
+			34.0753478
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3291584,
+			34.0975525
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3300585,
+			34.0959378
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3285165,
+			34.1000725
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3271192,
+			34.1002933
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3366539,
+			34.1007914
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3380408,
+			34.1012141
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3384447,
+			34.1012826
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3383269,
+			34.101077
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3443696,
+			34.0746826
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3457497,
+			34.0764283
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3401591,
+			34.1011651
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3398135,
+			34.1011636
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3414286,
+			34.1019411
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3409561,
+			34.1020273
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.4147892,
+			34.0521577
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.4153035,
+			34.0531338
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.4581835,
+			34.0450808
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.2628478,
+			34.0782245
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2505828,
+			34.0722536
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2489274,
+			34.0566038
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2721969,
+			34.0671829
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2766451,
+			34.0635243
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2780834,
+			34.0601428
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2710895,
+			34.0610338
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.359902,
+			34.0632021
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3586367,
+			34.0641763
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3489121,
+			34.062696
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2671184,
+			34.0517215
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2680522,
+			34.0341367
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3866794,
+			34.1014579
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.4152919,
+			34.0521088
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3361185,
+			34.1085321
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2846861,
+			34.034201
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2480938,
+			34.0980004
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2505946,
+			34.0544575
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2365296,
+			34.0453758
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2385695,
+			34.0504241
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2400218,
+			34.0506792
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2528547,
+			34.0465628
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2510922,
+			34.04676
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2524211,
+			34.0457199
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2670572,
+			34.0444911
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.268063,
+			34.0457405
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2592624,
+			34.0402603
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2472636,
+			34.0284646
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3574087,
+			34.0409267
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2137699,
+			34.0445617
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3739858,
+			34.0952175
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2063864,
+			34.0964138
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2069066,
+			34.0931734
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2084019,
+			34.0878967
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2093808,
+			34.087541
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2249475,
+			34.0784887
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.2319323,
+			34.1456205
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3748251,
+			34.064423
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3834059,
+			34.0832086
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.386419,
+			34.0828339
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4037049,
+			34.143423
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3623937,
+			34.1398181
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3468115,
+			34.1400272
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.495295,
+			34.0318961
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4619476,
+			34.023859
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2561797,
+			34.0068623
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2654725,
+			34.0445489
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2646054,
+			34.0446975
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2543558,
+			34.1488453
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2545819,
+			34.1437557
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4750962,
+			34.0789892
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3565335,
+			34.1388332
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3528881,
+			34.1378895
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3568289,
+			34.1415257
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3525503,
+			34.1369696
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.5920476,
+			34.1113131
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.24766,
+			34.0505081
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.251249,
+			34.0463914
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.248239,
+			34.0486661
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2513692,
+			34.0461069
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2499101,
+			34.0469745
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.2495067,
+			34.046939
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2506728,
+			34.0443411
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2485025,
+			34.0453388
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2494691,
+			34.0451574
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2490914,
+			34.0448374
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.248791,
+			34.0449867
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.25064,
+			34.0422696
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.253128,
+			34.0440373
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.252871,
+			34.0443076
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.252682,
+			34.0445778
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.260493,
+			34.04898
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.260267,
+			34.0439582
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2632396,
+			34.0417828
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.254564,
+			34.0442757
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2591278,
+			34.0491046
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.241386,
+			34.0501344
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.489969,
+			34.0221535
+		]
+	},
+	{
+		"type": "fountain",
+		"position": [
+			-118.2851105,
+			34.025283
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3536951,
+			34.1376129
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.4468559,
+			34.0627411
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4866093,
+			34.0111664
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3344322,
+			34.1013143
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3362662,
+			34.101358
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.347234,
+			34.1358987
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.5251993,
+			34.0484028
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4976623,
+			34.0082412
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4975285,
+			34.0084556
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.497388,
+			34.0085097
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4972671,
+			34.0086078
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4980493,
+			34.0082053
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.497834,
+			34.0082275
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4979072,
+			34.0080936
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4976518,
+			34.0083499
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.2570711,
+			34.1431335
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.4186017,
+			34.057417
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3557241,
+			34.1379647
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4434866,
+			34.072732
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.357634,
+			34.064016
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2081438,
+			34.1306943
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2085581,
+			34.1293874
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3363038,
+			34.1005001
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3215803,
+			34.0558844
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4140289,
+			34.0081691
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2072419,
+			34.065892
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2832924,
+			34.0167077
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3807341,
+			34.0175884
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2412828,
+			34.047661
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2894666,
+			34.1495694
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.2916172,
+			34.1043591
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2388706,
+			34.0559729
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2378127,
+			34.0572276
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.4003857,
+			34.019173
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3343462,
+			34.1140011
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.4016207,
+			34.0724443
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3608216,
+			34.0636022
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.356777,
+			34.0636986
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3611893,
+			34.0623507
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3539888,
+			34.1381489
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4864971,
+			34.0012867
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3284417,
+			34.0954687
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.3235423,
+			34.113902
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3274734,
+			34.1017451
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.328183,
+			34.1017488
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3354504,
+			34.1016875
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3347591,
+			34.1016897
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3265684,
+			34.1031907
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2873012,
+			34.0163973
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2482057,
+			34.0569691
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.4969387,
+			34.0206275
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2838195,
+			34.0164758
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2861289,
+			34.0163638
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3188145,
+			34.0849936
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.5931396,
+			34.111408
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3583969,
+			34.071553
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3548501,
+			34.1363607
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.353773,
+			34.1361909
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2798693,
+			34.1328617
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3285027,
+			34.1017424
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3288753,
+			34.101734
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3578222,
+			34.141566
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.3129555,
+			34.1015264
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2961911,
+			34.1181462
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3536505,
+			34.1396122
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2670691,
+			34.1338137
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3259517,
+			34.1017545
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3259514,
+			34.1015195
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3244772,
+			34.1015241
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3237706,
+			34.1015292
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.5651477,
+			34.0455286
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.4476128,
+			34.0147392
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3562843,
+			34.1408777
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3484629,
+			34.1351
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.356415,
+			34.1400713
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3579925,
+			34.1399797
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.356388,
+			34.1398539
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3572813,
+			34.1399016
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3561693,
+			34.1399235
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.357183,
+			34.140187
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.358196,
+			34.1401976
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3565386,
+			34.1401068
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3567591,
+			34.1399297
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3579416,
+			34.1402346
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3522454,
+			34.136701
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3544409,
+			34.1381228
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2410607,
+			34.0478562
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4086358,
+			34.1224532
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3550702,
+			34.1392113
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3449836,
+			34.1012705
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3449653,
+			34.1012208
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3451309,
+			34.1016835
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3449501,
+			34.1016851
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3446991,
+			34.1016711
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3380116,
+			34.1016782
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3374133,
+			34.1016708
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3368096,
+			34.101676
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3361547,
+			34.1016749
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3362425,
+			34.1016785
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3378044,
+			34.101438
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3361537,
+			34.1014564
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3340549,
+			34.1017032
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3333487,
+			34.1017171
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3326995,
+			34.1017134
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3320642,
+			34.1017044
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3321169,
+			34.1017077
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3320111,
+			34.1017089
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3365824,
+			34.1014498
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3369902,
+			34.101451
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3355906,
+			34.101453
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3350435,
+			34.1014571
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.333773,
+			34.1014629
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3325087,
+			34.1014811
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3317992,
+			34.1014811
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3310471,
+			34.1014883
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3315723,
+			34.1017114
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3310552,
+			34.1017079
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3292307,
+			34.1017302
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3295521,
+			34.1017275
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3303002,
+			34.1014859
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3295394,
+			34.101489
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3274572,
+			34.1015131
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3281798,
+			34.1015
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3265625,
+			34.1006929
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3267968,
+			34.098904
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3268115,
+			34.0997819
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3265656,
+			34.0997859
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3285279,
+			34.1014983
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3288381,
+			34.1014999
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3450504,
+			34.101472
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3447714,
+			34.1016728
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3446168,
+			34.1016651
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3440192,
+			34.1016579
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3434323,
+			34.101655
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3433357,
+			34.1016552
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3441991,
+			34.1013185
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3434324,
+			34.1014235
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3433431,
+			34.1014259
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3425334,
+			34.1016588
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3417565,
+			34.1016592
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3423813,
+			34.1014245
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3414259,
+			34.1014276
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3413517,
+			34.1014247
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3450021,
+			34.1013245
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3432403,
+			34.1016556
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3432509,
+			34.1014253
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3415071,
+			34.1014246
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3450501,
+			34.1014595
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3268402,
+			34.1036488
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3930267,
+			34.0264088
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.326997,
+			34.1027177
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.352727,
+			34.1387841
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.2455381,
+			34.050177
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.497631,
+			34.0166773
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2553893,
+			34.0427183
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2541333,
+			34.0440477
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2486726,
+			34.0510775
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.446552,
+			34.0615961
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2392117,
+			34.0557136
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.357684,
+			34.0642094
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.442621,
+			34.0687442
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.254986,
+			34.0432155
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3898921,
+			34.069117
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.249441,
+			34.0309595
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3518699,
+			34.0981489
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4035233,
+			34.072407
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2846227,
+			34.0197048
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.331691,
+			34.005289
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4969699,
+			34.0206747
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2916011,
+			34.1041148
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.321652,
+			34.1340991
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3187801,
+			34.1053856
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.247986,
+			34.0470906
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.447281,
+			34.0626647
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3484912,
+			34.0833683
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3489991,
+			34.0837069
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3566772,
+			34.0838475
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3435617,
+			34.0835661
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3525579,
+			34.0834891
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3381249,
+			34.10173
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.519319,
+			34.0298696
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2856199,
+			34.0229905
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2854751,
+			34.0231394
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3290098,
+			34.0998785
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2346476,
+			34.0461117
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.440265,
+			34.0760913
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.4408451,
+			34.0759492
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.4409571,
+			34.0755885
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2511317,
+			34.042099
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.238556,
+			34.0568507
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.36266,
+			34.0974926
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.250457,
+			34.0550448
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2545122,
+			34.0509789
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.4925513,
+			34.0138867
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.239796,
+			34.0564211
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2545531,
+			34.0696034
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4893994,
+			34.0600127
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2899311,
+			34.0226664
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2873476,
+			34.0186092
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.402967,
+			34.0691365
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.3442466,
+			34.075145
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.254086,
+			34.0694
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.4848663,
+			34.0037335
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.308908,
+			34.0614963
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.338883,
+			34.1014912
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2421241,
+			34.1324301
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4045178,
+			34.0707597
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3691367,
+			34.1090095
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3873849,
+			34.0672656
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.340304,
+			34.1464202
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.47401,
+			34.0770168
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.339269,
+			34.1497255
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3541946,
+			34.1369219
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3576195,
+			34.1403771
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3616499,
+			34.08201
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4946813,
+			34.0090581
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2636642,
+			34.0522355
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2545363,
+			34.0514115
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2630957,
+			34.0407317
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4014058,
+			34.0677578
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3267154,
+			34.101602
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.4948686,
+			34.0148476
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3556737,
+			34.0472802
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.3771819,
+			34.0940906
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3721833,
+			34.0864294
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.372251,
+			34.0864868
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4012287,
+			34.0927085
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4015639,
+			34.0926027
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4012888,
+			34.0923922
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4014946,
+			34.0918342
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.285981,
+			34.0203999
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2376151,
+			34.0655939
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2087106,
+			34.0734265
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.452782,
+			34.0453888
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3890126,
+			34.0668674
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3648736,
+			34.0972967
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.4979493,
+			34.0154147
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3321097,
+			34.1360265
+		]
+	},
+	{
+		"type": "place_of_worship",
+		"position": [
+			-118.240768,
+			34.062601
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.5105525,
+			34.0437985
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3688464,
+			34.0839638
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3558978,
+			34.0744015
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2954765,
+			34.0833724
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3455218,
+			34.1390584
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.2149138,
+			34.1396299
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.5187333,
+			34.030169
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4952079,
+			34.0113152
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2562788,
+			34.0354114
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3404523,
+			34.0400328
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.4193321,
+			34.0599018
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.4008021,
+			34.0674692
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.2540142,
+			34.1485511
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2806495,
+			34.0604633
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.238693,
+			34.0603908
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3378435,
+			34.1017438
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3313287,
+			34.0976467
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4007331,
+			34.0672724
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2737922,
+			34.0988134
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.2537678,
+			34.1475397
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.258813,
+			34.0481306
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3214104,
+			34.0888193
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3208,
+			34.0836549
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3100484,
+			34.0630911
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.441375,
+			34.0590688
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4039968,
+			34.0723048
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2341586,
+			34.0849817
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.3106983,
+			34.1062618
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.250627,
+			34.0551594
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4192358,
+			34.0448735
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.237764,
+			34.0580596
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2381617,
+			34.0576322
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2381692,
+			34.0569975
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4037296,
+			34.0161535
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.404622,
+			34.0166022
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.4004423,
+			34.0195998
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.401097,
+			34.0184432
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.401036,
+			34.0183646
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.401362,
+			34.0184225
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.401583,
+			34.0186874
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3920048,
+			34.0240303
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3370711,
+			34.1116758
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3003713,
+			34.118281
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3605719,
+			34.0633306
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.360788,
+			34.0638486
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.381476,
+			34.0241271
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4159902,
+			34.0471537
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.5583893,
+			34.0450037
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2095091,
+			34.0930332
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4474906,
+			34.0150387
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2435948,
+			34.0541968
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.372406,
+			34.0143476
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.385331,
+			34.0816966
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2401523,
+			34.0507585
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4077217,
+			34.0442439
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2998949,
+			34.0951287
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.4067784,
+			34.142682
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3376769,
+			34.0924654
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.357952,
+			34.0645524
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.358258,
+			34.0645704
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.357267,
+			34.0638862
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.357607,
+			34.0644085
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3118724,
+			34.1110655
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3339175,
+			34.0978074
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.216933,
+			34.1437568
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.3525559,
+			34.0978329
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.2553068,
+			34.1392687
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.497831,
+			34.0190134
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.39653,
+			34.0249755
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.355555,
+			34.0622644
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2554523,
+			34.0508201
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3270388,
+			34.0945399
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.3290507,
+			34.0897888
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.3297082,
+			34.0895888
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2392433,
+			34.0494498
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.4480129,
+			34.0457863
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.4479667,
+			34.0457312
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4705638,
+			34.0166417
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.447883,
+			34.0460729
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2559503,
+			34.083559
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3986283,
+			34.0193653
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4195911,
+			34.0110141
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.238018,
+			34.0575628
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3580846,
+			34.1407796
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3578122,
+			34.1409914
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.3317262,
+			34.0044022
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3316971,
+			34.005851
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.279016,
+			34.0413117
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.234248,
+			34.0426486
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.482032,
+			34.0006639
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.5274664,
+			34.0468167
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.6159973,
+			34.096216
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3693074,
+			34.1089203
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3830312,
+			34.086297
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2852055,
+			34.1295662
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2722105,
+			34.0825243
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.2809324,
+			34.0932006
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4614521,
+			34.0481036
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3067867,
+			34.1371859
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.4781128,
+			34.0220344
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.3089072,
+			34.0821413
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.3043833,
+			34.1018908
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.3044936,
+			34.1018898
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2660432,
+			34.0406333
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2150941,
+			34.1348871
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.4452743,
+			34.0706487
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.440979,
+			34.0665491
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.289957,
+			34.1003514
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.444012,
+			34.0594595
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.400624,
+			34.0673092
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3214016,
+			34.034008
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3179632,
+			34.0336877
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3404881,
+			34.1022383
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3415918,
+			34.1013569
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3172034,
+			34.0885745
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3163335,
+			34.0880764
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3167938,
+			34.0898371
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3200347,
+			34.0885808
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3166784,
+			34.0884649
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3215974,
+			34.0872026
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3165694,
+			34.0889611
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2385854,
+			34.0656154
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.2380033,
+			34.0633275
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4014684,
+			34.0922454
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4865475,
+			34.0152091
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4690685,
+			33.9777582
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3773379,
+			33.8881888
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3902748,
+			33.8562383
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.466189,
+			33.9841779
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.458888,
+			33.9913889
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4667444,
+			33.9350121
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3858777,
+			33.8883629
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3703788,
+			33.9618523
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.39223,
+			33.9247326
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3889966,
+			33.9035101
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2568307,
+			33.8653123
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.3989586,
+			33.8875725
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3848111,
+			33.8878217
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3261165,
+			33.8959885
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3782621,
+			33.8566008
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3780618,
+			33.8568926
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.2247682,
+			33.9803784
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.2037607,
+			33.9442042
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2055922,
+			33.9550062
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2053782,
+			33.9551046
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.391908,
+			33.9780463
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.3268626,
+			33.9199176
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.4410247,
+			33.9873981
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3558112,
+			33.871811
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.2945247,
+			33.8741838
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2764504,
+			33.8497853
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3369622,
+			33.9517775
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3596433,
+			33.9845896
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3449495,
+			33.86069
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3418805,
+			33.9745027
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4001825,
+			33.873424
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3723659,
+			33.8833887
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3937229,
+			33.8644022
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3722504,
+			33.9675991
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.394096,
+			33.8641538
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.416587,
+			33.9772337
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.383956,
+			33.9011945
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.2897419,
+			33.8573591
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3429723,
+			33.9744583
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.469278,
+			33.9914766
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4743311,
+			33.9876814
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4756492,
+			33.9938306
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.423146,
+			33.9733599
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4763098,
+			33.9857121
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4787936,
+			33.9894141
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.472361,
+			33.9876126
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.4170326,
+			33.9176277
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.2406751,
+			33.8888523
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4181452,
+			33.9725527
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3517757,
+			33.9612421
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.4103499,
+			33.8844003
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3634623,
+			33.8665789
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.387859,
+			33.8647656
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.3549911,
+			33.8722645
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4236063,
+			33.9695085
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4238698,
+			33.9690686
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.4239181,
+			33.9688918
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.3738105,
+			33.9634369
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.4586015,
+			33.9914868
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.3430746,
+			33.9463476
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.3420444,
+			33.9466025
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.135924,
+			33.8518218
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.1638902,
+			34.1557121
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.159274,
+			34.1466859
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-117.9263459,
+			33.9946779
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-117.8997965,
+			33.918947
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-117.9023497,
+			33.9133961
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-117.9193269,
+			33.8730956
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-117.9239842,
+			33.8743574
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-117.9467876,
+			33.9296524
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.0589188,
+			34.2249906
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-117.9203238,
+			33.8744943
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.053657,
+			34.1413597
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.0549669,
+			34.1408134
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.1774239,
+			34.0555785
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.0354892,
+			34.0661004
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.1515169,
+			34.1465642
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.1442662,
+			34.1438771
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-117.9779786,
+			33.8931522
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-117.9440025,
+			33.8758421
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-117.9443416,
+			33.8756176
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.0588249,
+			33.871299
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.061562,
+			33.8675643
+		]
+	},
+	{
+		"type": "restaurant",
+		"position": [
+			-117.9970994,
+			33.8513735
+		]
+	},
+	{
+		"type": "restaurant",
+		"position": [
+			-117.9972342,
+			33.8534913
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.0927575,
+			34.0340216
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.1174158,
+			34.1440938
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.1505078,
+			34.1450616
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.1501502,
+			34.1585457
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.1493849,
+			34.1483692
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.1750156,
+			34.1988649
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-117.957637,
+			34.01083
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.1411821,
+			34.1463961
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.1480556,
+			34.0402778
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.1680556,
+			34.0683333
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.1672154,
+			34.0681034
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.1291667,
+			34.0936111
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.0436498,
+			33.9809107
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.1372956,
+			34.1451288
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.1564604,
+			34.1433407
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.1936572,
+			34.1090062
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-117.9224193,
+			33.8726936
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.160952,
+			34.1493242
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.1410383,
+			34.1467474
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.1609189,
+			34.1516251
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.1180551,
+			33.9474995
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.129615,
+			33.9391521
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.1935561,
+			34.1088459
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.1876645,
+			34.1181063
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.137165,
+			33.9531514
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.13335,
+			33.9422543
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.0961537,
+			33.8866301
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.0680102,
+			33.8982999
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.1631299,
+			33.9030051
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.111243,
+			33.8799562
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.0095698,
+			33.8967862
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.0710406,
+			33.9084113
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.0711845,
+			33.9135771
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.1616327,
+			33.9518489
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.144797,
+			33.9681046
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.0948249,
+			33.8614406
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.079765,
+			33.9357101
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.1336438,
+			33.9198282
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.1022341,
+			33.9211386
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.1331792,
+			33.9200806
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-117.946989,
+			33.9987665
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.1405551,
+			34.0985097
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-117.9234477,
+			34.0701303
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-117.9601046,
+			34.0961966
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.039513,
+			34.1303012
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-117.9578141,
+			34.0096452
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.1137513,
+			34.0525669
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.0490089,
+			34.1696313
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-117.9053402,
+			34.1050647
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.0572504,
+			34.1613932
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.0531077,
+			34.1406128
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-117.9888289,
+			34.1466385
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-117.9379725,
+			34.1429194
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-117.969339,
+			34.1371968
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.1088357,
+			34.0973588
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.1078482,
+			34.0991396
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.1446088,
+			34.1142403
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.0370307,
+			33.9778201
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.0411534,
+			33.9793293
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.1575044,
+			34.1151761
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.0145052,
+			34.1582146
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-117.9605211,
+			33.9188114
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-117.9304476,
+			33.9832951
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.1593988,
+			34.146372
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.1316639,
+			33.920935
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.1433769,
+			34.144972
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.129678,
+			34.1460921
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.1364723,
+			34.1460311
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.1267188,
+			34.096209
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-117.9889831,
+			34.053747
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.0055335,
+			33.8970336
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.0003249,
+			34.1475373
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.0486729,
+			34.1354254
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.0625862,
+			34.0502465
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.0635805,
+			34.0499319
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.063394,
+			34.0499423
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.0634721,
+			34.049932
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.0635185,
+			34.0499369
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.0636434,
+			34.0500575
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.063608,
+			34.0500442
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.0635595,
+			34.050044
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.0635032,
+			34.0500438
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.0634448,
+			34.0500434
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.0633863,
+			34.0500446
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.0633251,
+			34.050044
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.1172493,
+			34.1448001
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.163738,
+			34.1525561
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.0242038,
+			33.9115406
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-117.953884,
+			33.9150626
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-117.9552643,
+			33.9144385
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-117.9972852,
+			33.9548203
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.0821811,
+			33.8621398
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-117.945029,
+			33.8621589
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-117.9776168,
+			33.8936623
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.0960192,
+			33.8846506
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-117.9801974,
+			34.1790552
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-117.9655132,
+			34.0195989
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.1143802,
+			34.127482
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.1143956,
+			34.1287426
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.1622842,
+			33.9000198
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.1546302,
+			34.0319034
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.1313506,
+			34.2007493
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.0652431,
+			33.8665397
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-117.9193823,
+			33.8751185
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-117.9068711,
+			33.9138914
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.1459687,
+			34.0958118
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.1398784,
+			34.0485832
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.1591174,
+			34.0346984
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.059556,
+			33.8515168
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.114061,
+			34.1292864
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.1852818,
+			34.1693598
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.1848714,
+			34.167671
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.1024177,
+			34.1965883
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.0195837,
+			34.2116196
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-117.975096,
+			34.0689842
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.0348243,
+			33.9726227
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.1470474,
+			34.0387048
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.1526722,
+			34.007546
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.1173946,
+			34.1907487
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.1161272,
+			34.1909574
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-117.9166321,
+			33.8744134
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.042963,
+			34.1318282
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.165244,
+			34.1445152
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-117.9194808,
+			33.8748503
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.1066984,
+			34.0966883
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.0567141,
+			34.1617536
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.0491186,
+			34.1696702
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.0523202,
+			34.1636313
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.0573901,
+			34.1708845
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.0955232,
+			33.8736367
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.1538883,
+			34.0182922
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.133583,
+			34.0674731
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.0843215,
+			33.9050443
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-117.9962921,
+			33.8597102
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.1327454,
+			33.9402094
+		]
+	},
+	{
+		"type": "cinema",
+		"position": [
+			-118.0906687,
+			34.0023949
+		]
+	},
+	{
+		"type": "arts_centre",
+		"position": [
+			-118.1861037,
+			34.1057959
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.167176,
+			34.1376081
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-117.9276379,
+			33.8695162
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.112161,
+			34.1275557
+		]
+	},
+	{
+		"type": "attraction",
+		"position": [
+			-118.1666423,
+			34.1598085
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.1921225,
+			34.109755
+		]
+	},
+	{
+		"type": "museum",
+		"position": [
+			-118.1921925,
+			34.1088396
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.1945781,
+			34.1091277
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.1568937,
+			34.1162994
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.1881287,
+			34.0719298
+		]
+	},
+	{
+		"type": "theatre",
+		"position": [
+			-118.1463084,
+			34.1478169
+		]
+	},
+	{
+		"type": "gallery",
+		"position": [
+			-118.1165727,
+			34.1292535
+		]
+	}
+]
